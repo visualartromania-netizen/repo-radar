@@ -57,16 +57,24 @@ def main(xlsx, latest, out, out_csv):
 
     used = {k for k, r in listed.items()
             if str(r.get("Verdict") or "")[:1] in "12" and r.get("Verdict") or r.get("Decizia mea") in ("Instalat", "De testat")}
-    have = {(str(r.get("Link")).lower(), str(r.get("Tip")), str(r.get("Ce s-a schimbat"))) for r in log}
-    journal = []
+    # Un rând în jurnal pentru fiecare repo, tip și zi; evenimentele de același fel se strâng împreună.
+    have = {(str(r.get("Repo")).lower(), str(r.get("Tip")), str(r.get("Data"))[:10]) for r in log}
+    groups = {}
     for e in sorted(d["events"], key=lambda e: e["date"], reverse=True):
         k = e["key"].lower()
         if e["kind"] in QUIET and k not in used:
             continue
-        if (k, e["kind"], e["text"]) in have:
+        repo = by_key[k]["repo"] if k in by_key else e["key"]
+        row = listed.get(k, {})
+        # Repo-ul poate apărea în jurnal și sub numele de dinainte de mutare.
+        names = {repo.lower(), k.replace("https://github.com/", "")}
+        if any((n, e["kind"], e["date"]) in have for n in names):
             continue
-        journal.append({**e, "repo": by_key[k]["repo"] if k in by_key else e["key"],
-                        "verdict": listed.get(k, {}).get("Verdict"), "decizia_mea": listed.get(k, {}).get("Decizia mea")})
+        g = groups.setdefault((repo, e["kind"], e["date"]), {
+            "date": e["date"], "repo": repo, "kind": e["kind"], "url": e["url"], "texts": [],
+            "verdict": row.get("Verdict"), "decizia_mea": row.get("Decizia mea")})
+        g["texts"].append(e["text"])
+    journal = list(groups.values())
     plan = {
         "date": d["date"], "problems": d["problems"], "problemCount": d["problemCount"], "last30days": d["last30days"],
         "main_rows": len(main_rows), "main_last_row": wb[MAIN].max_row,
