@@ -59,7 +59,8 @@ export function statusOf(w: Watched, s: RepoState | undefined, risk: Risk, today
   if (risk === 'Ridicat') return 'Risc';
   if (s.meta.archived) return 'Arhivat';
   if (s.movedAt && daysBetween(s.movedAt, today) <= 30) return 'Mutat';
-  if (daysBetween(w.added, today) <= 14) return 'Nou';
+  // Lista inițială nu e noutate: altfel ar ascunde două săptămâni statusul real.
+  if (w.source !== 'lista inițială' && daysBetween(w.added, today) <= 14) return 'Nou';
   if (s.majorAt && daysBetween(s.majorAt, today) <= 14) return 'Versiune majoră';
   if (daysBetween(s.meta.pushedAt, today) > 120) return 'În declin';
   return 'Activ';

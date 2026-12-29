@@ -33,6 +33,7 @@ test('status: prioritatea riscului și a dispariției', () => {
   assert.equal(statusOf(w, st(), 'Ridicat', T), 'Risc');
   assert.equal(statusOf(w, st({ meta: { ...meta, archived: true } }), 'Mediu', T), 'Arhivat');
   assert.equal(statusOf({ ...w, added: '2026-12-28' }, st(), 'Neverificat', T), 'Nou');
+  assert.equal(statusOf({ ...w, added: '2026-12-28', source: 'lista inițială' }, st(), 'Neverificat', T), 'Activ');
   assert.equal(statusOf(w, st({ meta: { ...meta, pushedAt: '2026-04-20' } }), 'Neverificat', T), 'În declin');
   assert.equal(statusOf(w, undefined, 'Neverificat', T), 'Neverificat');
 });

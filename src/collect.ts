@@ -198,11 +198,12 @@ const rows = watch.map((w) => {
   const g30 = m ? growth(history, w.key, m.stars, today, 30) : null;
   const k = w.repo.toLowerCase();
   const talk = (mentions[k]?.count ?? 0) + (hn.has(k) ? 2 : 0);
-  const notes = findings.map((f) => f.text);
+  const notes = findings.slice(0, 2).map((f) => f.text);
+  if (findings.length > 2) notes.push(`și încă ${findings.length - 2}`);
   if (m && suspiciousStars(m)) notes.push('Stele multe față de fork-uri, popularitatea poate fi umflată');
   return {
     key: w.key, repo: w.repo, added: w.added, source: w.source,
-    status: statusOf(w, s, risk, today), risk, riskText: notes.slice(0, 3).join(' | '), riskUrl: findings[0]?.url ?? '',
+    status: statusOf(w, s, risk, today), risk, riskText: notes.join(' | '), riskUrl: findings[0]?.url ?? '',
     stars: m?.stars ?? null, forks: m?.forks ?? null, g7, g30,
     hype: m ? hype(m.stars, g7, g30, talk, m.pushedAt, today) : null,
     pushed: m?.pushedAt.slice(0, 10) ?? null, license: m?.license ?? null,
