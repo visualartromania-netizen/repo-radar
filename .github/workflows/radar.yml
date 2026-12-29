@@ -51,10 +51,10 @@ jobs:
               > /dev/null 2> "out/$i.log" || echo "::warning::last30days a eșuat pentru: $topic"
             tail -n 12 "out/$i.log"
           done <<'TOPICS'
-          new Claude Code skills GitHub repo
-          best new MCP server GitHub repo
-          new open source AI coding agent GitHub repo
-          text to SQL AI agent GitHub repo
+          Claude Code skills
+          MCP server
+          open source AI coding agent
+          text to SQL agent
           TOPICS
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: always()

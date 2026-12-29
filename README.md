@@ -11,6 +11,7 @@ Rulează în GitHub Actions la 07:12, ora României. Sâmbăta rulează și [las
 | `data/latest.json` | starea curentă, evenimentele din ultimele 14 zile, candidații |
 | `data/watchlist.json` | lista urmărită; se adaugă, nu se șterge |
 | `data/events.jsonl` | jurnalul complet |
+| `data/last30.json` | discuțiile găsite sâmbăta de last30days, pe surse |
 | `data/history/` | stelele din fiecare zi |
 | `data/manual.txt` | adăugări manuale, câte un `owner/repo` pe linie |
 

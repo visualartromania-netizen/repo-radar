@@ -123,3 +123,21 @@ export function signalsFor(m: Meta, x: { trending: boolean; hn?: { points: numbe
   ];
   return { signals, groups };
 }
+
+/** Rezumat pentru citit: ce surse au răspuns și ce discuții au ieșit, chiar dacă nu au link de GitHub. */
+export function summarizeLast30(dir: string, today: string) {
+  if (!existsSync(dir)) return null;
+  const topics = readdirSync(dir).filter((f) => f.endsWith('.json')).sort().flatMap((f) => {
+    try {
+      const d = JSON.parse(readFileSync(`${dir}/${f}`, 'utf8'));
+      return [{
+        topic: d.query, sources: d.source_status,
+        items: (d.results ?? []).slice(0, 15).map((r: any) => ({
+          source: r.source, title: String(r.title ?? '').slice(0, 160), url: r.url, date: r.published_at,
+          score: r.engagement?.score ?? r.engagement?.points ?? null, comments: r.engagement?.num_comments ?? null,
+        })),
+      }];
+    } catch { return []; }
+  });
+  return topics.length ? { date: today, topics } : null;
+}

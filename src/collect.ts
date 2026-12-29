@@ -4,7 +4,7 @@ import { fetchMetas } from './github.ts';
 import { getJson, pool, problems } from './http.ts';
 import { advisoryFinding, checkAdvisories, checkPackage, diffSensitive, scorecard } from './security.ts';
 import { DAY, daysBetween, growth, hype, majorBump, riskOf, statusOf, suspiciousStars, type History } from './score.ts';
-import { hackerNews, isListRepo, readLast30, relevant, searchNew, signalsFor, trending, type Mention } from './discover.ts';
+import { hackerNews, isListRepo, readLast30, relevant, searchNew, signalsFor, summarizeLast30, trending, type Mention } from './discover.ts';
 
 const D = process.env.DATA_DIR ?? 'data';
 const MAX_NEW_PER_DAY = 3;
@@ -217,6 +217,8 @@ write('watchlist.json', watch);
 write('state.json', state);
 write('candidates.json', candidates);
 write('mentions.json', mentions);
+const digest = summarizeLast30(process.env.LAST30_DIR ?? 'last30', today);
+if (digest) write('last30.json', digest);
 write(`history/${today}.json`, Object.fromEntries(rows.filter((r) => r.stars !== null && r.checked === today).map((r) => [r.key, r.stars])));
 if (events.length) appendFileSync(`${D}/events.jsonl`, events.map((e) => JSON.stringify(e)).join('\n') + '\n');
 const recent = existsSync(`${D}/events.jsonl`)
