@@ -34,8 +34,11 @@ def table(ws):
 def cell(col, v):
     if v is None or v == "":
         return ""
-    # Textele vin de pe internet: apostroful le ține text, nu formule, numere sau date.
-    return "'" + v if col in TEXT_COLS else v
+    if col not in TEXT_COLS:
+        return v
+    # Textele vin de pe internet: nu trebuie citite ca formule, numere sau date.
+    v = v.lstrip("=+-@' \t")
+    return "v" + v if v[:1].isdigit() else v
 
 
 def main(xlsx, latest, out, out_csv):
