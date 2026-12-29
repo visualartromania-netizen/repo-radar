@@ -271,7 +271,7 @@
     "python",
     "typescript"
    ],
-   "stars": 7510,
+   "stars": 7514,
    "forks": 168,
    "pushedAt": "2026-12-29T10:23:32Z",
    "createdAt": "2026-12-10T07:24:56Z",
@@ -533,8 +533,8 @@
   "firstSeen": "2026-12-29",
   "lastSeen": "2026-12-29",
   "signals": {
-   "crestere": "1537 stele pe zi de la lansare (3 zile)",
-   "adoptare": "10 contributori, 336 fork-uri, are release"
+   "crestere": "1539 stele pe zi de la lansare (3 zile)",
+   "adoptare": "10 contributori, 337 fork-uri, are release"
   },
   "groups": [
    "stele",
@@ -556,8 +556,8 @@
     "selenium",
     "web-scraping"
    ],
-   "stars": 4612,
-   "forks": 336,
+   "stars": 4616,
+   "forks": 337,
    "pushedAt": "2026-12-29T12:08:28Z",
    "createdAt": "2026-12-25T22:36:33Z",
    "archived": false,
@@ -610,7 +610,7 @@
     "mqtt",
     "self-hosted"
    ],
-   "stars": 20798,
+   "stars": 20799,
    "forks": 1971,
    "pushedAt": "2026-12-29T11:56:59Z",
    "createdAt": "2026-11-07T16:45:16Z",
@@ -662,7 +662,7 @@
     "youtube",
     "post-to-code"
    ],
-   "stars": 12815,
+   "stars": 12816,
    "forks": 825,
    "pushedAt": "2026-12-29T06:58:40Z",
    "createdAt": "2026-11-19T07:20:33Z",
@@ -716,7 +716,7 @@
     "profiling",
     "regression-testing"
    ],
-   "stars": 8428,
+   "stars": 8429,
    "forks": 674,
    "pushedAt": "2026-12-24T12:33:42Z",
    "createdAt": "2026-11-21T14:40:27Z",
@@ -863,7 +863,7 @@
     "test-automation",
     "ui-testing"
    ],
-   "stars": 5738,
+   "stars": 5740,
    "forks": 679,
    "pushedAt": "2026-12-25T18:05:15Z",
    "createdAt": "2026-11-16T19:11:44Z",
@@ -917,7 +917,7 @@
     "linux",
     "loom-alternative"
    ],
-   "stars": 6467,
+   "stars": 6468,
    "forks": 5346,
    "pushedAt": "2026-12-28T04:04:24Z",
    "createdAt": "2026-11-22T16:08:49Z",
@@ -1114,7 +1114,7 @@
     "frontend",
     "rea"
    ],
-   "stars": 5386,
+   "stars": 5387,
    "forks": 460,
    "pushedAt": "2026-12-29T05:59:35Z",
    "createdAt": "2026-11-09T19:42:33Z",
@@ -1868,7 +1868,7 @@
     "threejs",
     "webgl"
    ],
-   "stars": 1591,
+   "stars": 1594,
    "forks": 94,
    "pushedAt": "2026-12-29T12:13:26Z",
    "createdAt": "2026-12-11T07:48:09Z",
@@ -2251,7 +2251,7 @@
     "python",
     "model-context-protocol"
    ],
-   "stars": 14182,
+   "stars": 14183,
    "forks": 993,
    "pushedAt": "2026-12-28T15:57:53Z",
    "createdAt": "2026-11-26T17:53:07Z",
@@ -2355,7 +2355,7 @@
     "mcp-plugin",
     "model-context-protocol"
    ],
-   "stars": 6524,
+   "stars": 6525,
    "forks": 333,
    "pushedAt": "2026-12-26T14:36:11Z",
    "createdAt": "2026-11-19T04:58:46Z",
@@ -2850,7 +2850,7 @@
    ],
    "stars": 1276,
    "forks": 138,
-   "pushedAt": "2026-12-29T12:15:47Z",
+   "pushedAt": "2026-12-29T12:21:00Z",
    "createdAt": "2026-12-03T19:02:01Z",
    "archived": false,
    "license": "GPL-3.0",
@@ -2921,7 +2921,7 @@
   "firstSeen": "2026-12-29",
   "lastSeen": "2026-12-29",
   "signals": {
-   "crestere": "1182 stele pe zi de la lansare (1 zile)"
+   "crestere": "1190 stele pe zi de la lansare (1 zile)"
   },
   "groups": [
    "stele"
@@ -2947,7 +2947,7 @@
     "video-generation",
     "windows"
    ],
-   "stars": 1182,
+   "stars": 1190,
    "forks": 34,
    "pushedAt": "2026-12-29T10:59:01Z",
    "createdAt": "2026-12-29T09:47:29Z",
@@ -3396,7 +3396,7 @@
     "video",
     "windows"
    ],
-   "stars": 1147,
+   "stars": 1148,
    "forks": 2,
    "pushedAt": "2026-12-25T05:28:28Z",
    "createdAt": "2026-12-06T09:05:16Z",
@@ -3621,7 +3621,7 @@
    "repo": "xikhar/pixelcore",
    "description": "An Agent Skill for making pixel art games and animations",
    "topics": [],
-   "stars": 3925,
+   "stars": 3926,
    "forks": 305,
    "pushedAt": "2026-12-27T01:39:36Z",
    "createdAt": "2026-12-04T00:52:37Z",
@@ -3866,7 +3866,7 @@
     "motion-design",
     "remotion"
    ],
-   "stars": 15543,
+   "stars": 15545,
    "forks": 986,
    "pushedAt": "2026-12-26T18:28:23Z",
    "createdAt": "2026-09-28T22:57:22Z",
@@ -3920,7 +3920,7 @@
     "wgpu",
     "windows"
    ],
-   "stars": 7078,
+   "stars": 7081,
    "forks": 565,
    "pushedAt": "2026-12-29T12:08:54Z",
    "createdAt": "2026-10-18T18:08:48Z",
@@ -3954,7 +3954,7 @@
    "repo": "NVIDIA/NOCA",
    "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
    "topics": [],
-   "stars": 14218,
+   "stars": 14219,
    "forks": 1280,
    "pushedAt": "2026-12-29T00:15:38Z",
    "createdAt": "2026-07-21T22:04:12Z",
@@ -4085,7 +4085,7 @@
     "ling-3-3-flash",
     "nvme-offload"
    ],
-   "stars": 387,
+   "stars": 388,
    "forks": 34,
    "pushedAt": "2026-12-28T22:27:08Z",
    "createdAt": "2026-12-18T10:16:36Z",
