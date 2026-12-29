@@ -1,26 +1,26 @@
 {
- "reviewstage/vespin": {
+ "day50-dev/unrefuse": {
   "count": 1,
   "sources": [
    "hackernews"
   ],
-  "url": "https://vespin.dev/",
+  "url": "https://github.com/day50-dev/unrefuse",
   "date": "2026-12-29"
  },
- "luisiacc/terno": {
+ "1broseidon/hotline": {
   "count": 1,
   "sources": [
    "hackernews"
   ],
-  "url": "https://terno.app/",
+  "url": "https://github.com/1broseidon/hotline",
   "date": "2026-12-29"
  },
- "tilework-tech/nori-cli": {
+ "noycedev/noyce": {
   "count": 1,
   "sources": [
    "hackernews"
   ],
-  "url": "https://noricli.dev",
+  "url": "https://github.com/NoyceDev/noyce",
   "date": "2026-12-29"
  },
  "pinchloaf/compute-on-demand-mainnet": {
@@ -29,6 +29,14 @@
    "hackernews"
   ],
   "url": "https://github.com/Pinchloaf/compute-on-demand-mainnet",
+  "date": "2026-12-29"
+ },
+ "laudebugs/ddfd3f39500e035b9586268d4bca178a": {
+  "count": 1,
+  "sources": [
+   "hackernews"
+  ],
+  "url": "https://gist.github.com/laudebugs/ddfd3f39500e035b9586268d4bca178a",
   "date": "2026-12-29"
  },
  "x0doit/claude-codex-mcp": {
@@ -55,30 +63,6 @@
   "url": "https://github.com/openspans/openspans",
   "date": "2026-12-29"
  },
- "davidaluu/phil": {
-  "count": 1,
-  "sources": [
-   "hackernews"
-  ],
-  "url": "https://news.ycombinator.com/item?id=51023703",
-  "date": "2026-12-29"
- },
- "allenjoseph05/pithio": {
-  "count": 1,
-  "sources": [
-   "hackernews"
-  ],
-  "url": "https://github.com/allenjoseph05/pithio",
-  "date": "2026-12-29"
- },
- "1clawai/redclaw": {
-  "count": 1,
-  "sources": [
-   "hackernews"
-  ],
-  "url": "https://github.com/1clawAI/redclaw",
-  "date": "2026-12-29"
- },
  "sigmashakeinc/sigmashake": {
   "count": 1,
   "sources": [
@@ -87,20 +71,28 @@
   "url": "https://github.com/sigmashakeinc/sigmashake",
   "date": "2026-12-29"
  },
- "yourappspace/yourappspace-mcp": {
+ "davidaluu/phil": {
   "count": 1,
   "sources": [
    "hackernews"
   ],
-  "url": "https://github.com/yourappspace/yourappspace-mcp",
+  "url": "https://news.ycombinator.com/item?id=51023703",
   "date": "2026-12-29"
  },
- "cocoindex-io/cocomem": {
+ "rehearsal-labs/roomkey": {
   "count": 1,
   "sources": [
    "hackernews"
   ],
-  "url": "https://github.com/cocoindex-io/cocomem",
+  "url": "https://github.com/rehearsal-labs/roomkey",
+  "date": "2026-12-29"
+ },
+ "taoeffect/dez": {
+  "count": 1,
+  "sources": [
+   "hackernews"
+  ],
+  "url": "https://github.com/taoeffect/dez",
   "date": "2026-12-29"
  }
 }

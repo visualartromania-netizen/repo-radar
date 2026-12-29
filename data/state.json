@@ -5,7 +5,7 @@
    "repo": "mattpocock/skills",
    "description": "Skills for Real Engineers. Straight from my .agents directory.",
    "topics": [],
-   "stars": 360070,
+   "stars": 360073,
    "forks": 30484,
    "pushedAt": "2026-12-28T16:13:44Z",
    "createdAt": "2026-02-03T11:15:53Z",
@@ -210,8 +210,8 @@
     "aippt"
    ],
    "stars": 87623,
-   "forks": 6723,
-   "pushedAt": "2026-12-29T11:57:13Z",
+   "forks": 6724,
+   "pushedAt": "2026-12-29T12:23:07Z",
    "createdAt": "2025-12-10T06:54:33Z",
    "archived": false,
    "license": "MIT",
@@ -221,13 +221,13 @@
     "url": "https://github.com/hugohe3/ppt-master/releases/tag/v8.3.0"
    },
    "branch": "main",
-   "head": "153b8d3daec0e985db0864be511416ae458c2793"
+   "head": "9b333c14bb5190cfd250cf8c3684b73d5a9ec1dc"
   },
   "misses": 0,
   "sensitive": {
    ".claude-plugin/marketplace.json": "8097709624b5",
    "skills/.claude-plugin/plugin.json": "bdf3e3eafd02",
-   "skills/ppt-master/SKILL.md": "7b6fcc93a658"
+   "skills/ppt-master/SKILL.md": "5717337f162f"
   },
   "advisories": [
    "GHSA-8qv4-8xgv-jxp5",
@@ -327,7 +327,7 @@
     "mcp",
     "graphify"
    ],
-   "stars": 166228,
+   "stars": 166234,
    "forks": 16074,
    "pushedAt": "2026-12-28T16:10:02Z",
    "createdAt": "2026-04-03T15:49:07Z",
@@ -465,7 +465,7 @@
     "code-analysis"
    ],
    "stars": 115224,
-   "forks": 7926,
+   "forks": 7927,
    "pushedAt": "2026-12-29T11:02:07Z",
    "createdAt": "2026-04-15T05:27:37Z",
    "archived": false,
@@ -523,8 +523,8 @@
     "qoder",
     "trae"
    ],
-   "stars": 175379,
-   "forks": 18162,
+   "stars": 175385,
+   "forks": 18163,
    "pushedAt": "2026-12-29T04:06:52Z",
    "createdAt": "2025-11-30T11:36:31Z",
    "archived": false,
@@ -639,7 +639,7 @@
     "claude-code-skill",
     "opus-5-5"
    ],
-   "stars": 34312,
+   "stars": 34314,
    "forks": 4555,
    "pushedAt": "2026-11-26T09:48:06Z",
    "createdAt": "2026-09-26T10:10:41Z",
@@ -722,8 +722,8 @@
     "design",
     "slop"
    ],
-   "stars": 132492,
-   "forks": 8127,
+   "stars": 132493,
+   "forks": 8128,
    "pushedAt": "2026-12-29T09:49:20Z",
    "createdAt": "2025-11-16T01:52:04Z",
    "archived": false,
@@ -866,7 +866,7 @@
     "video-editing",
     "video-generation"
    ],
-   "stars": 116026,
+   "stars": 116028,
    "forks": 11210,
    "pushedAt": "2026-12-29T08:21:11Z",
    "createdAt": "2026-03-10T01:51:06Z",
@@ -1443,7 +1443,7 @@
     "prompt-engineering",
     "yagni"
    ],
-   "stars": 221554,
+   "stars": 221555,
    "forks": 13192,
    "pushedAt": "2026-12-14T17:44:57Z",
    "createdAt": "2026-06-12T00:52:37Z",
@@ -1620,7 +1620,7 @@
    "repo": "openai/codex-plugin-cc",
    "description": "Use Codex from Claude Code to review code or delegate tasks.",
    "topics": [],
-   "stars": 36289,
+   "stars": 36290,
    "forks": 2521,
    "pushedAt": "2026-07-08T00:17:31Z",
    "createdAt": "2026-03-30T15:29:52Z",
@@ -1997,7 +1997,7 @@
     "registry",
     "secrets"
    ],
-   "stars": 11672,
+   "stars": 11673,
    "forks": 1398,
    "pushedAt": "2026-12-29T11:54:15Z",
    "createdAt": "2026-07-15T13:38:07Z",
@@ -2289,7 +2289,7 @@
     "ai-memory"
    ],
    "stars": 77001,
-   "forks": 9325,
+   "forks": 9326,
    "pushedAt": "2026-12-28T21:22:35Z",
    "createdAt": "2025-10-30T11:49:48Z",
    "archived": false,
@@ -2375,7 +2375,7 @@
     "mcp",
     "productivity"
    ],
-   "stars": 331409,
+   "stars": 331412,
    "forks": 48226,
    "pushedAt": "2026-12-29T00:17:44Z",
    "createdAt": "2026-01-18T00:51:51Z",
@@ -3656,7 +3656,7 @@
     "code-review",
     "codex"
    ],
-   "stars": 146328,
+   "stars": 146330,
    "forks": 21573,
    "pushedAt": "2026-12-29T09:41:24Z",
    "createdAt": "2026-03-11T21:22:45Z",
@@ -3877,7 +3877,7 @@
    "topics": [
     "agent-skills"
    ],
-   "stars": 213349,
+   "stars": 213351,
    "forks": 24891,
    "pushedAt": "2026-12-22T19:50:01Z",
    "createdAt": "2025-09-22T15:53:31Z",
@@ -3928,7 +3928,7 @@
     "code-graphs",
     "spanner-graph"
    ],
-   "stars": 4218,
+   "stars": 4220,
    "forks": 224,
    "pushedAt": "2026-12-23T23:48:36Z",
    "createdAt": "2026-11-30T18:29:29Z",
@@ -4113,7 +4113,7 @@
     "tui",
     "workspace-manager"
    ],
-   "stars": 56811,
+   "stars": 56812,
    "forks": 4561,
    "pushedAt": "2026-12-05T21:06:12Z",
    "createdAt": "2026-03-27T17:54:33Z",
@@ -4566,7 +4566,7 @@
    ],
    "stars": 125136,
    "forks": 20855,
-   "pushedAt": "2026-12-29T12:20:54Z",
+   "pushedAt": "2026-12-29T12:22:24Z",
    "createdAt": "2026-03-02T15:01:51Z",
    "archived": false,
    "license": "MIT",
@@ -5098,9 +5098,9 @@
     "code",
     "vibe-coding"
    ],
-   "stars": 116306,
-   "forks": 18998,
-   "pushedAt": "2026-12-29T12:19:59Z",
+   "stars": 116312,
+   "forks": 18999,
+   "pushedAt": "2026-12-29T12:23:17Z",
    "createdAt": "2026-02-08T23:46:22Z",
    "archived": false,
    "license": "MIT",
@@ -5350,7 +5350,7 @@
     "notes-app",
     "self-learning"
    ],
-   "stars": 43397,
+   "stars": 43398,
    "forks": 5019,
    "pushedAt": "2026-12-27T21:46:14Z",
    "createdAt": "2024-10-21T17:58:46Z",
@@ -5440,8 +5440,8 @@
     "xiaohongshu",
     "youtube-transcript"
    ],
-   "stars": 129577,
-   "forks": 11647,
+   "stars": 129581,
+   "forks": 11648,
    "pushedAt": "2026-12-28T09:25:09Z",
    "createdAt": "2026-02-24T02:10:24Z",
    "archived": false,
@@ -5494,9 +5494,9 @@
     "mcp-client",
     "mcp-server"
    ],
-   "stars": 215929,
+   "stars": 215928,
    "forks": 62040,
-   "pushedAt": "2026-12-29T12:15:24Z",
+   "pushedAt": "2026-12-29T12:23:54Z",
    "createdAt": "2019-06-22T09:24:21Z",
    "archived": false,
    "license": "Nestandard",
@@ -5804,7 +5804,7 @@
     "ai-agent",
     "dsh-plugin"
    ],
-   "stars": 88608,
+   "stars": 88609,
    "forks": 7870,
    "pushedAt": "2026-12-29T12:10:43Z",
    "createdAt": "2026-01-23T20:37:37Z",
@@ -5848,7 +5848,7 @@
     "aiagentframework"
    ],
    "stars": 62376,
-   "forks": 9692,
+   "forks": 9693,
    "pushedAt": "2026-12-28T10:31:17Z",
    "createdAt": "2023-10-27T03:26:59Z",
    "archived": false,
@@ -5912,7 +5912,7 @@
     "web-scraper",
     "web-search"
    ],
-   "stars": 225281,
+   "stars": 225283,
    "forks": 11752,
    "pushedAt": "2026-12-29T11:37:40Z",
    "createdAt": "2024-04-15T21:02:29Z",
@@ -6384,7 +6384,7 @@
     "vibe-design",
     "vibecoding"
    ],
-   "stars": 148404,
+   "stars": 148407,
    "forks": 15740,
    "pushedAt": "2026-12-21T15:13:32Z",
    "createdAt": "2026-03-31T16:37:01Z",
@@ -6421,7 +6421,7 @@
     "ui-design",
     "web-design"
    ],
-   "stars": 134840,
+   "stars": 134842,
    "forks": 9184,
    "pushedAt": "2026-12-28T16:57:34Z",
    "createdAt": "2026-02-19T21:44:05Z",
@@ -6545,7 +6545,7 @@
     "mcp"
    ],
    "stars": 91486,
-   "forks": 16474,
+   "forks": 16475,
    "pushedAt": "2026-12-29T12:18:22Z",
    "createdAt": "2026-04-04T18:21:18Z",
    "archived": false,
@@ -6646,7 +6646,7 @@
    "repo": "vercel-labs/agent-skills",
    "description": "Vercel's official collection of agent skills",
    "topics": [],
-   "stars": 36500,
+   "stars": 36501,
    "forks": 3223,
    "pushedAt": "2026-12-28T20:39:10Z",
    "createdAt": "2025-12-08T19:10:06Z",
@@ -6697,7 +6697,7 @@
     "slides",
     "vibe-coding"
    ],
-   "stars": 35265,
+   "stars": 35266,
    "forks": 2661,
    "pushedAt": "2026-06-23T20:08:19Z",
    "createdAt": "2026-01-28T00:42:34Z",
@@ -6895,9 +6895,9 @@
     "local-first",
     "vibe-coding"
    ],
-   "stars": 113955,
+   "stars": 113956,
    "forks": 12723,
-   "pushedAt": "2026-12-29T12:19:56Z",
+   "pushedAt": "2026-12-29T12:24:18Z",
    "createdAt": "2026-04-28T04:25:20Z",
    "archived": false,
    "license": "Apache-2.0",
@@ -7964,7 +7964,7 @@
    "repo": "bangtutorial/bang-motion",
    "description": "Agent skill for browser motion graphics — openers, promos, bumpers, kinetic typography, and seven explainer styles that move like video, not slides. Single index.html output. Works with Claude Code, Codex, Gemini CLI, Cursor.",
    "topics": [],
-   "stars": 4060,
+   "stars": 4061,
    "forks": 501,
    "pushedAt": "2026-12-23T21:34:34Z",
    "createdAt": "2026-09-05T21:07:55Z",
@@ -8040,8 +8040,8 @@
     "launch-video",
     "video-generation"
    ],
-   "stars": 25097,
-   "forks": 1966,
+   "stars": 25099,
+   "forks": 1967,
    "pushedAt": "2026-12-21T20:56:53Z",
    "createdAt": "2026-06-16T19:36:36Z",
    "archived": false,
@@ -8078,9 +8078,9 @@
     "video",
     "javascript"
    ],
-   "stars": 82232,
+   "stars": 82234,
    "forks": 7338,
-   "pushedAt": "2026-12-29T12:20:39Z",
+   "pushedAt": "2026-12-29T12:23:47Z",
    "createdAt": "2020-06-23T19:49:10Z",
    "archived": false,
    "license": "Nestandard",
@@ -8277,7 +8277,7 @@
     "text-to-speech",
     "voicestudio"
    ],
-   "stars": 137561,
+   "stars": 137564,
    "forks": 15436,
    "pushedAt": "2026-12-29T12:18:17Z",
    "createdAt": "2026-04-09T21:40:26Z",
@@ -8418,7 +8418,7 @@
     "accessibility",
     "cross-platform"
    ],
-   "stars": 44243,
+   "stars": 44244,
    "forks": 4314,
    "pushedAt": "2026-12-22T05:47:39Z",
    "createdAt": "2025-02-13T02:42:29Z",
@@ -8990,7 +8990,7 @@
     "dart",
     "flutter-apps"
    ],
-   "stars": 107116,
+   "stars": 107118,
    "forks": 6312,
    "pushedAt": "2026-12-25T20:56:49Z",
    "createdAt": "2022-12-16T00:46:07Z",
@@ -9091,7 +9091,7 @@
     "resolver",
     "uv"
    ],
-   "stars": 94034,
+   "stars": 94035,
    "forks": 3985,
    "pushedAt": "2026-12-24T18:38:23Z",
    "createdAt": "2023-10-02T20:24:11Z",
@@ -9365,7 +9365,7 @@
     "rust",
     "step"
    ],
-   "stars": 41620,
+   "stars": 41621,
    "forks": 3181,
    "pushedAt": "2026-12-29T09:22:53Z",
    "createdAt": "2026-12-02T18:09:07Z",
@@ -9556,9 +9556,9 @@
     "html",
     "blood"
    ],
-   "stars": 514990,
-   "forks": 121944,
-   "pushedAt": "2026-12-29T12:19:21Z",
+   "stars": 514997,
+   "forks": 121945,
+   "pushedAt": "2026-12-29T12:21:29Z",
    "createdAt": "2026-04-14T00:51:32Z",
    "archived": false,
    "license": "MIT",
@@ -9653,8 +9653,8 @@
     "typescript",
     "artex"
    ],
-   "stars": 57295,
-   "forks": 20518,
+   "stars": 57303,
+   "forks": 20519,
    "pushedAt": "2026-12-29T07:32:40Z",
    "createdAt": "2026-10-08T21:14:39Z",
    "archived": false,
@@ -10114,7 +10114,7 @@
     "trading-strategies",
     "derivatives"
    ],
-   "stars": 15305,
+   "stars": 15306,
    "forks": 2168,
    "pushedAt": "2026-12-16T11:50:21Z",
    "createdAt": "2018-12-14T21:10:40Z",
@@ -10278,7 +10278,7 @@
     "mcp",
     "python"
    ],
-   "stars": 44757,
+   "stars": 44758,
    "forks": 6989,
    "pushedAt": "2026-12-29T05:57:44Z",
    "createdAt": "2026-04-01T09:52:20Z",
@@ -10464,7 +10464,7 @@
     "windows-11",
     "gpui"
    ],
-   "stars": 42937,
+   "stars": 42941,
    "forks": 1377,
    "pushedAt": "2026-12-29T12:06:14Z",
    "createdAt": "2026-10-12T12:11:07Z",
@@ -10512,7 +10512,7 @@
    ],
    "stars": 70452,
    "forks": 14033,
-   "pushedAt": "2026-12-29T12:16:06Z",
+   "pushedAt": "2026-12-29T12:21:49Z",
    "createdAt": "2026-06-22T23:37:22Z",
    "archived": false,
    "license": "Nestandard",
@@ -10522,7 +10522,7 @@
     "url": "https://github.com/bilawalsidhu/gods-eye-view/releases/tag/v0.4.0"
    },
    "branch": "main",
-   "head": "b3ae46bb4febd4a7dc1aabf829815c706f45694e"
+   "head": "e0ea024cc4942f61c97abef1b0b4525862c9876a"
   },
   "misses": 0,
   "sensitive": {
@@ -10801,7 +10801,7 @@
     "open-source",
     "mailflare"
    ],
-   "stars": 9690,
+   "stars": 9689,
    "forks": 1855,
    "pushedAt": "2026-12-29T10:12:57Z",
    "createdAt": "2026-05-26T01:06:12Z",
@@ -10951,7 +10951,7 @@
    ],
    "stars": 27911,
    "forks": 2135,
-   "pushedAt": "2026-12-29T12:11:38Z",
+   "pushedAt": "2026-12-29T12:21:41Z",
    "createdAt": "2024-10-12T23:16:55Z",
    "archived": false,
    "license": "AGPL-3.0",
@@ -10961,7 +10961,7 @@
     "url": "https://github.com/readest/readest/releases/tag/v0.12.26"
    },
    "branch": "main",
-   "head": "33ff83eb439cc32df99c359967e30e7e160f19d5"
+   "head": "63f13961e17f737a8f709897a76e84827587db8e"
   },
   "misses": 0,
   "sensitive": {
@@ -11464,7 +11464,7 @@
     "styleguide",
     "ruff"
    ],
-   "stars": 52300,
+   "stars": 52301,
    "forks": 2885,
    "pushedAt": "2026-12-27T17:51:58Z",
    "createdAt": "2022-08-09T17:17:44Z",
@@ -11648,9 +11648,9 @@
     "rust",
     "rust-lang"
    ],
-   "stars": 97644,
+   "stars": 97645,
    "forks": 5306,
-   "pushedAt": "2026-12-29T11:54:03Z",
+   "pushedAt": "2026-12-29T12:21:39Z",
    "createdAt": "2021-04-14T00:48:17Z",
    "archived": false,
    "license": "Nestandard",
@@ -11764,7 +11764,7 @@
     "voice-assistant",
     "ai-agent"
    ],
-   "stars": 9611,
+   "stars": 9613,
    "forks": 1449,
    "pushedAt": "2026-12-29T12:20:13Z",
    "createdAt": "2026-12-14T22:23:08Z",
@@ -11868,7 +11868,7 @@
     "claude-code",
     "wayland"
    ],
-   "stars": 6983,
+   "stars": 6984,
    "forks": 787,
    "pushedAt": "2026-12-29T09:25:20Z",
    "createdAt": "2026-12-15T09:45:49Z",

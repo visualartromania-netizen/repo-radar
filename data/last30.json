@@ -1,0 +1,233 @@
+{
+ "date": "2026-12-29",
+ "topics": [
+  {
+   "topic": "Claude Code skills",
+   "sources": {
+    "hackernews": "ok",
+    "reddit": "unreachable"
+   },
+   "items": [
+    {
+     "source": "hackernews",
+     "title": "Ask HN: Where did you move to from Claude Code",
+     "url": "https://news.ycombinator.com/item?id=51002896",
+     "date": "2026-12-22",
+     "score": 1419,
+     "comments": null
+    },
+    {
+     "source": "hackernews",
+     "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+     "url": "https://getfrostbyte.dev/?via=hn",
+     "date": "2026-12-07",
+     "score": 58,
+     "comments": null
+    },
+    {
+     "source": "hackernews",
+     "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+     "url": "https://github.com/day50-dev/unrefuse",
+     "date": "2026-12-22",
+     "score": 144,
+     "comments": null
+    },
+    {
+     "source": "hackernews",
+     "title": "Show HN: Hotline – Text or call local Claude Code and Codex from your phone",
+     "url": "https://github.com/1broseidon/hotline",
+     "date": "2026-12-08",
+     "score": 9,
+     "comments": null
+    },
+    {
+     "source": "hackernews",
+     "title": "Bun 1.5: the compiler behind Claude Code's 40% memory cut opens to everyone",
+     "url": "https://thenewstack.io/bun-javascript-aot-compiler/",
+     "date": "2026-12-20",
+     "score": 28,
+     "comments": null
+    },
+    {
+     "source": "hackernews",
+     "title": "Show HN: Noyce; local first app to switch from Claude Code to Codex in same chat",
+     "url": "https://github.com/NoyceDev/noyce",
+     "date": "2026-12-21",
+     "score": 8,
+     "comments": null
+    }
+   ]
+  },
+  {
+   "topic": "MCP server",
+   "sources": {
+    "hackernews": "ok",
+    "reddit": "unreachable"
+   },
+   "items": [
+    {
+     "source": "hackernews",
+     "title": "Brazil's Nubank will provide an MCP server for AI agents",
+     "url": "https://nu-mcp.nubank.com.br/?lang=en",
+     "date": "2026-12-15",
+     "score": 133,
+     "comments": null
+    },
+    {
+     "source": "hackernews",
+     "title": "Compute on Demand – P2P GPU Compute Marketplace and MCP Server on Base",
+     "url": "https://github.com/Pinchloaf/compute-on-demand-mainnet",
+     "date": "2026-12-27",
+     "score": 10,
+     "comments": null
+    },
+    {
+     "source": "hackernews",
+     "title": "Show HN: SNMP Browser for Windows with a built-in MCP server",
+     "url": "https://apps.microsoft.com/detail/9nhbn8pj63ff?hl=en-US&gl=US",
+     "date": "2026-12-26",
+     "score": 5,
+     "comments": null
+    },
+    {
+     "source": "hackernews",
+     "title": "Why Aside Stops Clicking: Inside Aside's CLI, MCP Server, and Sandboxed REPL",
+     "url": "https://gist.github.com/laudebugs/ddfd3f39500e035b9586268d4bca178a",
+     "date": "2026-12-26",
+     "score": 3,
+     "comments": null
+    },
+    {
+     "source": "hackernews",
+     "title": "Claude × Codex: an MCP server that lets Claude draw via the Codex desktop app",
+     "url": "https://github.com/x0doit/claude-codex-mcp",
+     "date": "2026-12-18",
+     "score": 4,
+     "comments": null
+    },
+    {
+     "source": "hackernews",
+     "title": "Show HN: Sniperp – 7venue perp microstructure terminal and MCP server",
+     "url": "https://sniperp.com/",
+     "date": "2026-12-18",
+     "score": 3,
+     "comments": null
+    }
+   ]
+  },
+  {
+   "topic": "open source AI coding agent",
+   "sources": {
+    "hackernews": "ok",
+    "reddit": "unreachable"
+   },
+   "items": [
+    {
+     "source": "hackernews",
+     "title": "Show HN: Mobaide – Use coding agents on all your computers without SSH",
+     "url": "https://github.com/syrax90/mobaide",
+     "date": "2026-12-25",
+     "score": 8,
+     "comments": null
+    },
+    {
+     "source": "hackernews",
+     "title": "Show HN: Dial AI Coding Agent",
+     "url": "https://dial.rootatlas.dev/",
+     "date": "2026-12-01",
+     "score": 5,
+     "comments": null
+    },
+    {
+     "source": "hackernews",
+     "title": "Show HN: OpenSpans – Open-source router for AI agent traces, in Rust",
+     "url": "https://github.com/openspans/openspans",
+     "date": "2026-12-17",
+     "score": 7,
+     "comments": null
+    },
+    {
+     "source": "hackernews",
+     "title": "Show HN: Open-source guardrails for AI coding agents",
+     "url": "https://github.com/sigmashakeinc/sigmashake",
+     "date": "2026-12-21",
+     "score": 3,
+     "comments": null
+    },
+    {
+     "source": "hackernews",
+     "title": "Phil, AI Agents for Android Phones",
+     "url": "https://news.ycombinator.com/item?id=51023703",
+     "date": "2026-12-23",
+     "score": 5,
+     "comments": null
+    },
+    {
+     "source": "hackernews",
+     "title": "Show HN: Roomkey – Automatic Git worktree management for AI coding agents",
+     "url": "https://github.com/rehearsal-labs/roomkey",
+     "date": "2026-12-21",
+     "score": 3,
+     "comments": null
+    }
+   ]
+  },
+  {
+   "topic": "text to SQL agent",
+   "sources": {
+    "hackernews": "ok",
+    "reddit": "unreachable"
+   },
+   "items": [
+    {
+     "source": "hackernews",
+     "title": "Show HN: Dockazor – a Mac app to run coding agents in parallel",
+     "url": "https://www.dockazor.com/",
+     "date": "2026-12-17",
+     "score": 14,
+     "comments": null
+    },
+    {
+     "source": "hackernews",
+     "title": "Show HN: Hotline – Text or call local Claude Code and Codex from your phone",
+     "url": "https://github.com/1broseidon/hotline",
+     "date": "2026-12-08",
+     "score": 9,
+     "comments": null
+    },
+    {
+     "source": "hackernews",
+     "title": "Show HN: We built this TUI to avoid Claude Code lock-in (or codex agy Grok etc.)",
+     "url": "https://noricli.dev",
+     "date": "2026-12-28",
+     "score": 4,
+     "comments": null
+    },
+    {
+     "source": "hackernews",
+     "title": "I wanted Git push homelab main. Now I just text my agent",
+     "url": "https://dylanswartz.com/blog/heroku-is-not-the-vibe/",
+     "date": "2026-12-24",
+     "score": 3,
+     "comments": null
+    },
+    {
+     "source": "hackernews",
+     "title": "Show HN: Connect AI agents to iMessage from your iPhone, no Mac needed",
+     "url": "https://misento.app/agents",
+     "date": "2026-12-08",
+     "score": 3,
+     "comments": null
+    },
+    {
+     "source": "hackernews",
+     "title": "Show HN: Dez – AI multimedia studio in a plain text editor",
+     "url": "https://github.com/taoeffect/dez",
+     "date": "2026-12-15",
+     "score": 4,
+     "comments": null
+    }
+   ]
+  }
+ ]
+}

@@ -36,7 +36,7 @@
     "voice-control",
     "windows"
    ],
-   "stars": 46694,
+   "stars": 46695,
    "forks": 7650,
    "pushedAt": "2026-12-29T08:37:34Z",
    "createdAt": "2026-12-15T00:03:35Z",
@@ -81,7 +81,7 @@
     "uncensored",
     "uncensored-ai"
    ],
-   "stars": 9514,
+   "stars": 9515,
    "forks": 1054,
    "pushedAt": "2026-12-28T07:22:11Z",
    "createdAt": "2026-12-10T16:25:28Z",
@@ -110,7 +110,7 @@
    "repo": "the-shop/mitnc",
    "description": "MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating",
    "topics": [],
-   "stars": 25991,
+   "stars": 25992,
    "forks": 742,
    "pushedAt": "2026-12-28T10:53:04Z",
    "createdAt": "2026-12-19T13:24:49Z",
@@ -154,7 +154,7 @@
     "reinforcement-learning",
     "rl-environment"
    ],
-   "stars": 9950,
+   "stars": 9952,
    "forks": 986,
    "pushedAt": "2026-12-29T02:51:49Z",
    "createdAt": "2026-12-06T05:12:35Z",
@@ -250,7 +250,7 @@
   "firstSeen": "2026-12-29",
   "lastSeen": "2026-12-29",
   "signals": {
-   "crestere": "417 stele pe zi de la lansare (18 zile)",
+   "crestere": "418 stele pe zi de la lansare (18 zile)",
    "adoptare": "6 contributori, 168 fork-uri, are release"
   },
   "groups": [
@@ -271,7 +271,7 @@
     "python",
     "typescript"
    ],
-   "stars": 7514,
+   "stars": 7516,
    "forks": 168,
    "pushedAt": "2026-12-29T10:23:32Z",
    "createdAt": "2026-12-10T07:24:56Z",
@@ -302,7 +302,7 @@
    "repo": "sai2fast/zword",
    "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
    "topics": [],
-   "stars": 7191,
+   "stars": 7192,
    "forks": 919,
    "pushedAt": "2026-12-28T21:30:58Z",
    "createdAt": "2026-12-07T06:58:03Z",
@@ -517,7 +517,7 @@
     "harness-engineering"
    ],
    "stars": 4444,
-   "forks": 361,
+   "forks": 362,
    "pushedAt": "2026-12-29T06:44:01Z",
    "createdAt": "2026-12-04T16:03:58Z",
    "archived": false,
@@ -533,7 +533,7 @@
   "firstSeen": "2026-12-29",
   "lastSeen": "2026-12-29",
   "signals": {
-   "crestere": "1539 stele pe zi de la lansare (3 zile)",
+   "crestere": "1540 stele pe zi de la lansare (3 zile)",
    "adoptare": "10 contributori, 337 fork-uri, are release"
   },
   "groups": [
@@ -556,7 +556,7 @@
     "selenium",
     "web-scraping"
    ],
-   "stars": 4616,
+   "stars": 4619,
    "forks": 337,
    "pushedAt": "2026-12-29T12:08:28Z",
    "createdAt": "2026-12-25T22:36:33Z",
@@ -610,7 +610,7 @@
     "mqtt",
     "self-hosted"
    ],
-   "stars": 20799,
+   "stars": 20800,
    "forks": 1971,
    "pushedAt": "2026-12-29T11:56:59Z",
    "createdAt": "2026-11-07T16:45:16Z",
@@ -662,7 +662,7 @@
     "youtube",
     "post-to-code"
    ],
-   "stars": 12816,
+   "stars": 12818,
    "forks": 825,
    "pushedAt": "2026-12-29T06:58:40Z",
    "createdAt": "2026-11-19T07:20:33Z",
@@ -1012,8 +1012,8 @@
     "motion-graphics",
     "voxel"
    ],
-   "stars": 4399,
-   "forks": 678,
+   "stars": 4402,
+   "forks": 679,
    "pushedAt": "2026-12-14T01:59:55Z",
    "createdAt": "2026-11-01T02:53:31Z",
    "archived": false,
@@ -1163,9 +1163,9 @@
    "archived": false,
    "license": "Apache-2.0",
    "release": {
-    "tag": "v2026.1229.6",
-    "date": "2026-12-29T12:12:30Z",
-    "url": "https://github.com/DIYgod/pinky/releases/tag/v2026.1229.6"
+    "tag": "v2026.1229.7",
+    "date": "2026-12-29T12:25:07Z",
+    "url": "https://github.com/DIYgod/pinky/releases/tag/v2026.1229.7"
    },
    "branch": "main",
    "head": "f318fbd9eeb25f8d2319f7751f4c32144c214197"
@@ -1297,7 +1297,7 @@
     "unity"
    ],
    "stars": 3269,
-   "forks": 261,
+   "forks": 262,
    "pushedAt": "2026-12-29T09:22:56Z",
    "createdAt": "2026-11-20T14:32:43Z",
    "archived": false,
@@ -1619,7 +1619,7 @@
     "deepseek-harness",
     "dsh-plugin"
    ],
-   "stars": 2833,
+   "stars": 2834,
    "forks": 577,
    "pushedAt": "2026-12-29T12:18:42Z",
    "createdAt": "2026-12-14T16:35:31Z",
@@ -1721,9 +1721,9 @@
     "team-chat",
     "grok-bot-alternative"
    ],
-   "stars": 2510,
+   "stars": 2511,
    "forks": 549,
-   "pushedAt": "2026-12-29T12:16:30Z",
+   "pushedAt": "2026-12-29T12:22:49Z",
    "createdAt": "2026-11-09T00:50:28Z",
    "archived": false,
    "license": "AGPL-3.0",
@@ -1733,7 +1733,7 @@
     "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/v0.1.43"
    },
    "branch": "main",
-   "head": "8c10c6fdcb2fba286be14d66e9df07b8b25df596"
+   "head": "50fc16b468b109210eac6ad67b514123430b593b"
   }
  },
  "kubai087/kubai-icons": {
@@ -1868,7 +1868,7 @@
     "threejs",
     "webgl"
    ],
-   "stars": 1594,
+   "stars": 1597,
    "forks": 94,
    "pushedAt": "2026-12-29T12:13:26Z",
    "createdAt": "2026-12-11T07:48:09Z",
@@ -2251,8 +2251,8 @@
     "python",
     "model-context-protocol"
    ],
-   "stars": 14183,
-   "forks": 993,
+   "stars": 14186,
+   "forks": 992,
    "pushedAt": "2026-12-28T15:57:53Z",
    "createdAt": "2026-11-26T17:53:07Z",
    "archived": false,
@@ -2301,7 +2301,7 @@
     "context-database",
     "memory-management"
    ],
-   "stars": 2013,
+   "stars": 2014,
    "forks": 142,
    "pushedAt": "2026-12-29T12:13:27Z",
    "createdAt": "2026-12-07T09:34:39Z",
@@ -2921,7 +2921,7 @@
   "firstSeen": "2026-12-29",
   "lastSeen": "2026-12-29",
   "signals": {
-   "crestere": "1190 stele pe zi de la lansare (1 zile)"
+   "crestere": "1209 stele pe zi de la lansare (1 zile)"
   },
   "groups": [
    "stele"
@@ -2947,7 +2947,7 @@
     "video-generation",
     "windows"
    ],
-   "stars": 1190,
+   "stars": 1209,
    "forks": 34,
    "pushedAt": "2026-12-29T10:59:01Z",
    "createdAt": "2026-12-29T09:47:29Z",
@@ -3866,7 +3866,7 @@
     "motion-design",
     "remotion"
    ],
-   "stars": 15545,
+   "stars": 15546,
    "forks": 986,
    "pushedAt": "2026-12-26T18:28:23Z",
    "createdAt": "2026-09-28T22:57:22Z",
@@ -3920,7 +3920,7 @@
     "wgpu",
     "windows"
    ],
-   "stars": 7081,
+   "stars": 7083,
    "forks": 565,
    "pushedAt": "2026-12-29T12:08:54Z",
    "createdAt": "2026-10-18T18:08:48Z",
@@ -3954,7 +3954,7 @@
    "repo": "NVIDIA/NOCA",
    "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
    "topics": [],
-   "stars": 14219,
+   "stars": 14221,
    "forks": 1280,
    "pushedAt": "2026-12-29T00:15:38Z",
    "createdAt": "2026-07-21T22:04:12Z",
@@ -4045,8 +4045,8 @@
    "repo": "openai/math",
    "description": "",
    "topics": [],
-   "stars": 22336,
-   "forks": 2359,
+   "stars": 22337,
+   "forks": 2360,
    "pushedAt": "2026-12-27T07:10:02Z",
    "createdAt": "2026-10-06T21:47:02Z",
    "archived": false,
