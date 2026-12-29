@@ -1,0 +1,96 @@
+name: radar
+on:
+  schedule:
+    - cron: '12 7 * * 0-5'
+      timezone: Europe/Bucharest
+    - cron: '12 7 * * 6' # sâmbăta rulează și last30days
+      timezone: Europe/Bucharest
+  workflow_dispatch:
+    inputs:
+      last30days:
+        description: Rulează și last30days
+        type: boolean
+        default: true
+
+permissions: {}
+concurrency:
+  group: radar
+  cancel-in-progress: false
+
+env:
+  # Versiune fixată intenționat. O schimbi manual după ce citești modificările.
+  LAST30_SHA: d95277f2d684b4004383158cd71772e82dfd5cdb # 5.1.2
+
+jobs:
+  last30:
+    # Codul altcuiva rulează separat, fără drept de scriere în acest repo.
+    if: github.event_name == 'workflow_dispatch' && inputs.last30days || github.event.schedule == '12 7 * * 6'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.13'
+      - name: Descarcă last30days la versiunea fixată
+        run: |
+          git init -q skill && cd skill
+          git fetch -q --depth 1 https://github.com/mvanhorn/last30days-skill "$LAST30_SHA"
+          git checkout -q FETCH_HEAD
+      - name: Caută discuțiile din ultimele 30 de zile
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p out
+          i=0
+          while IFS= read -r topic; do
+            i=$((i+1))
+            timeout 360 python3 skill/skills/last30days/scripts/last30days.py "$topic" \
+              --emit=json --quick --search reddit,hackernews,github --output "out/$i.json" \
+              > /dev/null 2> "out/$i.log" || echo "::warning::last30days a eșuat pentru: $topic"
+            tail -n 12 "out/$i.log"
+          done <<'TOPICS'
+          new Claude Code skills GitHub repo
+          best new MCP server GitHub repo
+          new open source AI coding agent GitHub repo
+          text to SQL AI agent GitHub repo
+          TOPICS
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: last30
+          path: out/*.json
+          if-no-files-found: ignore
+          retention-days: 14
+
+  collect:
+    needs: last30
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        if: needs.last30.result == 'success'
+        continue-on-error: true
+        with:
+          name: last30
+          path: last30
+      - run: node --test test/*.test.ts
+      - run: node src/collect.ts
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Salvează datele
+        run: |
+          git config user.name repo-radar
+          git config user.email actions@users.noreply.github.com
+          git add data
+          git diff --cached --quiet || git commit -q -m "date $(TZ=Europe/Bucharest date +%F)"
+          git pull -q --rebase
+          git push -q

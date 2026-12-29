@@ -1,0 +1,80 @@
+"""Pregătește scrierea în Sheet: compară exportul .xlsx cu data/latest.json.
+
+    python3 -I plan_sheet.py lista.xlsx latest.json plan.json
+
+Nu scrie nimic în Sheet. Se oprește cu eroare dacă datele sunt vechi sau dacă ar dispărea rânduri.
+"""
+import json
+import sys
+from datetime import datetime, timezone
+
+import openpyxl
+
+MAIN, DATA, LOG = "Skill-uri și repo-uri", "Date zilnice", "Jurnal"
+DATA_COLS = ["key", "status", "stars", "g7", "g30", "hype", "pushed", "license",
+             "release", "releaseDate", "risk", "riskText", "riskUrl", "checked"]
+QUIET = {"Versiune nouă", "Fișiere sensibile"}  # în jurnal doar pentru ce folosești sau ai de testat
+
+
+def stop(msg):
+    print("STOP:", msg)
+    sys.exit(1)
+
+
+def table(ws):
+    rows = ws.iter_rows(values_only=True)
+    head = [str(c).strip() if c is not None else "" for c in next(rows)]
+    return [dict(zip(head, r)) for r in rows if any(c not in (None, "") for c in r)]
+
+
+def cell(v):
+    if v is None or v == "":
+        return None
+    # Textele vin de pe internet: nu trebuie citite ca formule.
+    return "'" + v if isinstance(v, str) and v[0] in "=+-@'" else v
+
+
+def main(xlsx, latest, out):
+    d = json.load(open(latest, encoding="utf-8"))
+    age = (datetime.now(timezone.utc) - datetime.fromisoformat(d["generatedAt"].replace("Z", "+00:00"))).total_seconds() / 3600
+    if age > 30:
+        stop(f"colectorul nu a mai rulat de {age:.0f} ore")
+    wb = openpyxl.load_workbook(xlsx, data_only=True)
+    main_rows, old, log = (table(wb[n]) for n in (MAIN, DATA, LOG))
+    by_key = {r["key"].lower(): r for r in d["rows"]}
+    listed = {str(r["Link GitHub"]).lower(): r for r in main_rows if r.get("Link GitHub")}
+
+    lost = [r["Link"] for r in old if r.get("Link") and str(r["Link"]).lower() not in by_key]
+    if lost:
+        stop(f"din datele noi lipsesc {len(lost)} repo-uri urmărite: {lost[:5]}")
+
+    used = {k for k, r in listed.items()
+            if str(r.get("Verdict") or "")[:1] in "12" and r.get("Verdict") or r.get("Decizia mea") in ("Instalat", "De testat")}
+    have = {(str(r.get("Link")).lower(), str(r.get("Tip")), str(r.get("Ce s-a schimbat"))) for r in log}
+    journal = []
+    for e in sorted(d["events"], key=lambda e: e["date"], reverse=True):
+        k = e["key"].lower()
+        if e["kind"] in QUIET and k not in used:
+            continue
+        if (k, e["kind"], e["text"]) in have:
+            continue
+        journal.append({**e, "repo": by_key[k]["repo"] if k in by_key else e["key"],
+                        "verdict": listed.get(k, {}).get("Verdict"), "decizia_mea": listed.get(k, {}).get("Decizia mea")})
+    plan = {
+        "date": d["date"], "problems": d["problems"], "problemCount": d["problemCount"], "last30days": d["last30days"],
+        "main_rows": len(main_rows), "main_last_row": wb[MAIN].max_row,
+        "data_range": f"A2:N{len(d['rows']) + 1}",
+        "data_rows": [[cell(r[c]) for c in DATA_COLS] for r in d["rows"]],
+        "journal_new": journal,
+        "add_to_main": [r for r in d["rows"] if r["key"].lower() not in listed],
+        "not_tracked": [k for k in listed if k not in by_key],
+        "candidates": d["candidates"],
+        "status_changes": [
+            {"repo": by_key[str(r["Link"]).lower()]["repo"], "din": r.get("Status"), "in": by_key[str(r["Link"]).lower()]["status"]}
+            for r in old if r.get("Link") and r.get("Status") != by_key[str(r["Link"]).lower()]["status"]],
+    }
+    json.dump(plan, open(out, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print(json.dumps({k: (len(v) if isinstance(v, list) else v) for k, v in plan.items()}, ensure_ascii=False, indent=1))
+
+
+main(*sys.argv[1:4])

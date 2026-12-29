@@ -1,0 +1,973 @@
+[
+ {
+  "key": "https://github.com/mattpocock/skills",
+  "repo": "mattpocock/skills",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/rebelytics/one-skill-to-rule-them-all",
+  "repo": "rebelytics/one-skill-to-rule-them-all",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/Graphify-Labs/graphify",
+  "repo": "Graphify-Labs/graphify",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială",
+  "packages": [
+   "pypi:graphifyy"
+  ]
+ },
+ {
+  "key": "https://github.com/bradautomates/claude-video",
+  "repo": "bradautomates/claude-video",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/hugohe3/ppt-master",
+  "repo": "hugohe3/ppt-master",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/cloudflare/security-audit-skill",
+  "repo": "cloudflare/security-audit-skill",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/microsoft/playwright-cli",
+  "repo": "microsoft/playwright-cli",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială",
+  "packages": [
+   "npm:@playwright/cli"
+  ]
+ },
+ {
+  "key": "https://github.com/obra/superpowers",
+  "repo": "obra/superpowers",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/cathrynlavery/diagram-design",
+  "repo": "cathrynlavery/diagram-design",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/tt-a1i/archify",
+  "repo": "tt-a1i/archify",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/pbakaus/impeccable",
+  "repo": "pbakaus/impeccable",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială",
+  "packages": [
+   "npm:impeccable"
+  ]
+ },
+ {
+  "key": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+  "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/heygen-com/hyperframes",
+  "repo": "heygen-com/hyperframes",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/lemomo-ai/lemo-opuscar",
+  "repo": "lemomo-ai/lemo-opuscar",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/jarrodwatts/claude-hud",
+  "repo": "jarrodwatts/claude-hud",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/vercel-labs/skills",
+  "repo": "vercel-labs/skills",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială",
+  "packages": [
+   "npm:skills"
+  ]
+ },
+ {
+  "key": "https://github.com/blader/humanizer",
+  "repo": "blader/humanizer",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/DietrichGebert/ponytail",
+  "repo": "DietrichGebert/ponytail",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/multica-ai/andrej-karpathy-skills",
+  "repo": "multica-ai/andrej-karpathy-skills",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/anthropics/knowledge-work-plugins",
+  "repo": "anthropics/knowledge-work-plugins",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/DannyMac180/skills",
+  "repo": "DannyMac180/skills",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/openai/codex-plugin-cc",
+  "repo": "openai/codex-plugin-cc",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/superdesigndev/treg",
+  "repo": "superdesigndev/treg",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/upstash/context7",
+  "repo": "upstash/context7",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială",
+  "packages": [
+   "npm:ctx7"
+  ]
+ },
+ {
+  "key": "https://github.com/thedotmack/claude-mem",
+  "repo": "thedotmack/claude-mem",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială",
+  "packages": [
+   "npm:claude-mem"
+  ]
+ },
+ {
+  "key": "https://github.com/hindsightai/hindsight",
+  "repo": "hindsightai/hindsight",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/JuliusBrussee/caveman",
+  "repo": "JuliusBrussee/caveman",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/headroomlabs-ai/headroom",
+  "repo": "headroomlabs-ai/headroom",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială",
+  "packages": [
+   "pypi:headroom-ai"
+  ]
+ },
+ {
+  "key": "https://github.com/affaan-m/ECC",
+  "repo": "affaan-m/ECC",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/garrytan/gstack",
+  "repo": "garrytan/gstack",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/addyosmani/agent-skills",
+  "repo": "addyosmani/agent-skills",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/bmad-code-org/BMAD-METHOD",
+  "repo": "bmad-code-org/BMAD-METHOD",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/KnowifyLab/Understand-Anything",
+  "repo": "KnowifyLab/Understand-Anything",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/cloudspannerecosystem/spannercg",
+  "repo": "cloudspannerecosystem/spannercg",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/anthropics/skills",
+  "repo": "anthropics/skills",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/anthropics/claude-cookbooks",
+  "repo": "anthropics/claude-cookbooks",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/vercel-labs/agent-browser",
+  "repo": "vercel-labs/agent-browser",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/vercel-labs/agent-desktop",
+  "repo": "vercel-labs/agent-desktop",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială",
+  "packages": [
+   "npm:agent-desktop"
+  ]
+ },
+ {
+  "key": "https://github.com/pingdotgg/t3code",
+  "repo": "pingdotgg/t3code",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială",
+  "packages": [
+   "npm:t3"
+  ]
+ },
+ {
+  "key": "https://github.com/herdrdev/herdr",
+  "repo": "herdrdev/herdr",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/paperclipai/paperclip",
+  "repo": "paperclipai/paperclip",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/danielmiessler/LifeOS",
+  "repo": "danielmiessler/LifeOS",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/n8n-io/n8n",
+  "repo": "n8n-io/n8n",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială",
+  "packages": [
+   "npm:n8n"
+  ]
+ },
+ {
+  "key": "https://github.com/ComposioHQ/composio",
+  "repo": "ComposioHQ/composio",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/crewAIInc/crewAI",
+  "repo": "crewAIInc/crewAI",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială",
+  "packages": [
+   "pypi:crewai"
+  ]
+ },
+ {
+  "key": "https://github.com/microsoft/FreeHand",
+  "repo": "microsoft/FreeHand",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/lfnovo/open-notebook",
+  "repo": "lfnovo/open-notebook",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/THU-MAIC/OpenMAIC",
+  "repo": "THU-MAIC/OpenMAIC",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/mvanhorn/last30days-skill",
+  "repo": "mvanhorn/last30days-skill",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/Panniantong/Agent-Reach",
+  "repo": "Panniantong/Agent-Reach",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/firecrawl/firecrawl",
+  "repo": "firecrawl/firecrawl",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/D4Vinci/Scrapling",
+  "repo": "D4Vinci/Scrapling",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială",
+  "packages": [
+   "pypi:scrapling"
+  ]
+ },
+ {
+  "key": "https://github.com/ethanplusai/sellbird",
+  "repo": "ethanplusai/sellbird",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/coreyhaines31/marketingskills",
+  "repo": "coreyhaines31/marketingskills",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/every-app/open-seo",
+  "repo": "every-app/open-seo",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/career-ops-hq/career-ops",
+  "repo": "career-ops-hq/career-ops",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/UditAkhourii/adhd",
+  "repo": "UditAkhourii/adhd",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/mankidev/antialgorithm",
+  "repo": "mankidev/antialgorithm",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/Leonxlnx/taste-skill",
+  "repo": "Leonxlnx/taste-skill",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/VoltAgent/awesome-design-md",
+  "repo": "VoltAgent/awesome-design-md",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/emilkowalski/skills",
+  "repo": "emilkowalski/skills",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/dickwu/apple-design-skill",
+  "repo": "dickwu/apple-design-skill",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/vercel-labs/agent-skills",
+  "repo": "vercel-labs/agent-skills",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/nexu-io/open-design",
+  "repo": "nexu-io/open-design",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/zarazhangrui/frontend-slides",
+  "repo": "zarazhangrui/frontend-slides",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/JCodesMore/ai-website-cloner-template",
+  "repo": "JCodesMore/ai-website-cloner-template",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/zanwei/design-dna",
+  "repo": "zanwei/design-dna",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/21st-dev/magic-mcp",
+  "repo": "21st-dev/magic-mcp",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/shadcn-ui/ui",
+  "repo": "shadcn-ui/ui",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială",
+  "packages": [
+   "npm:shadcn"
+  ]
+ },
+ {
+  "key": "https://github.com/greensock/gsap-skills",
+  "repo": "greensock/gsap-skills",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/CloudAI-X/threejs-skills",
+  "repo": "CloudAI-X/threejs-skills",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/LottieFiles/motion-design-skill",
+  "repo": "LottieFiles/motion-design-skill",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/AThevon/genjutsu",
+  "repo": "AThevon/genjutsu",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/scrolltide/ai-studio-skill",
+  "repo": "scrolltide/ai-studio-skill",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/Aaryan1524/Visualize",
+  "repo": "Aaryan1524/Visualize",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/OpenMontageInc/OpenMontage",
+  "repo": "OpenMontageInc/OpenMontage",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/remotion-dev/remotion",
+  "repo": "remotion-dev/remotion",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială",
+  "packages": [
+   "npm:create-video"
+  ]
+ },
+ {
+  "key": "https://github.com/CK42BB/vox-explainer-skill",
+  "repo": "CK42BB/vox-explainer-skill",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/cloveric/claude-drawing-skill",
+  "repo": "cloveric/claude-drawing-skill",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/bangtutorial/bang-motion",
+  "repo": "bangtutorial/bang-motion",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/Jakeschincariol/youtube-agent-skill",
+  "repo": "Jakeschincariol/youtube-agent-skill",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/latent-spaces/brag",
+  "repo": "latent-spaces/brag",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/debpalash/VoiceStudio",
+  "repo": "debpalash/VoiceStudio",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/resemble-ai/chatterbox",
+  "repo": "resemble-ai/chatterbox",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/cjpais/Handy",
+  "repo": "cjpais/Handy",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/SYSTRAN/faster-whisper",
+  "repo": "SYSTRAN/faster-whisper",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială",
+  "packages": [
+   "pypi:faster-whisper"
+  ]
+ },
+ {
+  "key": "https://github.com/ollama/ollama",
+  "repo": "ollama/ollama",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/magnitudedev/magnitude",
+  "repo": "magnitudedev/magnitude",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/yt-dlp/yt-dlp",
+  "repo": "yt-dlp/yt-dlp",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială",
+  "packages": [
+   "pypi:yt-dlp"
+  ]
+ },
+ {
+  "key": "https://github.com/gitroomhq/postiz-app",
+  "repo": "gitroomhq/postiz-app",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/biomejs/biome",
+  "repo": "biomejs/biome",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială",
+  "packages": [
+   "npm:@biomejs/biome"
+  ]
+ },
+ {
+  "key": "https://github.com/vitest-dev/vitest",
+  "repo": "vitest-dev/vitest",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială",
+  "packages": [
+   "npm:vitest"
+  ]
+ },
+ {
+  "key": "https://github.com/getarcaneapp/arcane",
+  "repo": "getarcaneapp/arcane",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/alyssaxuu/screenity",
+  "repo": "alyssaxuu/screenity",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/localsend/localsend",
+  "repo": "localsend/localsend",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/Genymobile/scrcpy",
+  "repo": "Genymobile/scrcpy",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/astral-sh/uv",
+  "repo": "astral-sh/uv",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/gsd-build/get-shit-done",
+  "repo": "gsd-build/get-shit-done",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/FlowiseAI/Flowise",
+  "repo": "FlowiseAI/Flowise",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/ClipsAI/clipsai",
+  "repo": "ClipsAI/clipsai",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/karpathy/autoresearch",
+  "repo": "karpathy/autoresearch",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/morluto/rea",
+  "repo": "morluto/rea",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/BaaRai/ARTEX",
+  "repo": "BaaRai/ARTEX",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/dyad-sh/dyad",
+  "repo": "dyad-sh/dyad",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/hexabot-ai/Hexabot",
+  "repo": "hexabot-ai/Hexabot",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/wrong-nebula/sculta",
+  "repo": "wrong-nebula/sculta",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/TauricResearch/TradingAgents",
+  "repo": "TauricResearch/TradingAgents",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/openbq-org/OpenBB",
+  "repo": "openbq-org/OpenBB",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/microsoft/qlib",
+  "repo": "microsoft/qlib",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/goldmansachs/gs-quant",
+  "repo": "goldmansachs/gs-quant",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/janestreet/agent_skills",
+  "repo": "janestreet/agent_skills",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/alpacahq/alpaca-mcp-server",
+  "repo": "alpacahq/alpaca-mcp-server",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/HKUDS/Vibe-Trading",
+  "repo": "HKUDS/Vibe-Trading",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/Jakeschincariol/day-trader-skill",
+  "repo": "Jakeschincariol/day-trader-skill",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/bilawalsidhu/gods-eye-view",
+  "repo": "bilawalsidhu/gods-eye-view",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/koala73/worldmonitor",
+  "repo": "koala73/worldmonitor",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/Ray-lea/Argus",
+  "repo": "Ray-lea/Argus",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/coworkinc/mailflare",
+  "repo": "coworkinc/mailflare",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/jingyaogong/minimind",
+  "repo": "jingyaogong/minimind",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/kando-menu/kando",
+  "repo": "kando-menu/kando",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/readest/readest",
+  "repo": "readest/readest",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/Tichau/FileConverter",
+  "repo": "Tichau/FileConverter",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/oven-sh/bun",
+  "repo": "oven-sh/bun",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/astral-sh/ruff",
+  "repo": "astral-sh/ruff",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/casey/just",
+  "repo": "casey/just",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/jdx/mise",
+  "repo": "jdx/mise",
+  "id": null,
+  "added": "2026-12-28",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/elvarofficial/teardown",
+  "repo": "elvarofficial/teardown",
+  "id": null,
+  "added": "2026-12-29",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/wheresryan22/anatomy",
+  "repo": "wheresryan22/anatomy",
+  "id": null,
+  "added": "2026-12-29",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/AirsupHQ/factory-skill",
+  "repo": "AirsupHQ/factory-skill",
+  "id": null,
+  "added": "2026-12-29",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/Aryanutkarsh/SeeCode",
+  "repo": "Aryanutkarsh/SeeCode",
+  "id": null,
+  "added": "2026-12-29",
+  "source": "lista inițială"
+ },
+ {
+  "key": "https://github.com/Garinmckayl/anima",
+  "repo": "Garinmckayl/anima",
+  "id": null,
+  "added": "2026-12-29",
+  "source": "lista inițială"
+ }
+]

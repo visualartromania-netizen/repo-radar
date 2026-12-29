@@ -1,0 +1,4 @@
+node_modules/
+last30/
+*.xlsx
+__pycache__/
