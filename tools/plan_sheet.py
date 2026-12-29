@@ -1,9 +1,10 @@
 """Pregătește scrierea în Sheet: compară exportul .xlsx cu data/latest.json.
 
-    python3 -I plan_sheet.py lista.xlsx latest.json plan.json
+    python3 -I plan_sheet.py lista.xlsx latest.json plan.json import.csv
 
 Nu scrie nimic în Sheet. Se oprește cu eroare dacă datele sunt vechi sau dacă ar dispărea rânduri.
 """
+import csv
 import json
 import sys
 from datetime import datetime, timezone
@@ -13,6 +14,9 @@ import openpyxl
 MAIN, DATA, LOG = "Skill-uri și repo-uri", "Date zilnice", "Jurnal"
 DATA_COLS = ["key", "status", "stars", "g7", "g30", "hype", "pushed", "license",
              "release", "releaseDate", "risk", "riskText", "riskUrl", "checked"]
+TEXT_COLS = {"license", "release", "riskText"}
+HEAD = ["Link", "Status", "Stele", "Creștere 7 zile", "Creștere 30 zile", "Hype", "Ultimul commit", "Licență",
+        "Ultima versiune", "Data versiunii", "Nivel risc", "Detaliu risc", "Sursa risc", "Verificat la"]
 QUIET = {"Versiune nouă", "Fișiere sensibile"}  # în jurnal doar pentru ce folosești sau ai de testat
 
 
@@ -27,14 +31,14 @@ def table(ws):
     return [dict(zip(head, r)) for r in rows if any(c not in (None, "") for c in r)]
 
 
-def cell(v):
+def cell(col, v):
     if v is None or v == "":
-        return None
-    # Textele vin de pe internet: nu trebuie citite ca formule.
-    return "'" + v if isinstance(v, str) and v[0] in "=+-@'" else v
+        return ""
+    # Textele vin de pe internet: apostroful le ține text, nu formule, numere sau date.
+    return "'" + v if col in TEXT_COLS else v
 
 
-def main(xlsx, latest, out):
+def main(xlsx, latest, out, out_csv):
     d = json.load(open(latest, encoding="utf-8"))
     age = (datetime.now(timezone.utc) - datetime.fromisoformat(d["generatedAt"].replace("Z", "+00:00"))).total_seconds() / 3600
     if age > 30:
@@ -64,7 +68,6 @@ def main(xlsx, latest, out):
         "date": d["date"], "problems": d["problems"], "problemCount": d["problemCount"], "last30days": d["last30days"],
         "main_rows": len(main_rows), "main_last_row": wb[MAIN].max_row,
         "data_range": f"A2:N{len(d['rows']) + 1}",
-        "data_rows": [[cell(r[c]) for c in DATA_COLS] for r in d["rows"]],
         "journal_new": journal,
         "add_to_main": [r for r in d["rows"] if r["key"].lower() not in listed],
         "not_tracked": [k for k in listed if k not in by_key],
@@ -73,8 +76,12 @@ def main(xlsx, latest, out):
             {"repo": by_key[str(r["Link"]).lower()]["repo"], "din": r.get("Status"), "in": by_key[str(r["Link"]).lower()]["status"]}
             for r in old if r.get("Link") and r.get("Status") != by_key[str(r["Link"]).lower()]["status"]],
     }
+    with open(out_csv, "w", encoding="utf-8", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(HEAD)
+        w.writerows([cell(c, r[c]) for c in DATA_COLS] for r in d["rows"])
     json.dump(plan, open(out, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(json.dumps({k: (len(v) if isinstance(v, list) else v) for k, v in plan.items()}, ensure_ascii=False, indent=1))
 
 
-main(*sys.argv[1:4])
+main(*sys.argv[1:5])
