@@ -1,0 +1,106 @@
+{
+ "reviewstage/vespin": {
+  "count": 1,
+  "sources": [
+   "hackernews"
+  ],
+  "url": "https://vespin.dev/",
+  "date": "2026-12-29"
+ },
+ "luisiacc/terno": {
+  "count": 1,
+  "sources": [
+   "hackernews"
+  ],
+  "url": "https://terno.app/",
+  "date": "2026-12-29"
+ },
+ "tilework-tech/nori-cli": {
+  "count": 1,
+  "sources": [
+   "hackernews"
+  ],
+  "url": "https://noricli.dev",
+  "date": "2026-12-29"
+ },
+ "pinchloaf/compute-on-demand-mainnet": {
+  "count": 1,
+  "sources": [
+   "hackernews"
+  ],
+  "url": "https://github.com/Pinchloaf/compute-on-demand-mainnet",
+  "date": "2026-12-29"
+ },
+ "x0doit/claude-codex-mcp": {
+  "count": 1,
+  "sources": [
+   "hackernews"
+  ],
+  "url": "https://github.com/x0doit/claude-codex-mcp",
+  "date": "2026-12-29"
+ },
+ "syrax90/mobaide": {
+  "count": 1,
+  "sources": [
+   "hackernews"
+  ],
+  "url": "https://github.com/syrax90/mobaide",
+  "date": "2026-12-29"
+ },
+ "openspans/openspans": {
+  "count": 1,
+  "sources": [
+   "hackernews"
+  ],
+  "url": "https://github.com/openspans/openspans",
+  "date": "2026-12-29"
+ },
+ "davidaluu/phil": {
+  "count": 1,
+  "sources": [
+   "hackernews"
+  ],
+  "url": "https://news.ycombinator.com/item?id=51023703",
+  "date": "2026-12-29"
+ },
+ "allenjoseph05/pithio": {
+  "count": 1,
+  "sources": [
+   "hackernews"
+  ],
+  "url": "https://github.com/allenjoseph05/pithio",
+  "date": "2026-12-29"
+ },
+ "1clawai/redclaw": {
+  "count": 1,
+  "sources": [
+   "hackernews"
+  ],
+  "url": "https://github.com/1clawAI/redclaw",
+  "date": "2026-12-29"
+ },
+ "sigmashakeinc/sigmashake": {
+  "count": 1,
+  "sources": [
+   "hackernews"
+  ],
+  "url": "https://github.com/sigmashakeinc/sigmashake",
+  "date": "2026-12-29"
+ },
+ "yourappspace/yourappspace-mcp": {
+  "count": 1,
+  "sources": [
+   "hackernews"
+  ],
+  "url": "https://github.com/yourappspace/yourappspace-mcp",
+  "date": "2026-12-29"
+ },
+ "cocoindex-io/cocomem": {
+  "count": 1,
+  "sources": [
+   "hackernews"
+  ],
+  "url": "https://github.com/cocoindex-io/cocomem",
+  "date": "2026-12-29"
+ }
+}
