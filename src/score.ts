@@ -49,7 +49,7 @@ const AREAS: [string, number, RegExp][] = [
   ['Microsoft', 2, /\b(microsoft graph|microsoft 365|office 365|microsoft teams|outlook|sharepoint)\b/i],
   ['Documente', 2, /\b(docx|xlsx|pptx|excel|powerpoint|word documents?|meeting notes|transcri\w+|bpmn|diagrams?)\b/i],
   ['Claude Code', 1, /\b(claude|agent skills?|mcp)\b/i],
-  ['Aplicații web', 1, /\b(react|nestjs|typescript|next\.?js|pwa|kanban|shadcn)\b/i],
+  ['Aplicații web', 1, /\b(nestjs|shadcn|pwa|kanban|react components?|design system)\b/i],
   ['Video', 1, /\b(videos?|youtube|remotion|text-to-speech|tts|motion graphics)\b/i],
 ];
 /** Potrivirea cu temele urmărite, separată de popularitate. */

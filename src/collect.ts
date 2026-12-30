@@ -257,7 +257,7 @@ write('latest.json', {
   problems: problems.slice(0, 40), problemCount: problems.length, rows, events: recent,
   candidates: Object.values(candidates).filter((c) => c.lastSeen === today).sort((a, b) => (b.fit?.score ?? 0) - (a.fit?.score ?? 0) || b.groups.length - a.groups.length || b.meta.stars - a.meta.stars).slice(0, 40)
     .map((c) => ({ repo: c.repo, stars: c.meta.stars, description: c.meta.description, firstSeen: c.firstSeen, fit: c.fit, rate: c.rate, signals: c.signals, suspicious: suspiciousStars(c.meta) })),
-  mcpNew: Object.values(mcp).filter((s) => daysBetween(s.firstSeen, today) <= 7).sort((a, b) => (b.stars ?? 0) - (a.stars ?? 0)).slice(0, 15),
+  mcpNew: Object.values(mcp).filter((s) => daysBetween(s.firstSeen, today) <= 7 && (s.stars ?? 0) >= 5).sort((a, b) => (b.stars ?? 0) - (a.stars ?? 0)).slice(0, 15),
 });
 console.log(`${today}: ${watch.length} repo-uri, ${events.length} evenimente, ${promoted.length} noi, ${problems.length} probleme`);
 problems.slice(0, 20).forEach((p) => console.log(`  ${p}`));

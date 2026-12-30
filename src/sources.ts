@@ -38,7 +38,7 @@ export async function skillsTrending(): Promise<Set<string>> {
   return out;
 }
 
-const MCP_TOPIC = /\b(sql server|mssql|t-?sql|azure sql|microsoft graph|ms graph|microsoft 365|office 365|m365|microsoft teams|outlook|sharepoint|power ?bi|jira|erp|invoic\w*|e-?factura|manufacturing|excel)\b/i;
+const MCP_TOPIC = /\b(sql server|mssql|t-?sql|azure sql|microsoft graph|ms graph|microsoft 365|office 365|m365|microsoft teams|outlook|sharepoint|power ?bi|jira|erp|e-?factura|manufacturing)\b/i;
 export interface McpServer { name: string; description: string; repo: string; version: string; published: string; stars: number | null }
 
 export function pickMcp(x: any): McpServer | null {
@@ -50,19 +50,25 @@ export function pickMcp(x: any): McpServer | null {
   return { name: s.name, description: String(s.description ?? '').slice(0, 200), repo, version: String(s.version ?? ''), published: String(official.publishedAt ?? '').slice(0, 10), stars: null };
 }
 
-/** Servere MCP publicate sau actualizate în ultimele 3 zile, pe temele urmărite. */
+// Registrul are mii de actualizări pe zi, deci caut după nume, nu îl citesc întreg.
+const MCP_NAMES = ['mssql', 'sql-server', 'sqlserver', 'microsoft', 'm365', 'msgraph', 'graph-api', 'sharepoint', 'outlook', 'teams', 'powerbi', 'power-bi', 'jira', 'erp', 'efactura', 'manufactur'];
+
+/** Servere MCP publicate sau actualizate în ultimele 14 zile, pe temele urmărite. */
 export async function mcpRegistry(today: string): Promise<McpServer[]> {
-  const since = new Date(Date.parse(today) - 3 * DAY).toISOString();
+  const since = new Date(Date.parse(today) - 14 * DAY).toISOString();
   const out = new Map<string, McpServer>();
-  let cursor = '', seen = 0;
-  for (let page = 0; page < 60; page++) {
-    const r = await getJson<any>(`https://registry.modelcontextprotocol.io/v0.1/servers?${new URLSearchParams({ limit: '100', updated_since: since, ...(cursor && { cursor }) })}`);
-    if (!Array.isArray(r?.servers)) { problems.push('registrul MCP: răspuns lipsă sau în alt format'); break; }
-    seen += r.servers.length;
-    for (const x of r.servers) { const s = pickMcp(x); if (s) out.set(s.name, s); }
-    cursor = r.metadata?.nextCursor ?? '';
-    if (!cursor) break;
-    if (page === 59) problems.push('registrul MCP: am citit doar primele 60 de pagini');
+  let seen = 0;
+  for (const search of MCP_NAMES) {
+    let cursor = '';
+    for (let page = 0; page < 10; page++) {
+      const r = await getJson<any>(`https://registry.modelcontextprotocol.io/v0.1/servers?${new URLSearchParams({ limit: '100', version: 'latest', updated_since: since, search, ...(cursor && { cursor }) })}`);
+      if (!Array.isArray(r?.servers)) { problems.push(`registrul MCP: fără răspuns valid pentru ${search}`); break; }
+      seen += r.servers.length;
+      for (const x of r.servers) { const s = pickMcp(x); if (s) out.set(s.name, s); }
+      cursor = r.metadata?.nextCursor ?? '';
+      if (!cursor) break;
+      if (page === 9) problems.push(`registrul MCP: prea multe rezultate pentru ${search}, citite parțial`);
+    }
   }
   console.log(`registrul MCP: ${seen} intrări citite, ${out.size} pe temele urmărite`);
   return [...out.values()];
