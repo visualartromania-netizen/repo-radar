@@ -1,0 +1,2 @@
+microsoft/powerbi-modeling-mcp
+fastrepl/anarlog
