@@ -1,1 +1,308 @@
-{}
+{
+ "io.github.codevswia/mssqlcl": {
+  "name": "io.github.codevswia/mssqlcl",
+  "description": "SQL Server MCP server and CLI with zero-config VS Code and Antigravity IDE connection discovery.",
+  "repo": "codevswia/mssqlcl",
+  "version": "1.2.0",
+  "published": "2026-12-21",
+  "stars": 0,
+  "firstSeen": "2026-12-30"
+ },
+ "io.github.oguzhanpisgin/mssql-readonly-mcp": {
+  "name": "io.github.oguzhanpisgin/mssql-readonly-mcp",
+  "description": "Read-only MCP server for on-premises SQL Server: one plain SELECT, startup login check, audit log.",
+  "repo": "oguzhanpisgin/mssql-readonly-mcp",
+  "version": "0.1.2",
+  "published": "2026-12-16",
+  "stars": 0,
+  "firstSeen": "2026-12-30"
+ },
+ "com.microsoft/powerbi-modeling-mcp": {
+  "name": "com.microsoft/powerbi-modeling-mcp",
+  "description": "The Power BI Authoring MCP server lets an AI agent create and change Power BI semantic models.",
+  "repo": "microsoft/powerbi-modeling-mcp",
+  "version": "1.0.2",
+  "published": "2026-12-21",
+  "stars": 1354,
+  "firstSeen": "2026-12-30"
+ },
+ "io.github.Servosity/microsoft-graph-mcp": {
+  "name": "io.github.Servosity/microsoft-graph-mcp",
+  "description": "The maintained single-binary successor to the retiring mgc  -  every MSP-relevant Microsoft Graph",
+  "repo": "servosity/msp-skills",
+  "version": "0.2.15",
+  "published": "2026-12-24",
+  "stars": 108,
+  "firstSeen": "2026-12-30"
+ },
+ "io.github.chrischall/microsoft-teams-mcp": {
+  "name": "io.github.chrischall/microsoft-teams-mcp",
+  "description": "Microsoft Teams for Claude — read any chat or channel and its unread messages; send and react",
+  "repo": "chrischall/microsoft-teams-mcp",
+  "version": "0.20.0",
+  "published": "2026-12-28",
+  "stars": 0,
+  "firstSeen": "2026-12-30"
+ },
+ "io.github.mindstone/mcp-server-microsoft-files": {
+  "name": "io.github.mindstone/mcp-server-microsoft-files",
+  "description": "Microsoft 365 OneDrive files via Graph: list, search, get, upload, download, share, read text.",
+  "repo": "mindstone/mcp-servers",
+  "version": "0.2.3",
+  "published": "2026-12-16",
+  "stars": 15,
+  "firstSeen": "2026-12-30"
+ },
+ "io.github.mindstone/mcp-server-microsoft-mail": {
+  "name": "io.github.mindstone/mcp-server-microsoft-mail",
+  "description": "Microsoft 365 Outlook mail via Graph: read, search, send, reply, forward, draft, move, delete.",
+  "repo": "mindstone/mcp-servers",
+  "version": "0.4.8",
+  "published": "2026-12-29",
+  "stars": 15,
+  "firstSeen": "2026-12-30"
+ },
+ "io.github.sapientsai/microsoft365-mcp-server": {
+  "name": "io.github.sapientsai/microsoft365-mcp-server",
+  "description": "Microsoft 365 via Graph — mail, calendar, contacts, files, Teams, Planner, OneNote, To Do.",
+  "repo": "sapientsai/microsoft365-mcp-server",
+  "version": "1.8.1",
+  "published": "2026-12-27",
+  "stars": 1,
+  "firstSeen": "2026-12-30"
+ },
+ "io.github.WYRE-AI/m365-lighthouse-mcp": {
+  "name": "io.github.WYRE-AI/m365-lighthouse-mcp",
+  "description": "Read-only MCP server for Microsoft 365 Lighthouse (Graph beta managedTenants).",
+  "repo": "WYRE-AI/m365-lighthouse-mcp",
+  "version": "1.0.2",
+  "published": "2026-12-25",
+  "stars": 0,
+  "firstSeen": "2026-12-30"
+ },
+ "uk.tcp123/m365-tenant-lookup": {
+  "name": "uk.tcp123/m365-tenant-lookup",
+  "description": "Find a domain's Microsoft 365 tenant ID, check its M365 DNS and get Entra ID / MSAL app config.",
+  "repo": "markkirby125/tcp123-mcp-servers",
+  "version": "1.0.1",
+  "published": "2026-12-18",
+  "stars": 0,
+  "firstSeen": "2026-12-30"
+ },
+ "io.github.BiteFoundry/sharepoint": {
+  "name": "io.github.BiteFoundry/sharepoint",
+  "description": "SharePoint & OneDrive MCP server, CLI, and TUI in Rust with list rows & conditional uploads.",
+  "repo": "BiteFoundry/sharepoint",
+  "version": "0.8.3",
+  "published": "2026-12-22",
+  "stars": 0,
+  "firstSeen": "2026-12-30"
+ },
+ "io.github.BiteFoundry/outlook": {
+  "name": "io.github.BiteFoundry/outlook",
+  "description": "Microsoft Outlook mail, calendar, and tasks MCP server, CLI, and TUI in Rust with SQLite FTS5.",
+  "repo": "BiteFoundry/outlook",
+  "version": "0.9.3",
+  "published": "2026-12-22",
+  "stars": 0,
+  "firstSeen": "2026-12-30"
+ },
+ "io.github.Sp0ck0x/claude-classic-outlook": {
+  "name": "io.github.Sp0ck0x/claude-classic-outlook",
+  "description": "Read Classic Outlook on Windows and track supplier orders in Excel. Local and read-only.",
+  "repo": "Sp0ck0x/claude-classic-outlook",
+  "version": "0.5.2",
+  "published": "2026-12-17",
+  "stars": 0,
+  "firstSeen": "2026-12-30"
+ },
+ "io.github.andrew-kwak/orbit-gmail-outlook-mcp": {
+  "name": "io.github.andrew-kwak/orbit-gmail-outlook-mcp",
+  "description": "Search your Gmail and Outlook accounts and prepare replies through the Orbit app for Mac.",
+  "repo": "andrew-kwak/orbit-gmail-outlook-mcp",
+  "version": "0.3.5",
+  "published": "2026-12-29",
+  "stars": 0,
+  "firstSeen": "2026-12-30"
+ },
+ "io.github.chrischall/office-outlook-mcp": {
+  "name": "io.github.chrischall/office-outlook-mcp",
+  "description": "Outlook / Microsoft 365 for Claude — triage mail, reply, answer invites and book meetings, confirmed",
+  "repo": "chrischall/office-outlook-mcp",
+  "version": "0.19.2",
+  "published": "2026-12-23",
+  "stars": 2,
+  "firstSeen": "2026-12-30"
+ },
+ "io.github.littlebearapps/outlook-assistant": {
+  "name": "io.github.littlebearapps/outlook-assistant",
+  "description": "Microsoft Outlook MCP server — 22 tools for email, calendar, contacts, and mailbox management.",
+  "repo": "littlebearapps/outlook-assistant",
+  "version": "3.14.6",
+  "published": "2026-12-26",
+  "stars": 43,
+  "firstSeen": "2026-12-30"
+ },
+ "io.github.mpalermiti/outlook-mcp": {
+  "name": "io.github.mpalermiti/outlook-mcp",
+  "description": "Let your AI assistant work in personal Outlook.com/Hotmail/Live, within limits you set (96 tools).",
+  "repo": "mpalermiti/outlook-mcp",
+  "version": "1.39.2",
+  "published": "2026-12-30",
+  "stars": 47,
+  "firstSeen": "2026-12-30"
+ },
+ "io.github.BiteFoundry/teams": {
+  "name": "io.github.BiteFoundry/teams",
+  "description": "Microsoft Teams MCP server, CLI, and TUI in Rust with local SQLite FTS5 cache.",
+  "repo": "BiteFoundry/teams",
+  "version": "0.14.3",
+  "published": "2026-12-22",
+  "stars": 0,
+  "firstSeen": "2026-12-30"
+ },
+ "app.universalmcp/jira": {
+  "name": "app.universalmcp/jira",
+  "description": "Connect Jira to ChatGPT, Claude & Copilot via Universal MCP. Per-person permissions.",
+  "repo": "LancasterAgentic/universalmcp",
+  "version": "1.0.0",
+  "published": "2026-12-22",
+  "stars": 0,
+  "firstSeen": "2026-12-30"
+ },
+ "io.github.Servosity/jira-service-management-mcp": {
+  "name": "io.github.Servosity/jira-service-management-mcp",
+  "description": "Every Jira Service Management Cloud request-API (servicedeskapi) and Assets endpoint in one binary",
+  "repo": "servosity/msp-skills",
+  "version": "0.1.11",
+  "published": "2026-12-24",
+  "stars": 108,
+  "firstSeen": "2026-12-30"
+ },
+ "io.github.b1ff/atlassian-dc-mcp-jira": {
+  "name": "io.github.b1ff/atlassian-dc-mcp-jira",
+  "description": "MCP server for Atlassian Jira Data Center - search, view, and create issues",
+  "repo": "b1ff/atlassian-dc-mcp",
+  "version": "0.49.0",
+  "published": "2026-12-26",
+  "stars": 114,
+  "firstSeen": "2026-12-30"
+ },
+ "io.github.freema/mcp-jira-stdio": {
+  "name": "io.github.freema/mcp-jira-stdio",
+  "description": "MCP server for Jira Cloud — issues, search, comments, attachments, transitions.",
+  "repo": "freema/mcp-jira-stdio",
+  "version": "1.12.4",
+  "published": "2026-12-22",
+  "stars": 14,
+  "firstSeen": "2026-12-30"
+ },
+ "io.github.jatkeshave/jira-codemode-mcp": {
+  "name": "io.github.jatkeshave/jira-codemode-mcp",
+  "description": "Unofficial Jira Cloud OAS3 (Platform, Agile, JSM) MCP server powered by Cloudflare Code Mode.",
+  "repo": "jatkeshave/jira-codemode-mcp",
+  "version": "1.0.0",
+  "published": "2026-12-28",
+  "stars": 0,
+  "firstSeen": "2026-12-30"
+ },
+ "io.github.rrvrs/jira-alerts-mcp": {
+  "name": "io.github.rrvrs/jira-alerts-mcp",
+  "description": "MCP server for Jira Service Management Operations — alerts, on-call schedules and responders",
+  "repo": "rrvrs/jira-alerts-mcp",
+  "version": "2.2.2",
+  "published": "2026-12-24",
+  "stars": 8,
+  "firstSeen": "2026-12-30"
+ },
+ "io.github.tekthar/mcp-jira-dc": {
+  "name": "io.github.tekthar/mcp-jira-dc",
+  "description": "MCP server for Jira Data Center and Server: issues, sprints, service desk, Xray, Tempo and more",
+  "repo": "tekthar/atlassian-data-center-mcp",
+  "version": "0.51.0",
+  "published": "2026-12-29",
+  "stars": 1,
+  "firstSeen": "2026-12-30"
+ },
+ "io.usefulapi/atlassian-jira": {
+  "name": "io.usefulapi/atlassian-jira",
+  "description": "Search issues, read history, and create issues, add comments or move issues in Atlassian Jira.",
+  "repo": "m190/usefulapi-mcp",
+  "version": "1.4.0",
+  "published": "2026-12-23",
+  "stars": 1,
+  "firstSeen": "2026-12-30"
+ },
+ "app.apick/erp-toolkit": {
+  "name": "app.apick/erp-toolkit",
+  "description": "ERP development tools: vendor master, account check, address, FX, holidays, documents",
+  "repo": "lead788/apick-mcp-servers",
+  "version": "1.0.0",
+  "published": "2026-12-24",
+  "stars": 0,
+  "firstSeen": "2026-12-30"
+ },
+ "app.universalmcp/bluecherry-erp": {
+  "name": "app.universalmcp/bluecherry-erp",
+  "description": "Connect BlueCherry ERP to ChatGPT, Claude & Copilot via Universal MCP. Per-person permissions.",
+  "repo": "LancasterAgentic/universalmcp",
+  "version": "1.0.0",
+  "published": "2026-12-22",
+  "stars": 0,
+  "firstSeen": "2026-12-30"
+ },
+ "io.frihet/erp": {
+  "name": "io.frihet/erp",
+  "description": "Frihet ERP over MCP: invoices, quotes, expenses, clients, CRM, banking and Spanish tax summaries",
+  "repo": "Frihet-io/frihet-mcp",
+  "version": "3.1.3",
+  "published": "2026-12-21",
+  "stars": 15,
+  "firstSeen": "2026-12-30"
+ },
+ "io.github.asleugim/erp-sidecar": {
+  "name": "io.github.asleugim/erp-sidecar",
+  "description": "Multi-ERP MCP server for Bling v3, Olist/Tiny, Conta Azul v2, PIX, ML, WhatsApp & RTC",
+  "repo": "asleugim/erp-sidecar",
+  "version": "0.10.0",
+  "published": "2026-12-28",
+  "stars": 2,
+  "firstSeen": "2026-12-30"
+ },
+ "io.github.denizcankelle/erp-tablo-rehberi": {
+  "name": "io.github.denizcankelle/erp-tablo-rehberi",
+  "description": "Tables, fields, codes and SQL joins of 18 ERP systems: Logo, Netsis, Mikro, Wolvox, SAP, Odoo, D365",
+  "repo": "denizcankelle/erp.tablo.rehberi",
+  "version": "1.15.1",
+  "published": "2026-12-27",
+  "stars": 1,
+  "firstSeen": "2026-12-30"
+ },
+ "io.usefulapi/bind-erp": {
+  "name": "io.usefulapi/bind-erp",
+  "description": "Read Bind ERP clients, products, inventory, invoices, orders; create prospects, clients, orders.",
+  "repo": "m190/usefulapi-mcp",
+  "version": "1.22.5",
+  "published": "2026-12-29",
+  "stars": 1,
+  "firstSeen": "2026-12-30"
+ },
+ "io.usefulapi/erp-saas-maqplan": {
+  "name": "io.usefulapi/erp-saas-maqplan",
+  "description": "Read customers, products, sales orders, invoices, NF-e and financial entries in Maqplan ERP.",
+  "repo": "m190/usefulapi-mcp",
+  "version": "1.7.0",
+  "published": "2026-12-23",
+  "stars": 1,
+  "firstSeen": "2026-12-30"
+ },
+ "io.usefulapi/ginesys-erp": {
+  "name": "io.usefulapi/ginesys-erp",
+  "description": "Look up items; create sales orders; reserve and cancel order stock in Ginesys.",
+  "repo": "m190/usefulapi-mcp",
+  "version": "1.7.0",
+  "published": "2026-12-23",
+  "stars": 1,
+  "firstSeen": "2026-12-30"
+ }
+}

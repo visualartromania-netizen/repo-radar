@@ -5,8 +5,8 @@
    "repo": "mattpocock/skills",
    "description": "Skills for Real Engineers. Straight from my .agents directory.",
    "topics": [],
-   "stars": 361484,
-   "forks": 30586,
+   "stars": 361489,
+   "forks": 30585,
    "pushedAt": "2026-12-28T16:13:44Z",
    "createdAt": "2026-02-03T11:15:53Z",
    "archived": false,
@@ -134,7 +134,7 @@
    "repo": "cloudflare/security-audit-skill",
    "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
    "topics": [],
-   "stars": 91252,
+   "stars": 91254,
    "forks": 6319,
    "pushedAt": "2026-12-17T12:50:39Z",
    "createdAt": "2026-06-18T14:08:44Z",
@@ -162,7 +162,7 @@
    "repo": "bradautomates/claude-video",
    "description": "Give Claude the ability to watch any video. /watch downloads, extracts frames, transcribes, hands it all to Claude.",
    "topics": [],
-   "stars": 24694,
+   "stars": 24695,
    "forks": 2775,
    "pushedAt": "2026-09-25T01:25:54Z",
    "createdAt": "2026-04-24T04:40:43Z",
@@ -254,8 +254,8 @@
     "superpowers",
     "subagent-driven-development"
    ],
-   "stars": 345743,
-   "forks": 30643,
+   "stars": 345747,
+   "forks": 30642,
    "pushedAt": "2026-12-25T21:18:50Z",
    "createdAt": "2025-10-09T19:45:18Z",
    "archived": false,
@@ -327,7 +327,7 @@
     "mcp",
     "graphify"
    ],
-   "stars": 166776,
+   "stars": 166780,
    "forks": 16117,
    "pushedAt": "2026-12-29T23:56:56Z",
    "createdAt": "2026-04-03T15:49:07Z",
@@ -375,7 +375,7 @@
     "mermaid",
     "svg"
    ],
-   "stars": 84789,
+   "stars": 84790,
    "forks": 5729,
    "pushedAt": "2026-12-30T05:47:11Z",
    "createdAt": "2026-04-16T18:01:16Z",
@@ -464,7 +464,7 @@
     "visualization",
     "code-analysis"
    ],
-   "stars": 115629,
+   "stars": 115632,
    "forks": 7951,
    "pushedAt": "2026-12-30T08:52:13Z",
    "createdAt": "2026-04-15T05:27:37Z",
@@ -523,7 +523,7 @@
     "qoder",
     "trae"
    ],
-   "stars": 176140,
+   "stars": 176142,
    "forks": 18211,
    "pushedAt": "2026-12-29T04:06:52Z",
    "createdAt": "2025-11-30T11:36:31Z",
@@ -580,7 +580,7 @@
    ],
    "stars": 29457,
    "forks": 1368,
-   "pushedAt": "2026-12-17T14:23:40Z",
+   "pushedAt": "2026-12-30T09:23:58Z",
    "createdAt": "2026-01-02T01:35:07Z",
    "archived": false,
    "license": "MIT",
@@ -590,7 +590,7 @@
     "url": "https://github.com/jarrodwatts/claude-hud/releases/tag/v0.15.0"
    },
    "branch": "main",
-   "head": "34bd955b6d42937ab6f34e3bee7c6b3deeade1a7"
+   "head": "cdef811190282759a2879e54305a04830cac6308"
   },
   "misses": 0,
   "sensitive": {
@@ -639,8 +639,8 @@
     "claude-code-skill",
     "opus-5-5"
    ],
-   "stars": 34549,
-   "forks": 4585,
+   "stars": 34550,
+   "forks": 4586,
    "pushedAt": "2026-11-26T09:48:06Z",
    "createdAt": "2026-09-26T10:10:41Z",
    "archived": false,
@@ -677,7 +677,7 @@
    "description": "The open agent skills tool - npx skills",
    "topics": [],
    "stars": 45738,
-   "forks": 4208,
+   "forks": 4209,
    "pushedAt": "2026-12-29T10:14:17Z",
    "createdAt": "2026-01-14T21:31:18Z",
    "archived": false,
@@ -810,8 +810,8 @@
     "humanizer",
     "llm"
    ],
-   "stars": 85883,
-   "forks": 6837,
+   "stars": 85884,
+   "forks": 6838,
    "pushedAt": "2026-12-28T16:21:25Z",
    "createdAt": "2026-01-18T05:30:15Z",
    "archived": false,
@@ -866,9 +866,9 @@
     "video-editing",
     "video-generation"
    ],
-   "stars": 116616,
+   "stars": 116619,
    "forks": 11308,
-   "pushedAt": "2026-12-30T09:19:16Z",
+   "pushedAt": "2026-12-30T09:19:25Z",
    "createdAt": "2026-03-10T01:51:06Z",
    "archived": false,
    "license": "Apache-2.0",
@@ -1443,7 +1443,7 @@
     "prompt-engineering",
     "yagni"
    ],
-   "stars": 222203,
+   "stars": 222206,
    "forks": 13243,
    "pushedAt": "2026-12-14T17:44:57Z",
    "createdAt": "2026-06-12T00:52:37Z",
@@ -1515,7 +1515,7 @@
    "repo": "multica-ai/andrej-karpathy-skills",
    "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
    "topics": [],
-   "stars": 244020,
+   "stars": 244021,
    "forks": 24268,
    "pushedAt": "2026-04-20T10:05:04Z",
    "createdAt": "2026-01-27T03:53:13Z",
@@ -1544,7 +1544,7 @@
    "repo": "DannyMac180/skills",
    "description": "AI agent skills created by me: Dan McAteer",
    "topics": [],
-   "stars": 1270,
+   "stars": 1271,
    "forks": 96,
    "pushedAt": "2026-12-28T22:17:56Z",
    "createdAt": "2026-05-29T14:54:55Z",
@@ -2139,7 +2139,7 @@
     "mcp-server",
     "vibe-coding"
    ],
-   "stars": 67149,
+   "stars": 67150,
    "forks": 3445,
    "pushedAt": "2026-12-29T09:46:25Z",
    "createdAt": "2025-03-26T23:40:39Z",
@@ -2198,7 +2198,7 @@
     "skill",
     "tokens"
    ],
-   "stars": 129525,
+   "stars": 129526,
    "forks": 7591,
    "pushedAt": "2026-12-29T21:35:16Z",
    "createdAt": "2026-04-04T10:03:00Z",
@@ -2288,7 +2288,7 @@
     "agents",
     "ai-memory"
    ],
-   "stars": 77171,
+   "stars": 77172,
    "forks": 9330,
    "pushedAt": "2026-12-30T01:55:32Z",
    "createdAt": "2025-10-30T11:49:48Z",
@@ -2375,7 +2375,7 @@
     "mcp",
     "productivity"
    ],
-   "stars": 331904,
+   "stars": 331908,
    "forks": 48282,
    "pushedAt": "2026-12-30T08:39:00Z",
    "createdAt": "2026-01-18T00:51:51Z",
@@ -3186,7 +3186,7 @@
     "memory-engine",
     "rag"
    ],
-   "stars": 124606,
+   "stars": 124607,
    "forks": 11052,
    "pushedAt": "2026-12-30T06:48:14Z",
    "createdAt": "2025-08-31T20:50:03Z",
@@ -3371,7 +3371,7 @@
     "skills",
     "codex"
    ],
-   "stars": 127496,
+   "stars": 127495,
    "forks": 13278,
    "pushedAt": "2026-12-30T03:30:23Z",
    "createdAt": "2026-02-15T20:20:26Z",
@@ -3529,7 +3529,7 @@
     "spec-driven-development",
     "sdlc"
    ],
-   "stars": 57523,
+   "stars": 57524,
    "forks": 6307,
    "pushedAt": "2026-12-28T05:46:37Z",
    "createdAt": "2025-04-13T14:54:25Z",
@@ -3658,7 +3658,7 @@
    ],
    "stars": 146466,
    "forks": 21571,
-   "pushedAt": "2026-12-30T09:16:03Z",
+   "pushedAt": "2026-12-30T09:24:34Z",
    "createdAt": "2026-03-11T21:22:45Z",
    "archived": false,
    "license": "MIT",
@@ -3822,7 +3822,7 @@
     "developer-tools-ai-agent",
     "vibe-coding"
    ],
-   "stars": 98314,
+   "stars": 98315,
    "forks": 8336,
    "pushedAt": "2026-12-27T10:13:40Z",
    "createdAt": "2026-03-15T02:30:51Z",
@@ -3877,8 +3877,8 @@
    "topics": [
     "agent-skills"
    ],
-   "stars": 213618,
-   "forks": 24916,
+   "stars": 213619,
+   "forks": 24915,
    "pushedAt": "2026-12-22T19:50:01Z",
    "createdAt": "2025-09-22T15:53:31Z",
    "archived": false,
@@ -3928,7 +3928,7 @@
     "code-graphs",
     "spanner-graph"
    ],
-   "stars": 4349,
+   "stars": 4350,
    "forks": 239,
    "pushedAt": "2026-12-23T23:48:36Z",
    "createdAt": "2026-11-30T18:29:29Z",
@@ -4113,7 +4113,7 @@
     "tui",
     "workspace-manager"
    ],
-   "stars": 56894,
+   "stars": 56895,
    "forks": 4566,
    "pushedAt": "2026-12-05T21:06:12Z",
    "createdAt": "2026-03-27T17:54:33Z",
@@ -4564,8 +4564,8 @@
     "llm",
     "project-management"
    ],
-   "stars": 125470,
-   "forks": 20897,
+   "stars": 125472,
+   "forks": 20896,
    "pushedAt": "2026-12-30T09:09:26Z",
    "createdAt": "2026-03-02T15:01:51Z",
    "archived": false,
@@ -5107,9 +5107,9 @@
     "code",
     "vibe-coding"
    ],
-   "stars": 117610,
+   "stars": 117617,
    "forks": 19168,
-   "pushedAt": "2026-12-30T09:17:43Z",
+   "pushedAt": "2026-12-30T09:24:32Z",
    "createdAt": "2026-02-08T23:46:22Z",
    "archived": false,
    "license": "MIT",
@@ -5119,7 +5119,7 @@
     "url": "https://github.com/pingdotgg/t3code/releases/tag/v0.1.18"
    },
    "branch": "main",
-   "head": "991e4e39b9160ba496eb3a875cf90a253a03f08a"
+   "head": "a3193c222bb06c16b31d473c4989f790ea1144a5"
   },
   "misses": 0,
   "sensitive": {
@@ -5449,7 +5449,7 @@
     "xiaohongshu",
     "youtube-transcript"
    ],
-   "stars": 130856,
+   "stars": 130861,
    "forks": 11726,
    "pushedAt": "2026-12-28T09:25:09Z",
    "createdAt": "2026-02-24T02:10:24Z",
@@ -5503,9 +5503,9 @@
     "mcp-client",
     "mcp-server"
    ],
-   "stars": 216019,
+   "stars": 216020,
    "forks": 62049,
-   "pushedAt": "2026-12-30T09:11:43Z",
+   "pushedAt": "2026-12-30T09:20:23Z",
    "createdAt": "2019-06-22T09:24:21Z",
    "archived": false,
    "license": "Nestandard",
@@ -5813,8 +5813,8 @@
     "ai-agent",
     "dsh-plugin"
    ],
-   "stars": 88886,
-   "forks": 7906,
+   "stars": 88887,
+   "forks": 7907,
    "pushedAt": "2026-12-30T06:27:53Z",
    "createdAt": "2026-01-23T20:37:37Z",
    "archived": false,
@@ -5856,7 +5856,7 @@
     "llms",
     "aiagentframework"
    ],
-   "stars": 62398,
+   "stars": 62399,
    "forks": 9708,
    "pushedAt": "2026-12-30T00:29:36Z",
    "createdAt": "2023-10-27T03:26:59Z",
@@ -5921,8 +5921,8 @@
     "web-scraper",
     "web-search"
    ],
-   "stars": 225696,
-   "forks": 11780,
+   "stars": 225698,
+   "forks": 11781,
    "pushedAt": "2026-12-30T02:00:55Z",
    "createdAt": "2024-04-15T21:02:29Z",
    "archived": false,
@@ -6138,7 +6138,7 @@
     "mcp",
     "mcp-server"
    ],
-   "stars": 111052,
+   "stars": 111053,
    "forks": 11726,
    "pushedAt": "2026-12-26T16:04:24Z",
    "createdAt": "2024-10-13T20:29:53Z",
@@ -6182,7 +6182,7 @@
     "seo-automation"
    ],
    "stars": 31768,
-   "forks": 4663,
+   "forks": 4664,
    "pushedAt": "2026-12-30T07:00:15Z",
    "createdAt": "2026-02-27T18:57:41Z",
    "archived": false,
@@ -6349,7 +6349,7 @@
     "svg",
     "ui-design"
    ],
-   "stars": 2670,
+   "stars": 2671,
    "forks": 180,
    "pushedAt": "2026-12-23T03:56:32Z",
    "createdAt": "2026-11-14T09:48:23Z",
@@ -6394,7 +6394,7 @@
     "vibecoding"
    ],
    "stars": 149071,
-   "forks": 15782,
+   "forks": 15783,
    "pushedAt": "2026-12-21T15:13:32Z",
    "createdAt": "2026-03-31T16:37:01Z",
    "archived": false,
@@ -6430,7 +6430,7 @@
     "ui-design",
     "web-design"
    ],
-   "stars": 135186,
+   "stars": 135188,
    "forks": 9201,
    "pushedAt": "2026-12-28T16:57:34Z",
    "createdAt": "2026-02-19T21:44:05Z",
@@ -6487,7 +6487,7 @@
     "cursor",
     "design-engineering"
    ],
-   "stars": 69296,
+   "stars": 69297,
    "forks": 4238,
    "pushedAt": "2026-12-28T05:56:09Z",
    "createdAt": "2026-03-16T13:52:31Z",
@@ -6553,9 +6553,9 @@
     "job-board",
     "mcp"
    ],
-   "stars": 91661,
+   "stars": 91662,
    "forks": 16499,
-   "pushedAt": "2026-12-30T08:47:46Z",
+   "pushedAt": "2026-12-30T09:22:28Z",
    "createdAt": "2026-04-04T18:21:18Z",
    "archived": false,
    "license": "MIT",
@@ -6625,7 +6625,7 @@
     "tauri",
     "ui-ux"
    ],
-   "stars": 10339,
+   "stars": 10342,
    "forks": 752,
    "pushedAt": "2026-12-23T14:03:18Z",
    "createdAt": "2026-02-27T21:02:01Z",
@@ -6906,7 +6906,7 @@
    ],
    "stars": 114080,
    "forks": 12732,
-   "pushedAt": "2026-12-30T09:18:44Z",
+   "pushedAt": "2026-12-30T09:24:47Z",
    "createdAt": "2026-04-28T04:25:20Z",
    "archived": false,
    "license": "Apache-2.0",
@@ -7319,7 +7319,7 @@
    "repo": "greensock/gsap-skills",
    "description": "Official AI skills for GSAP. These skills teach AI coding agents how to correctly use GSAP (GreenSock Animation Platform), including best practices, common animation patterns, and plugin usage.",
    "topics": [],
-   "stars": 20692,
+   "stars": 20694,
    "forks": 1422,
    "pushedAt": "2026-07-29T17:36:08Z",
    "createdAt": "2026-03-04T17:22:35Z",
@@ -7405,7 +7405,7 @@
     "motion-design",
     "ui"
    ],
-   "stars": 5303,
+   "stars": 5304,
    "forks": 453,
    "pushedAt": "2026-11-23T05:09:46Z",
    "createdAt": "2026-03-12T09:19:05Z",
@@ -7450,8 +7450,8 @@
     "generative-ai",
     "generative-ui"
    ],
-   "stars": 132031,
-   "forks": 11238,
+   "stars": 132032,
+   "forks": 11237,
    "pushedAt": "2026-12-29T07:07:32Z",
    "createdAt": "2023-01-04T12:43:27Z",
    "archived": false,
@@ -7973,7 +7973,7 @@
    "repo": "bangtutorial/bang-motion",
    "description": "Agent skill for browser motion graphics — openers, promos, bumpers, kinetic typography, and seven explainer styles that move like video, not slides. Single index.html output. Works with Claude Code, Codex, Gemini CLI, Cursor.",
    "topics": [],
-   "stars": 4087,
+   "stars": 4088,
    "forks": 504,
    "pushedAt": "2026-12-23T21:34:34Z",
    "createdAt": "2026-09-05T21:07:55Z",
@@ -8003,7 +8003,7 @@
    "description": "Eleven Claude skills that run a YouTube channel: scripts off 21 hook formulas with a scored hook, title and thumbnail linted as one pairing, an edit decision list from your transcript, a retention reader that finds where viewers actually leave, a Shorts cutter, and a virality engine. Free, MIT.",
    "topics": [],
    "stars": 12523,
-   "forks": 3230,
+   "forks": 3231,
    "pushedAt": "2026-09-16T13:32:08Z",
    "createdAt": "2026-09-16T13:32:05Z",
    "archived": false,
@@ -8049,7 +8049,7 @@
     "launch-video",
     "video-generation"
    ],
-   "stars": 25242,
+   "stars": 25243,
    "forks": 1988,
    "pushedAt": "2026-12-21T20:56:53Z",
    "createdAt": "2026-06-16T19:36:36Z",
@@ -8087,9 +8087,9 @@
     "video",
     "javascript"
    ],
-   "stars": 82435,
+   "stars": 82437,
    "forks": 7363,
-   "pushedAt": "2026-12-30T09:18:52Z",
+   "pushedAt": "2026-12-30T09:20:38Z",
    "createdAt": "2020-06-23T19:49:10Z",
    "archived": false,
    "license": "Nestandard",
@@ -8286,7 +8286,7 @@
     "text-to-speech",
     "voicestudio"
    ],
-   "stars": 138035,
+   "stars": 138036,
    "forks": 15479,
    "pushedAt": "2026-12-30T09:05:08Z",
    "createdAt": "2026-04-09T21:40:26Z",
@@ -8520,7 +8520,7 @@
     "minimax",
     "muse"
    ],
-   "stars": 191912,
+   "stars": 191913,
    "forks": 20014,
    "pushedAt": "2026-12-30T08:56:24Z",
    "createdAt": "2023-06-26T19:39:32Z",
@@ -8553,7 +8553,7 @@
    "repo": "magnitudedev/magnitude",
    "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
    "topics": [],
-   "stars": 26165,
+   "stars": 26166,
    "forks": 2237,
    "pushedAt": "2026-12-29T20:05:35Z",
    "createdAt": "2026-06-12T09:06:26Z",
@@ -8696,7 +8696,7 @@
     "cli",
     "downloader"
    ],
-   "stars": 219498,
+   "stars": 219500,
    "forks": 19482,
    "pushedAt": "2026-12-26T23:39:35Z",
    "createdAt": "2020-10-26T04:22:55Z",
@@ -8854,7 +8854,7 @@
     "sdl3",
     "virtualdisplay"
    ],
-   "stars": 159637,
+   "stars": 159638,
    "forks": 14593,
    "pushedAt": "2026-12-27T11:16:27Z",
    "createdAt": "2017-11-21T18:00:27Z",
@@ -8985,7 +8985,7 @@
     "dart",
     "flutter-apps"
    ],
-   "stars": 107319,
+   "stars": 107320,
    "forks": 6332,
    "pushedAt": "2026-12-25T20:56:49Z",
    "createdAt": "2022-12-16T00:46:07Z",
@@ -9184,7 +9184,7 @@
    "repo": "karpathy/autoresearch",
    "description": "AI agents running research on single-GPU nanochat training automatically",
    "topics": [],
-   "stars": 103433,
+   "stars": 103434,
    "forks": 14074,
    "pushedAt": "2026-03-26T00:07:37Z",
    "createdAt": "2026-03-06T22:00:43Z",
@@ -9360,8 +9360,8 @@
     "rust",
     "step"
    ],
-   "stars": 42153,
-   "forks": 3231,
+   "stars": 42157,
+   "forks": 3232,
    "pushedAt": "2026-12-29T09:22:53Z",
    "createdAt": "2026-12-02T18:09:07Z",
    "archived": false,
@@ -9551,9 +9551,9 @@
     "html",
     "blood"
    ],
-   "stars": 516316,
-   "forks": 122120,
-   "pushedAt": "2026-12-30T09:19:20Z",
+   "stars": 516320,
+   "forks": 122123,
+   "pushedAt": "2026-12-30T09:23:33Z",
    "createdAt": "2026-04-14T00:51:32Z",
    "archived": false,
    "license": "MIT",
@@ -9563,7 +9563,7 @@
     "url": "https://github.com/morluto/rea/releases/tag/rea-agents-7.2.0"
    },
    "branch": "main",
-   "head": "8605bd813890df2926b9cad3e4421da7a7c2c5ae"
+   "head": "70e8039cf9915c599a529dcdfdc081035b42b02d"
   },
   "misses": 0,
   "sensitive": {
@@ -9649,8 +9649,8 @@
     "typescript",
     "artex"
    ],
-   "stars": 58843,
-   "forks": 21125,
+   "stars": 58850,
+   "forks": 21128,
    "pushedAt": "2026-12-30T08:13:58Z",
    "createdAt": "2026-10-08T21:14:39Z",
    "archived": false,
@@ -10072,8 +10072,8 @@
     "research",
     "deep-learning"
    ],
-   "stars": 51719,
-   "forks": 8180,
+   "stars": 51720,
+   "forks": 8181,
    "pushedAt": "2026-12-09T12:44:03Z",
    "createdAt": "2020-08-14T06:46:00Z",
    "archived": false,
@@ -10143,7 +10143,7 @@
    "repo": "janestreet/agent_skills",
    "description": "Agent skills",
    "topics": [],
-   "stars": 22257,
+   "stars": 22258,
    "forks": 1575,
    "pushedAt": "2026-11-30T15:10:47Z",
    "createdAt": "2026-11-03T16:50:21Z",
@@ -10224,7 +10224,7 @@
     "fixed-income",
     "options"
    ],
-   "stars": 77200,
+   "stars": 77201,
    "forks": 8123,
    "pushedAt": "2026-11-29T20:31:11Z",
    "createdAt": "2020-12-20T10:46:38Z",
@@ -10462,7 +10462,7 @@
     "windows-11",
     "gpui"
    ],
-   "stars": 44463,
+   "stars": 44475,
    "forks": 1412,
    "pushedAt": "2026-12-30T08:14:26Z",
    "createdAt": "2026-10-12T12:11:07Z",
@@ -10557,7 +10557,7 @@
     "artificial-intelligence",
     "large-language-model"
    ],
-   "stars": 78073,
+   "stars": 78074,
    "forks": 10040,
    "pushedAt": "2026-12-17T13:10:40Z",
    "createdAt": "2024-07-27T04:34:12Z",
@@ -10641,9 +10641,9 @@
     "mcp-server",
     "gemini-cli-extension"
    ],
-   "stars": 96506,
+   "stars": 96507,
    "forks": 14782,
-   "pushedAt": "2026-12-30T09:17:54Z",
+   "pushedAt": "2026-12-30T09:22:53Z",
    "createdAt": "2026-01-08T17:26:06Z",
    "archived": false,
    "license": "AGPL-3.0",
@@ -10653,7 +10653,7 @@
     "url": "https://github.com/koala73/worldmonitor/releases/tag/v2.11.12"
    },
    "branch": "main",
-   "head": "fb039fc71745994b8d79a279c36da417471c869c"
+   "head": "0f4753c0a0a299e6f409cf31876e1c2094a3c88f"
   },
   "misses": 0,
   "sensitive": {
@@ -10948,8 +10948,8 @@
     "calibre-plugin"
    ],
    "stars": 27935,
-   "forks": 2140,
-   "pushedAt": "2026-12-30T09:18:29Z",
+   "forks": 2141,
+   "pushedAt": "2026-12-30T09:24:12Z",
    "createdAt": "2024-10-12T23:16:55Z",
    "archived": false,
    "license": "AGPL-3.0",
@@ -10959,7 +10959,7 @@
     "url": "https://github.com/readest/readest/releases/tag/v0.12.26"
    },
    "branch": "main",
-   "head": "abea80c7f712b094c7450e885e3f174b95a3ea64"
+   "head": "377bdb02ca46ebcb38750da0ed9258f648ddf364"
   },
   "misses": 0,
   "sensitive": {
@@ -11464,7 +11464,7 @@
     "styleguide",
     "ruff"
    ],
-   "stars": 52320,
+   "stars": 52321,
    "forks": 2882,
    "pushedAt": "2026-12-30T01:46:21Z",
    "createdAt": "2022-08-09T17:17:44Z",
@@ -11511,7 +11511,7 @@
     "svg",
     "vizualization"
    ],
-   "stars": 33512,
+   "stars": 33513,
    "forks": 2878,
    "pushedAt": "2026-10-18T20:20:24Z",
    "createdAt": "2026-10-08T10:12:49Z",
@@ -11868,7 +11868,7 @@
     "claude-code",
     "wayland"
    ],
-   "stars": 7174,
+   "stars": 7175,
    "forks": 812,
    "pushedAt": "2026-12-29T13:16:48Z",
    "createdAt": "2026-12-15T09:45:49Z",
@@ -11999,7 +11999,7 @@
     "mqtt",
     "self-hosted"
    ],
-   "stars": 21060,
+   "stars": 21061,
    "forks": 1987,
    "pushedAt": "2026-12-30T01:33:09Z",
    "createdAt": "2026-11-07T16:45:16Z",
@@ -12068,7 +12068,7 @@
     "wgpu",
     "windows"
    ],
-   "stars": 8504,
+   "stars": 8509,
    "forks": 626,
    "pushedAt": "2026-12-30T09:11:21Z",
    "createdAt": "2026-10-18T18:08:48Z",
