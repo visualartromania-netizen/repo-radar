@@ -1,9 +1,9 @@
 name: radar
 on:
   schedule:
-    - cron: '12 7 * * 0-5'
+    - cron: '12 7 * * 0,1,2,4,5'
       timezone: Europe/Bucharest
-    - cron: '12 7 * * 6' # sâmbăta rulează și last30days
+    - cron: '12 7 * * 3,6' # miercuri și sâmbătă rulează și last30days
       timezone: Europe/Bucharest
   workflow_dispatch:
     inputs:
@@ -24,7 +24,7 @@ env:
 jobs:
   last30:
     # Codul altcuiva rulează separat, fără drept de scriere în acest repo.
-    if: github.event_name == 'workflow_dispatch' && inputs.last30days || github.event.schedule == '12 7 * * 6'
+    if: github.event_name == 'workflow_dispatch' && inputs.last30days || github.event.schedule == '12 7 * * 3,6'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     permissions:
@@ -41,20 +41,23 @@ jobs:
       - name: Caută discuțiile din ultimele 30 de zile
         env:
           GITHUB_TOKEN: ${{ github.token }}
+        # Reddit refuză serverele de cloud. Cu subreddit-uri numite, last30days citește arhiva Arctic Shift.
+        # Format: temă|subreddit-uri dedicate|subreddit-uri generale|etichete dev.to
         run: |
           mkdir -p out
           i=0
-          while IFS= read -r topic; do
+          while IFS='|' read -r topic own subs tags; do
             i=$((i+1))
             timeout 360 python3 skill/skills/last30days/scripts/last30days.py "$topic" \
-              --emit=json --quick --search reddit,hackernews,github --output "out/$i.json" \
+              --emit=json --search reddit,hackernews,github,devto \
+              --dedicated-subreddits "$own" --subreddits "$subs" --devto-tags "$tags" --output "out/$i.json" \
               > /dev/null 2> "out/$i.log" || echo "::warning::last30days a eșuat pentru: $topic"
-            tail -n 12 "out/$i.log"
+            echo "== $topic"; grep -iE 'reddit|arctic|dev.?to|error|timed' "out/$i.log" | tail -n 25 || true
           done <<'TOPICS'
-          Claude Code skills
-          MCP server
-          open source AI coding agent
-          text to SQL agent
+          Claude Code skills|ClaudeCode,ClaudeAI|ChatGPTCoding,AI_Agents|claudecode,ai
+          MCP server|mcp|ClaudeAI,LocalLLaMA|mcp
+          open source AI coding agent|ChatGPTCoding|LocalLLaMA,AI_Agents,opensource|agents,opensource
+          text to SQL agent||SQLServer,PowerBI,BusinessIntelligence,dataengineering|sql
           TOPICS
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: always()

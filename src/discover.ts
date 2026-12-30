@@ -4,6 +4,9 @@ import { getJson, problems, request, sleep } from './http.ts';
 import { searchRepos } from './github.ts';
 import { DAY, daysBetween } from './score.ts';
 
+/** Peste vârsta asta, contributorii și fork-urile vin din vechime, nu din interes recent. */
+export const NEW_DAYS = 180;
+
 const NOT_REPOS = new Set(['topics', 'features', 'orgs', 'sponsors', 'trending', 'collections', 'marketplace', 'settings', 'apps', 'about', 'login', 'search', 'user-attachments']);
 
 /** Scoate owner/repo din orice text care conține linkuri GitHub. */
@@ -46,11 +49,11 @@ export async function searchNew(today: string): Promise<Set<string>> {
 
 export async function trending(): Promise<Set<string>> {
   const out = new Set<string>();
-  for (const since of ['daily', 'weekly']) {
-    const r = await request(`https://github.com/trending?since=${since}`);
+  for (const page of ['?since=daily', '?since=weekly', '/typescript?since=daily', '/typescript?since=weekly', '/python?since=daily', '/python?since=weekly']) {
+    const r = await request(`https://github.com/trending${page}`);
     const html = r?.ok ? await r.text() : '';
     const found = [...html.matchAll(/<h2[^>]*>\s*<a[^>]*href="\/([\w.-]+\/[\w.-]+)"/g)].map((m) => m[1]!);
-    if (!found.length) problems.push(`trending ${since}: pagina nu mai are formatul așteptat`);
+    if (!found.length) problems.push(`trending ${page}: pagina nu mai are formatul așteptat`);
     found.forEach((x) => out.add(x));
   }
   return out;
@@ -107,19 +110,25 @@ export function readLast30(dir: string, today: string): Map<string, Mention> | n
 }
 
 /** Grupe independente: stele (A), discuții în afara GitHub (B), adoptare (C). */
-export function signalsFor(m: Meta, x: { trending: boolean; hn?: { points: number; url: string } | undefined; mention?: Mention | undefined; contributors: number; today: string }) {
+export function signalsFor(m: Meta, x: { trending: boolean; hn?: { points: number; url: string } | undefined; mention?: Mention | undefined; contributors: number; today: string; recent?: number | null; trendshift?: number; skills?: boolean; npm?: { name: string; count: number } | null }) {
   const signals: Record<string, string> = {};
   const age = Math.max(daysBetween(m.createdAt, x.today), 1);
-  const rate = Math.round(m.stars / age);
-  if (rate >= 50) signals.crestere = `${rate} stele pe zi de la lansare (${age} zile)`;
+  // Viteza măsurată de noi bate media de la lansare, care ascunde un interes deja stins.
+  const measured = x.recent !== undefined && x.recent !== null;
+  const rate = measured ? x.recent! : Math.round(m.stars / age);
+  if (rate >= 50 && (measured || age <= NEW_DAYS)) signals.crestere = measured ? `${rate} stele pe zi în ultimele zile` : `${rate} stele pe zi de la lansare (${age} zile)`;
+  if (x.trendshift) signals.trendshift = `locul ${x.trendshift} pe Trendshift`;
   if (x.trending) signals.trending = 'în GitHub Trending';
   if (x.hn && x.hn.points >= 30) signals.hackernews = `${x.hn.points} puncte pe Hacker News: ${x.hn.url}`;
   if (x.mention) signals.last30days = `${x.mention.count} discuții (${x.mention.sources.join(', ')}): ${x.mention.url}`;
   if (x.contributors >= 5 && m.forks >= 50 && m.release) signals.adoptare = `${x.contributors} contributori, ${m.forks} fork-uri, are release`;
+  if (x.skills) signals.skills = 'în clasamentele recente skills.sh, după instalări';
+  if (x.npm && x.npm.count >= 5000) signals.npm = `${x.npm.count} descărcări npm pe săptămână (${x.npm.name})`;
+  const adopted = signals.skills || signals.npm || (signals.adoptare && age <= NEW_DAYS);
   const groups = [
-    ...(signals.crestere || signals.trending ? ['stele'] : []),
+    ...(signals.crestere || signals.trending || signals.trendshift ? ['stele'] : []),
     ...(signals.hackernews || signals.last30days ? ['discuții'] : []),
-    ...(signals.adoptare ? ['adoptare'] : []),
+    ...(adopted ? ['adoptare'] : []),
   ];
   return { signals, groups };
 }

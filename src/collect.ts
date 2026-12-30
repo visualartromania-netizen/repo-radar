@@ -3,8 +3,9 @@ import type { Candidate, Event, Finding, Meta, RepoState, Watched } from './type
 import { fetchMetas } from './github.ts';
 import { getJson, pool, problems } from './http.ts';
 import { advisoryFinding, checkAdvisories, checkPackage, diffSensitive, scorecard } from './security.ts';
-import { DAY, daysBetween, growth, hype, majorBump, riskOf, statusOf, suspiciousStars, type History } from './score.ts';
-import { hackerNews, isListRepo, readLast30, relevant, searchNew, signalsFor, summarizeLast30, trending, type Mention } from './discover.ts';
+import { DAY, daysBetween, growth, fit, hype, majorBump, recentRate, riskOf, statusOf, suspiciousStars, type History } from './score.ts';
+import { mcpRegistry, npmWeekly, skillsTrending, trendshift, type McpServer } from './sources.ts';
+import { NEW_DAYS, hackerNews, isListRepo, readLast30, relevant, searchNew, signalsFor, summarizeLast30, trending, type Mention } from './discover.ts';
 
 const D = process.env.DATA_DIR ?? 'data';
 const MAX_NEW_PER_DAY = 3;
@@ -153,28 +154,42 @@ if (last30) mentions = Object.fromEntries(last30);
 const hn = await hackerNews(today);
 const trend = await trending();
 const found = await searchNew(today);
+const shift = await trendshift();
+const shiftRank = new Map(shift.map((r, i) => [r.toLowerCase(), i + 1]));
+const skills = await skillsTrending();
+const skillsLower = new Set([...skills].map((x) => x.toLowerCase()));
+const candStars = read<History>('candidate-stars.json', {});
+for (const d of Object.keys(candStars)) if (daysBetween(d, today) > 40) delete candStars[d];
 const trendLower = new Set([...trend].map((x) => x.toLowerCase()));
 const known = new Set(watch.flatMap((w) => [w.repo.toLowerCase(), w.key.toLowerCase().replace('https://github.com/', '')]));
 const pick = new Map<string, string>();
-for (const r of [...found, ...trend, ...hn.keys(), ...Object.keys(mentions)]) if (!known.has(r.toLowerCase())) pick.set(r.toLowerCase(), r);
+for (const r of [...Object.values(candidates).filter((c) => daysBetween(c.lastSeen, today) <= 14).map((c) => c.repo), ...found, ...trend, ...shift, ...skills, ...hn.keys(), ...Object.keys(mentions)]) if (!known.has(r.toLowerCase())) pick.set(r.toLowerCase(), r);
 const watchedIds = new Set(watch.map((w) => w.id));
 
+const isHot = (k: string) => trendLower.has(k) || shiftRank.has(k) || skillsLower.has(k);
 const candMetas = [...(await fetchMetas([...pick.values()])).values()]
-  .filter((m): m is Meta => !!m && !watchedIds.has(m.id) && !m.archived && m.stars >= 300 && relevant(m) && !isListRepo(m) && daysBetween(m.createdAt, today) <= 180);
+  .filter((m): m is Meta => !!m && !watchedIds.has(m.id) && !m.archived && m.stars >= 300 && relevant(m) && !isListRepo(m) && (daysBetween(m.createdAt, today) <= NEW_DAYS || isHot(m.repo.toLowerCase())));
 const seenIds = new Set<number>();
 await pool(candMetas, 6, async (m) => {
   if (seenIds.has(m.id)) return;
   seenIds.add(m.id);
-  const contributors = await getJson<any[]>(`https://api.github.com/repos/${m.repo}/contributors?per_page=10`);
   const k = m.repo.toLowerCase();
-  const { signals, groups } = signalsFor(m, { trending: trendLower.has(k), hn: hn.get(k), mention: mentions[k], contributors: contributors?.length ?? 0, today });
+  // Limita GitHub e de 1000 de cereri pe oră, deci întreb doar unde răspunsul poate conta.
+  const contributors = m.forks >= 50 && m.release ? await getJson<any[]>(`https://api.github.com/repos/${m.repo}/contributors?per_page=10`) : [];
+  const recent = recentRate(candStars, k, m.stars, today);
+  const npm = await npmWeekly(m);
+  const { signals, groups } = signalsFor(m, { trending: trendLower.has(k), hn: hn.get(k), mention: mentions[k], contributors: contributors?.length ?? 0, today, recent, trendshift: shiftRank.get(k), skills: skillsLower.has(k), npm });
   if (!groups.length) return;
-  candidates[k] = { repo: m.repo, id: m.id, firstSeen: candidates[k]?.firstSeen ?? today, lastSeen: today, signals, groups, meta: m };
+  // Doar adoptarea nu înseamnă interes nou: candidatul rămâne, dar nu se reîmprospătează la nesfârșit.
+  const alive = groups.some((g) => g !== 'adoptare') || !candidates[k] || skillsLower.has(k);
+  candidates[k] = { repo: m.repo, id: m.id, firstSeen: candidates[k]?.firstSeen ?? today, lastSeen: alive ? today : candidates[k]!.lastSeen, signals, groups, meta: m, fit: fit(m), rate: recent };
 });
 
+candStars[today] = Object.fromEntries(candMetas.map((m) => [m.repo.toLowerCase(), m.stars]));
+
 const promoted = Object.values(candidates)
-  .filter((c) => c.lastSeen === today && c.groups.length >= 2 && !watchedIds.has(c.id) && !suspiciousStars(c.meta))
-  .sort((a, b) => b.groups.length - a.groups.length || b.meta.stars - a.meta.stars)
+  .filter((c) => c.lastSeen === today && c.groups.length >= 2 && (c.fit?.score ?? 0) >= 2 && !watchedIds.has(c.id) && !suspiciousStars(c.meta))
+  .sort((a, b) => b.groups.length - a.groups.length || b.fit!.score - a.fit!.score || b.meta.stars - a.meta.stars)
   .slice(0, Math.max(0, MAX_NEW_PER_DAY - watch.filter((w) => w.added === today && w.auto).length));
 for (const c of promoted) {
   const w: Watched = { key: `https://github.com/${c.repo}`, repo: c.repo, id: c.id, added: today, auto: true, source: Object.values(c.signals).join('; ') };
@@ -186,6 +201,16 @@ for (const c of promoted) {
   delete candidates[c.repo.toLowerCase()];
 }
 for (const [k, c] of Object.entries(candidates)) if (daysBetween(c.lastSeen, today) > 45) delete candidates[k];
+
+// Servere MCP noi pe temele urmărite: doar informativ, nu intră singure în listă.
+const mcp = read<Record<string, McpServer & { firstSeen: string }>>('mcp.json', {});
+const fresh = await mcpRegistry(today);
+const mcpMetas = await fetchMetas([...new Set(fresh.map((s) => s.repo))]);
+for (const s of fresh) {
+  const m = mcpMetas.get(s.repo);
+  if (m) mcp[s.name] = { ...s, stars: m.stars, firstSeen: mcp[s.name]?.firstSeen ?? today };
+}
+for (const [k, s] of Object.entries(mcp)) if (daysBetween(s.firstSeen, today) > 60) delete mcp[k];
 
 // 4. Rezultatul
 const rows = watch.map((w) => {
@@ -217,6 +242,8 @@ write('watchlist.json', watch);
 write('state.json', state);
 write('candidates.json', candidates);
 write('mentions.json', mentions);
+write('candidate-stars.json', candStars);
+write('mcp.json', mcp);
 const digest = summarizeLast30(process.env.LAST30_DIR ?? 'last30', today);
 if (digest) write('last30.json', digest);
 write(`history/${today}.json`, Object.fromEntries(rows.filter((r) => r.stars !== null && r.checked === today).map((r) => [r.key, r.stars])));
@@ -228,8 +255,9 @@ write('latest.json', {
   generatedAt: new Date().toISOString(), date: today, count: watch.length,
   last30days: last30 ? { date: today, repos: last30.size } : { date: Object.values(mentions)[0]?.date ?? null, repos: Object.keys(mentions).length },
   problems: problems.slice(0, 40), problemCount: problems.length, rows, events: recent,
-  candidates: Object.values(candidates).filter((c) => c.lastSeen === today).sort((a, b) => b.meta.stars - a.meta.stars).slice(0, 25)
-    .map((c) => ({ repo: c.repo, stars: c.meta.stars, description: c.meta.description, firstSeen: c.firstSeen, signals: c.signals, suspicious: suspiciousStars(c.meta) })),
+  candidates: Object.values(candidates).filter((c) => c.lastSeen === today).sort((a, b) => (b.fit?.score ?? 0) - (a.fit?.score ?? 0) || b.groups.length - a.groups.length || b.meta.stars - a.meta.stars).slice(0, 40)
+    .map((c) => ({ repo: c.repo, stars: c.meta.stars, description: c.meta.description, firstSeen: c.firstSeen, fit: c.fit, rate: c.rate, signals: c.signals, suspicious: suspiciousStars(c.meta) })),
+  mcpNew: Object.values(mcp).filter((s) => daysBetween(s.firstSeen, today) <= 7).sort((a, b) => (b.stars ?? 0) - (a.stars ?? 0)).slice(0, 15),
 });
 console.log(`${today}: ${watch.length} repo-uri, ${events.length} evenimente, ${promoted.length} noi, ${problems.length} probleme`);
 problems.slice(0, 20).forEach((p) => console.log(`  ${p}`));

@@ -33,6 +33,32 @@ export function hype(stars: number, g7: number | null, g30: number | null, menti
   return Math.round(relative + accel + talk + fresh);
 }
 
+/** Stele pe zi în ultima săptămână, din istoricul nostru. null = sub o zi de istoric. */
+export function recentRate(history: History, key: string, stars: number, today: string): number | null {
+  const old = Object.keys(history)
+    .filter((d) => history[d]![key] !== undefined)
+    .map((d) => ({ d, age: daysBetween(d, today) }))
+    .filter((x) => x.age >= 1 && x.age <= 8)
+    .sort((a, b) => b.age - a.age)[0];
+  return old ? Math.round((stars - history[old.d]![key]!) / old.age) : null;
+}
+
+const AREAS: [string, number, RegExp][] = [
+  ['ERP și SQL', 2, /\b(erp|sql server|mssql|t-?sql|text-to-sql|nl2sql|invoic\w*|manufacturing|supply chain)\b/i],
+  ['BI', 2, /\b(power ?bi|business intelligence|dashboards?|data analy\w+|analytics)\b/i],
+  ['Microsoft', 2, /\b(microsoft graph|microsoft 365|office 365|microsoft teams|outlook|sharepoint)\b/i],
+  ['Documente', 2, /\b(docx|xlsx|pptx|excel|powerpoint|word documents?|meeting notes|transcri\w+|bpmn|diagrams?)\b/i],
+  ['Claude Code', 1, /\b(claude|agent skills?|mcp)\b/i],
+  ['Aplicații web', 1, /\b(react|nestjs|typescript|next\.?js|pwa|kanban|shadcn)\b/i],
+  ['Video', 1, /\b(videos?|youtube|remotion|text-to-speech|tts|motion graphics)\b/i],
+];
+/** Potrivirea cu temele urmărite, separată de popularitate. */
+export function fit(m: Pick<Meta, 'repo' | 'description' | 'topics'>): { score: number; areas: string[] } {
+  const text = `${m.repo.replace(/[/_-]/g, ' ')} ${m.description} ${m.topics.join(' ')} ${m.topics.join(' ').replace(/-/g, ' ')}`;
+  const hit = AREAS.filter(([, , re]) => re.test(text));
+  return { score: hit.reduce((s, [, w]) => s + w, 0), areas: hit.map(([a]) => a) };
+}
+
 export function majorBump(prev: string | undefined, next: string | undefined): boolean {
   const major = (t?: string) => {
     const m = t?.match(/(\d+)\.\d+/);

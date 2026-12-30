@@ -69,5 +69,7 @@ export interface Candidate {
   lastSeen: string;
   signals: Record<string, string>;
   groups: string[];
+  fit?: { score: number; areas: string[] };
+  rate?: number | null;
   meta: Meta;
 }

@@ -83,6 +83,7 @@ def main(xlsx, latest, out, out_csv):
         "add_to_main": [r for r in d["rows"] if r["key"].lower() not in listed],
         "not_tracked": [k for k in listed if k not in by_key],
         "candidates": d["candidates"],
+        "mcp_new": d.get("mcpNew", []),
         "status_changes": [
             {"repo": by_key[str(r["Link"]).lower()]["repo"], "din": r.get("Status"), "in": by_key[str(r["Link"]).lower()]["status"]}
             for r in old if r.get("Link") and r.get("Status") != by_key[str(r["Link"]).lower()]["status"]],

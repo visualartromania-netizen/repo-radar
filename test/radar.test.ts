@@ -1,8 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { growth, hype, majorBump, riskOf, statusOf, suspiciousStars } from '../src/score.ts';
+import { fit, growth, hype, recentRate, majorBump, riskOf, statusOf, suspiciousStars } from '../src/score.ts';
 import { advisoryFinding, isSensitive, scan } from '../src/security.ts';
 import { signalsFor, slugs } from '../src/discover.ts';
+import { parseSkills, parseTrendshift, pickMcp } from '../src/sources.ts';
 import type { Meta, RepoState, Watched } from '../src/types.ts';
 
 const T = '2026-12-29';
@@ -60,4 +61,26 @@ test('linkuri și semnale', () => {
   assert.deepEqual(signalsFor(meta, x).groups, ['stele']);
   assert.deepEqual(signalsFor(meta, { ...x, hn: { points: 90, url: 'u' } }).groups, ['stele', 'discuții']);
   assert.ok(suspiciousStars({ stars: 9000, forks: 20 }) && !suspiciousStars(meta));
+});
+test('viteza măsurată înlocuiește media de la lansare', () => {
+  assert.equal(recentRate({ '2026-12-22': { k: 100 }, '2026-12-28': { k: 700 } }, 'k', 800, T), 100);
+  assert.equal(recentRate({ [T]: { k: 1 } }, 'k', 5, T), null);
+  const x = { trending: false, contributors: 0, today: T };
+  assert.deepEqual(signalsFor(meta, x).groups, ['stele']);
+  assert.deepEqual(signalsFor(meta, { ...x, recent: 3 }).groups, []);
+});
+test('repo vechi: contributorii nu mai sunt un semnal', () => {
+  const old = { ...meta, createdAt: '2024-01-01T00:00:00Z', release: { tag: 'v1', date: T, url: 'u' } };
+  const x = { trending: true, contributors: 10, today: T };
+  assert.deepEqual(signalsFor(old, x).groups, ['stele']);
+  assert.deepEqual(signalsFor(old, { ...x, skills: true }).groups, ['stele', 'adoptare']);
+});
+test('potrivire și surse noi', () => {
+  assert.deepEqual(fit({ repo: 'a/b', description: 'MCP for SQL Server', topics: [] }), { score: 3, areas: ['ERP și SQL', 'Claude Code'] });
+  assert.equal(fit({ repo: 'a/b', description: 'game engine', topics: [] }).score, 0);
+  assert.deepEqual(parseTrendshift('<a href="/repositories/12">a/b</a><a href="/x">c/d</a>'), ['a/b']);
+  assert.deepEqual(parseSkills('<a href="/a/b/c"><a href="/docs/api/x"><a href="/a/b">'), ['a/b']);
+  const s = { server: { name: 'io.github.a/mssql', description: 'SQL Server', version: '1', repository: { url: 'https://github.com/a/b' } } };
+  assert.equal(pickMcp(s)!.repo, 'a/b');
+  assert.equal(pickMcp({ server: { ...s.server, name: 'x/y', description: 'weather' } }), null);
 });
