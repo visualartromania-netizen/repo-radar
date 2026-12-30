@@ -1,0 +1,218 @@
+{
+ "ai.officeapi/officeapi": {
+  "name": "ai.officeapi/officeapi",
+  "description": "Convert, render, read and edit Word, Excel and PowerPoint files locally.",
+  "repo": "officesdk/OfficeAPI",
+  "version": "2612.1.3",
+  "published": "2026-12-29",
+  "stars": 2,
+  "firstSeen": "2026-12-30"
+ },
+ "app.billhaven/billhaven": {
+  "name": "app.billhaven/billhaven",
+  "description": "Make and check euro payment QR codes, pay many e-invoices at once, check bank files, see who paid.",
+  "repo": "mikebillnova-create/billhaven-mcp",
+  "version": "1.4.0",
+  "published": "2026-12-30",
+  "stars": 0,
+  "firstSeen": "2026-12-30"
+ },
+ "app.bouncebuster/email-verification": {
+  "name": "app.bouncebuster/email-verification",
+  "description": "Clean and verify CSV or Excel email lists locally. Returns counts, not the addresses.",
+  "repo": "Oldharlem/bouncebuster-mcp",
+  "version": "1.1.0",
+  "published": "2026-12-29",
+  "stars": 0,
+  "firstSeen": "2026-12-30"
+ },
+ "app.emailengine/emailengine": {
+  "name": "app.emailengine/emailengine",
+  "description": "Self-hosted: read, draft and send email in Gmail, Microsoft 365 and IMAP, within limits you set",
+  "repo": "postalsys/emailengine",
+  "version": "2.99.1",
+  "published": "2026-12-28",
+  "stars": 2265,
+  "firstSeen": "2026-12-30"
+ },
+ "biz.separator/whatsapp-broadcast": {
+  "name": "biz.separator/whatsapp-broadcast",
+  "description": "WhatsApp broadcasts on the official Cloud API: templates, reports; invoices and channel diagnostics.",
+  "repo": "estvita/separator",
+  "version": "1.0.1",
+  "published": "2026-12-30",
+  "stars": 21,
+  "firstSeen": "2026-12-30"
+ },
+ "br.com.kobana/billing": {
+  "name": "br.com.kobana/billing",
+  "description": "Customers, subscriptions, invoices, NFS-e and proposals in Kobana Automatic Billing.",
+  "repo": "universokobana/kobana-agent-marketplace",
+  "version": "2.3.0",
+  "published": "2026-12-28",
+  "stars": 0,
+  "firstSeen": "2026-12-30"
+ },
+ "co.gemina/gemina": {
+  "name": "co.gemina/gemina",
+  "description": "Extract, search and tag any document: invoices, receipts, contracts, templates. OAuth or API key.",
+  "repo": "tommyil/gemina-mcp",
+  "version": "2.4.0",
+  "published": "2026-12-30",
+  "stars": 1,
+  "firstSeen": "2026-12-30"
+ },
+ "com.agenticbotshq/mcp": {
+  "name": "com.agenticbotshq/mcp",
+  "description": "CRM, invoicing, expenses, proposals, projects, bookings, documents, and time tracking.",
+  "repo": "talentohq/agenticbotshq-plugin",
+  "version": "1.0.0",
+  "published": "2026-12-29",
+  "stars": 0,
+  "firstSeen": "2026-12-30"
+ },
+ "com.consolaabierta/support-dates": {
+  "name": "com.consolaabierta/support-dates",
+  "description": "Support dates, 2027 deadlines and tested guides for Windows Server, SQL Server and Exchange.",
+  "repo": "raycbn/consola-abierta",
+  "version": "1.1.0",
+  "published": "2026-12-29",
+  "stars": 0,
+  "firstSeen": "2026-12-30"
+ },
+ "com.fairanvil/accounting-tax-mcp": {
+  "name": "com.fairanvil/accounting-tax-mcp",
+  "description": "Deterministic QuickBooks/Xero, MACRS, ASC 606/718/842, payroll, UK VAT & EU e-invoice MCP.",
+  "repo": "XingchenTL/fairanvil-mcp",
+  "version": "2.10.1",
+  "published": "2026-12-30",
+  "stars": 0,
+  "firstSeen": "2026-12-30"
+ },
+ "com.hypersevenlabs/hyperseven-office": {
+  "name": "com.hypersevenlabs/hyperseven-office",
+  "description": "Edit Word, Excel, PowerPoint and Korean HWP/HWPX files in place on macOS, Windows and Linux.",
+  "repo": "dongyoun/hyperseven-office-mcp",
+  "version": "0.1.9",
+  "published": "2026-12-28",
+  "stars": 0,
+  "firstSeen": "2026-12-30"
+ },
+ "com.ledgertray/ledgertray": {
+  "name": "com.ledgertray/ledgertray",
+  "description": "Receipt & invoice ledger in your own Google Drive and Sheets with VAT summaries.",
+  "repo": "alex13slem/ledgertray-mcp",
+  "version": "1.0.0",
+  "published": "2026-12-30",
+  "stars": 0,
+  "firstSeen": "2026-12-30"
+ },
+ "com.liebreichsoftware/xrechnung-zugferd-en16931-validator": {
+  "name": "com.liebreichsoftware/xrechnung-zugferd-en16931-validator",
+  "description": "Validate German XRechnung 3.0.2, ZUGFeRD 2.3 & EN 16931 UBL/CII e-invoices (BR-S-08/CO-10).",
+  "repo": "Liebreich-Software/xrechnung-cli",
+  "version": "1.4.9",
+  "published": "2026-12-27",
+  "stars": 0,
+  "firstSeen": "2026-12-30"
+ },
+ "com.orbitechllc/invoice-verify": {
+  "name": "com.orbitechllc/invoice-verify",
+  "description": "Deterministic EN 16931, Peppol BIS 3.0, XRechnung 3.0 & Factur-X e-invoice validation MCP.",
+  "repo": "primalCam/orbitech-invoice-verify-mcp",
+  "version": "1.0.1",
+  "published": "2026-12-29",
+  "stars": 0,
+  "firstSeen": "2026-12-30"
+ },
+ "com.suitedash/suitedash": {
+  "name": "com.suitedash/suitedash",
+  "description": "Official SuiteDash server: contacts, deals, projects, tasks, time, invoices, proposals and reports.",
+  "repo": "suitedash/suitedash-mcp",
+  "version": "1.2.0",
+  "published": "2026-12-28",
+  "stars": 0,
+  "firstSeen": "2026-12-30"
+ },
+ "com.tekautomations/it-cost-tools": {
+  "name": "com.tekautomations/it-cost-tools",
+  "description": "Microsoft 365 costs and deadlines, SQL Server connection fixes, T-SQL review, MSP pricing. No key.",
+  "repo": "tekautomations/it-tools-mcp",
+  "version": "1.3.2",
+  "published": "2026-12-28",
+  "stars": 0,
+  "firstSeen": "2026-12-30"
+ },
+ "com.tembrica/documents": {
+  "name": "com.tembrica/documents",
+  "description": "Merge, split, compress, sign, redact PDF; PDF to Word and Excel; OCR; translate documents.",
+  "repo": "tembrica/tembrica-mcp",
+  "version": "1.13.0",
+  "published": "2026-12-29",
+  "stars": 0,
+  "firstSeen": "2026-12-30"
+ },
+ "com.zhiyuanv/dataproof": {
+  "name": "com.zhiyuanv/dataproof",
+  "description": "Manuscript Data & Excel Check — Trace numbers to cells",
+  "repo": "gifts1912/manuscript-data-check-dataproof",
+  "version": "0.1.4",
+  "published": "2026-12-30",
+  "stars": 0,
+  "firstSeen": "2026-12-30"
+ },
+ "com.zhiyuanv/invosift": {
+  "name": "com.zhiyuanv/invosift",
+  "description": "Duplicate invoice check and expense report: read Chinese e-invoices in PDF, OFD and XML.",
+  "repo": "gifts1912/invoice-duplicate-expense-report-invosift",
+  "version": "0.1.23",
+  "published": "2026-12-30",
+  "stars": 0,
+  "firstSeen": "2026-12-30"
+ },
+ "com.zhiyuanv/paperplot": {
+  "name": "com.zhiyuanv/paperplot",
+  "description": "Turn Excel or CSV data into journal-ready figures and three-line Word tables.",
+  "repo": "gifts1912/scientific-figure-three-line-table-paperplot",
+  "version": "0.1.11",
+  "published": "2026-12-30",
+  "stars": 0,
+  "firstSeen": "2026-12-30"
+ },
+ "com.zhiyuanv/penprint": {
+  "name": "com.zhiyuanv/penprint",
+  "description": "Writing style & content analytics: learn your voice from past posts and analyze CSV/Excel exports.",
+  "repo": "gifts1912/writing-style-content-analytics-penprint",
+  "version": "0.1.6",
+  "published": "2026-12-30",
+  "stars": 0,
+  "firstSeen": "2026-12-30"
+ },
+ "com.zhiyuanv/sheetforge": {
+  "name": "com.zhiyuanv/sheetforge",
+  "description": "Excel data cleaning and pivot tables: dedupe, join with sum checks, .xlsx formulas, SVG charts.",
+  "repo": "gifts1912/SheetForge",
+  "version": "0.1.24",
+  "published": "2026-12-30",
+  "stars": 0,
+  "firstSeen": "2026-12-30"
+ },
+ "dev.pdfops/pdfops-mcp": {
+  "name": "dev.pdfops/pdfops-mcp",
+  "description": "PDF tools for AI agents: fill, merge, edit, read text and tables, create, protect and invoice PDFs.",
+  "repo": "pdfops/pdfops-mcp",
+  "version": "0.9.1",
+  "published": "2026-12-29",
+  "stars": 0,
+  "firstSeen": "2026-12-30"
+ },
+ "dev.workers.flintglade-tools.owed-or-not/owed-or-not": {
+  "name": "dev.workers.flintglade-tools.owed-or-not/owed-or-not",
+  "description": "Checks container invoices, NYC and UK parking charges and US deposits, and writes the dispute.",
+  "repo": "flintglade-tools/owed-or-not",
+  "version": "1.3.0",
+  "published": "2026-12-28",
+  "stars": 0,
+  "firstSeen": "2026-12-30"
+ }
+}

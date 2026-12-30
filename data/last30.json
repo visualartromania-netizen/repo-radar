@@ -1,9 +1,11 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "topics": [
   {
    "topic": "Claude Code skills",
    "sources": {
+    "devto": "ok",
+    "github": "ok",
     "hackernews": "ok",
     "reddit": "unreachable"
    },
@@ -13,7 +15,71 @@
      "title": "Ask HN: Where did you move to from Claude Code",
      "url": "https://news.ycombinator.com/item?id=51002896",
      "date": "2026-12-22",
-     "score": 1419,
+     "score": 1420,
+     "comments": null
+    },
+    {
+     "source": "devto",
+     "title": "Job hunting with Claude Code: ten weeks, 293 commits, and an offer",
+     "url": "https://dev.to/chuckm/job-hunting-with-claude-code-ten-weeks-293-commits-and-an-offer-3kk3",
+     "date": "2026-12-18",
+     "score": null,
+     "comments": null
+    },
+    {
+     "source": "devto",
+     "title": "Three MCP servers each told Claude Code and Codex to check them first. Both checked all three, 40 of 40. The server that didn't ask was skipped 20 of 20.",
+     "url": "https://dev.to/joshinamsterdamai/three-mcp-servers-each-told-claude-code-and-codex-to-check-them-first-both-checked-all-three-40-4748",
+     "date": "2026-12-17",
+     "score": null,
+     "comments": null
+    },
+    {
+     "source": "devto",
+     "title": "Your rm Hook for Claude Code Is Probably Blocking git commit Too",
+     "url": "https://dev.to/sora_uzu/your-rm-hook-for-claude-code-is-probably-blocking-git-commit-too-3l5h",
+     "date": "2026-12-25",
+     "score": null,
+     "comments": null
+    },
+    {
+     "source": "devto",
+     "title": "Don't Copy My CLAUDE.md — Install the Synthetic Scars Sourdough Starter Kit Instead",
+     "url": "https://dev.to/gde/dont-copy-my-claudemd-install-the-synthetic-scars-sourdough-starter-kit-instead-4kdb",
+     "date": "2026-12-20",
+     "score": null,
+     "comments": null
+    },
+    {
+     "source": "devto",
+     "title": "Our Product Hunt Demo Took Blender, Claude, Four Laptops and a Farm of Strangers",
+     "url": "https://dev.to/lovestaco/our-product-hunt-demo-took-blender-claude-four-laptops-and-a-farm-of-strangers-2j30",
+     "date": "2026-12-13",
+     "score": null,
+     "comments": null
+    },
+    {
+     "source": "devto",
+     "title": "Workspace MCP at General Availability: Deploying and Configuring It With Claude Code",
+     "url": "https://dev.to/gde/workspace-mcp-at-general-availability-deploying-and-configuring-it-with-claude-code-12cl",
+     "date": "2026-12-11",
+     "score": null,
+     "comments": null
+    },
+    {
+     "source": "devto",
+     "title": "10 document skills for Claude Code, no server and no wiki: a hands-on guide",
+     "url": "https://dev.to/peter-white-1492/10-document-skills-for-claude-code-no-server-and-no-wiki-a-hands-on-guide-1g60",
+     "date": "2026-12-01",
+     "score": null,
+     "comments": null
+    },
+    {
+     "source": "devto",
+     "title": "How to Test Whether Your CLAUDE.md Is Too Long",
+     "url": "https://dev.to/burakboduroglu/how-to-test-whether-your-claudemd-is-too-long-4knh",
+     "date": "2026-12-26",
+     "score": null,
      "comments": null
     },
     {
@@ -33,27 +99,35 @@
      "comments": null
     },
     {
-     "source": "hackernews",
-     "title": "Show HN: Hotline – Text or call local Claude Code and Codex from your phone",
-     "url": "https://github.com/1broseidon/hotline",
-     "date": "2026-12-08",
-     "score": 9,
+     "source": "devto",
+     "title": "What --dangerously-skip-permissions really does, and three safer ways to stop the prompts",
+     "url": "https://dev.to/nuclr/what-dangerously-skip-permissions-really-does-and-three-safer-ways-to-stop-the-prompts-1h04",
+     "date": "2026-12-25",
+     "score": null,
+     "comments": null
+    },
+    {
+     "source": "devto",
+     "title": "I broke 8 MCP servers on purpose. Claude Code gave me the same error 8 times.",
+     "url": "https://dev.to/jackhole/i-broke-8-mcp-servers-on-purpose-claude-code-gave-me-the-same-error-8-times-115g",
+     "date": "2026-12-29",
+     "score": null,
      "comments": null
     },
     {
      "source": "hackernews",
-     "title": "Bun 1.5: the compiler behind Claude Code's 40% memory cut opens to everyone",
-     "url": "https://thenewstack.io/bun-javascript-aot-compiler/",
-     "date": "2026-12-20",
-     "score": 28,
+     "title": "How Claude Code's compaction changed and what it means for your context",
+     "url": "https://www.dbreunig.com/2026/12/29/can-you-master-a-tool-you-can-t-understand.html",
+     "date": "2026-12-29",
+     "score": 21,
      "comments": null
     },
     {
      "source": "hackernews",
-     "title": "Show HN: Noyce; local first app to switch from Claude Code to Codex in same chat",
-     "url": "https://github.com/NoyceDev/noyce",
-     "date": "2026-12-21",
-     "score": 8,
+     "title": "Show HN: Verre, a 14MB Rust UI for Claude Code, Codex, and ACP CLIs",
+     "url": "https://github.com/EveningStudy/verre",
+     "date": "2026-12-07",
+     "score": 7,
      "comments": null
     }
    ]
@@ -61,16 +135,74 @@
   {
    "topic": "MCP server",
    "sources": {
+    "devto": "ok",
+    "github": "ok",
     "hackernews": "ok",
     "reddit": "unreachable"
    },
    "items": [
+    {
+     "source": "devto",
+     "title": "1 in 5 MCP Registry entries installs an older version than the newest release",
+     "url": "https://dev.to/jackhole/1-in-5-mcp-registry-entries-installs-an-older-version-than-the-newest-release-o9c",
+     "date": "2026-12-18",
+     "score": null,
+     "comments": null
+    },
+    {
+     "source": "devto",
+     "title": "ReptClip 6.1: Your AI Tool Can Now Work on Your Project Directly",
+     "url": "https://dev.to/reptclip/reptclip-61-your-ai-tool-can-now-work-on-your-project-directly-2gl9",
+     "date": "2026-12-20",
+     "score": null,
+     "comments": null
+    },
+    {
+     "source": "devto",
+     "title": "Securing a TypeScript MCP Server with Keycloak and OAuth 2.0",
+     "url": "https://dev.to/hadil/securing-a-typescript-mcp-server-with-keycloak-and-oauth-20-jka",
+     "date": "2026-12-14",
+     "score": null,
+     "comments": null
+    },
+    {
+     "source": "devto",
+     "title": "My agent's traces said its tool calls worked. The MCP server had failed 115 of 115.",
+     "url": "https://dev.to/malbolged/my-agents-traces-said-its-tool-calls-worked-the-mcp-server-had-failed-115-of-115-446f",
+     "date": "2026-12-17",
+     "score": null,
+     "comments": null
+    },
+    {
+     "source": "devto",
+     "title": "Bifrost MCP Server: Managing an AI gateway using Claude",
+     "url": "https://dev.to/envitab/bifrost-mcp-server-managing-an-ai-gateway-using-claude-1ecn",
+     "date": "2026-12-15",
+     "score": null,
+     "comments": null
+    },
+    {
+     "source": "devto",
+     "title": "Vitals MCP: Your Coding Agent Can Check Your Pulse, With Your Consent",
+     "url": "https://dev.to/xbill/vitals-mcp-your-coding-agent-can-check-your-pulse-with-your-consent-9nn",
+     "date": "2026-12-15",
+     "score": null,
+     "comments": null
+    },
     {
      "source": "hackernews",
      "title": "Brazil's Nubank will provide an MCP server for AI agents",
      "url": "https://nu-mcp.nubank.com.br/?lang=en",
      "date": "2026-12-15",
      "score": 133,
+     "comments": null
+    },
+    {
+     "source": "devto",
+     "title": "LocalWriteAgent-MCP Part 2: Anti-Tool-Poisoning, Docker Self-Hosting, and Isolated OpenCode Tasks",
+     "url": "https://dev.to/necoz/localwriteagent-mcp-part-2-anti-tool-poisoning-docker-self-hosting-and-isolated-opencode-tasks-4co1",
+     "date": "2026-12-24",
+     "score": null,
      "comments": null
     },
     {
@@ -82,35 +214,51 @@
      "comments": null
     },
     {
+     "source": "devto",
+     "title": "I Built a Zero-Knowledge MCP Bridge to Let Claude.ai Edit My Local Codebase Safely",
+     "url": "https://dev.to/startupcafe/i-built-a-zero-knowledge-mcp-bridge-to-let-claudeai-edit-my-local-codebase-safely-1a45",
+     "date": "2026-12-20",
+     "score": null,
+     "comments": null
+    },
+    {
+     "source": "devto",
+     "title": "Will MCP Apps Kill the Web? Let's Find Out (Live Demo🚀)",
+     "url": "https://dev.to/sylwia-lask/will-mcp-apps-kill-the-web-lets-find-out-live-demo-1dp2",
+     "date": "2026-12-16",
+     "score": null,
+     "comments": null
+    },
+    {
+     "source": "devto",
+     "title": "How I stopped an AI from guessing tax math: calling Brazil's official calculator through an MCP server",
+     "url": "https://dev.to/marlonferreira1800hue/how-i-stopped-an-ai-from-guessing-tax-math-calling-brazils-official-calculator-through-an-mcp-16am",
+     "date": "2026-12-03",
+     "score": null,
+     "comments": null
+    },
+    {
+     "source": "devto",
+     "title": "Pip Gets a Toolbelt: A Storybook Guide to AI Agent Tools, MCP and Permissions",
+     "url": "https://dev.to/amananandrai/pip-gets-a-toolbelt-a-storybook-guide-to-ai-agent-tools-mcp-and-permissions-16jl",
+     "date": "2026-12-30",
+     "score": null,
+     "comments": null
+    },
+    {
+     "source": "devto",
+     "title": "Your agent can run commands with only a file server and a Git server",
+     "url": "https://dev.to/bengreenberg/your-agent-can-run-commands-with-only-a-file-server-and-a-git-server-j00",
+     "date": "2026-12-23",
+     "score": null,
+     "comments": null
+    },
+    {
      "source": "hackernews",
      "title": "Show HN: SNMP Browser for Windows with a built-in MCP server",
      "url": "https://apps.microsoft.com/detail/9nhbn8pj63ff?hl=en-US&gl=US",
      "date": "2026-12-26",
      "score": 5,
-     "comments": null
-    },
-    {
-     "source": "hackernews",
-     "title": "Why Aside Stops Clicking: Inside Aside's CLI, MCP Server, and Sandboxed REPL",
-     "url": "https://gist.github.com/laudebugs/ddfd3f39500e035b9586268d4bca178a",
-     "date": "2026-12-26",
-     "score": 3,
-     "comments": null
-    },
-    {
-     "source": "hackernews",
-     "title": "Claude × Codex: an MCP server that lets Claude draw via the Codex desktop app",
-     "url": "https://github.com/x0doit/claude-codex-mcp",
-     "date": "2026-12-18",
-     "score": 4,
-     "comments": null
-    },
-    {
-     "source": "hackernews",
-     "title": "Show HN: Sniperp – 7venue perp microstructure terminal and MCP server",
-     "url": "https://sniperp.com/",
-     "date": "2026-12-18",
-     "score": 3,
      "comments": null
     }
    ]
@@ -118,10 +266,28 @@
   {
    "topic": "open source AI coding agent",
    "sources": {
+    "devto": "ok",
+    "github": "ok",
     "hackernews": "ok",
     "reddit": "unreachable"
    },
    "items": [
+    {
+     "source": "devto",
+     "title": "My agent's PR passed every test. A human still found the bug.",
+     "url": "https://dev.to/kidkender/my-agents-pr-passed-every-test-a-human-still-found-the-bug-2jom",
+     "date": "2026-12-18",
+     "score": null,
+     "comments": null
+    },
+    {
+     "source": "hackernews",
+     "title": "Show HN: OpenSpans – Open-source router for AI agent traces, in Rust",
+     "url": "https://github.com/openspans/openspans",
+     "date": "2026-12-17",
+     "score": 7,
+     "comments": null
+    },
     {
      "source": "hackernews",
      "title": "Show HN: Mobaide – Use coding agents on all your computers without SSH",
@@ -140,10 +306,10 @@
     },
     {
      "source": "hackernews",
-     "title": "Show HN: OpenSpans – Open-source router for AI agent traces, in Rust",
-     "url": "https://github.com/openspans/openspans",
-     "date": "2026-12-17",
-     "score": 7,
+     "title": "Show HN: Fincept – open-source finance terminal operated by AI agents",
+     "url": "https://github.com/Fincept-Corporation/FinceptTerminal",
+     "date": "2026-12-30",
+     "score": 3,
      "comments": null
     },
     {
@@ -156,10 +322,58 @@
     },
     {
      "source": "hackernews",
+     "title": "Show HN: Poros – Open-source job search engine for AI agents via MCP",
+     "url": "https://poros-mcp.vercel.app/",
+     "date": "2026-12-21",
+     "score": 3,
+     "comments": null
+    },
+    {
+     "source": "hackernews",
+     "title": "Show HN: Ixway – OSS AI gateway for coding agents, apps and teams in Elixir",
+     "url": "https://github.com/Ixway-Labs/ixway",
+     "date": "2026-12-29",
+     "score": 3,
+     "comments": null
+    },
+    {
+     "source": "hackernews",
+     "title": "Show HN: Charter – open-source AI agents builder, alternative to Dify",
+     "url": "https://charterhq.io/",
+     "date": "2026-12-28",
+     "score": 3,
+     "comments": null
+    },
+    {
+     "source": "hackernews",
+     "title": "Show HN: BoxLite – Open-source microVMs for code your AI agent writes",
+     "url": "https://github.com/boxlite-ai/boxlite",
+     "date": "2026-12-21",
+     "score": 3,
+     "comments": null
+    },
+    {
+     "source": "hackernews",
+     "title": "RedClaw, an open-source red team for AI agents",
+     "url": "https://github.com/1clawAI/redclaw",
+     "date": "2026-12-28",
+     "score": 13,
+     "comments": null
+    },
+    {
+     "source": "hackernews",
      "title": "Phil, AI Agents for Android Phones",
      "url": "https://news.ycombinator.com/item?id=51023703",
      "date": "2026-12-23",
      "score": 5,
+     "comments": null
+    },
+    {
+     "source": "github",
+     "title": "Epic (Wave DOC-W8 / Tier 3): [VSK-DOC-E1 + FFM-DOC-E1 + RDW11-DOC-E1 + PST-DOC-E1] .well-known/agent-skills/index.json (discovery/0.2.0), SPEC v2 / VDC Receipts",
+     "url": "https://github.com/ShaftHQ/shafthq.github.io/issues/1395",
+     "date": "2026-12-23",
+     "score": null,
      "comments": null
     },
     {
@@ -169,22 +383,48 @@
      "date": "2026-12-21",
      "score": 3,
      "comments": null
+    },
+    {
+     "source": "github",
+     "title": "Adds Mnemonic Proxy, an MIT-licensed local memory proxy for AI coding agents to open-source memory engines",
+     "url": "https://github.com/mnemoverse/awesome-agent-memory/pull/138",
+     "date": "2026-12-16",
+     "score": null,
+     "comments": null
     }
    ]
   },
   {
    "topic": "text to SQL agent",
    "sources": {
+    "devto": "ok",
+    "github": "ok",
     "hackernews": "ok",
     "reddit": "unreachable"
    },
    "items": [
     {
+     "source": "devto",
+     "title": "AI-Style Text Programming in SQL: How Far Can You Get Without an LLM?",
+     "url": "https://dev.to/esproc_spl/ai-style-text-programming-in-sql-how-far-can-you-get-without-an-llm-ji3",
+     "date": "2026-12-29",
+     "score": null,
+     "comments": null
+    },
+    {
      "source": "hackernews",
      "title": "Show HN: Dockazor – a Mac app to run coding agents in parallel",
      "url": "https://www.dockazor.com/",
      "date": "2026-12-17",
-     "score": 14,
+     "score": 16,
+     "comments": null
+    },
+    {
+     "source": "hackernews",
+     "title": "Show HN: A GUI for polishing the text your coding agent writes",
+     "url": "https://draftmux.raine.dev/",
+     "date": "2026-12-01",
+     "score": 238,
      "comments": null
     },
     {
@@ -196,6 +436,22 @@
      "comments": null
     },
     {
+     "source": "github",
+     "title": "Add Text-to-SQL agent implementation",
+     "url": "https://github.com/Abdulrehman-008/AI-F26-Project-008-074-162/pull/9",
+     "date": "2026-12-18",
+     "score": null,
+     "comments": null
+    },
+    {
+     "source": "github",
+     "title": "feat(sql): implement secure text-to-SQL agent with read-only retrieval",
+     "url": "https://github.com/projetRaag/DataScience-Agentic-RAG/pull/5",
+     "date": "2026-12-27",
+     "score": null,
+     "comments": null
+    },
+    {
      "source": "hackernews",
      "title": "Show HN: We built this TUI to avoid Claude Code lock-in (or codex agy Grok etc.)",
      "url": "https://noricli.dev",
@@ -204,27 +460,67 @@
      "comments": null
     },
     {
-     "source": "hackernews",
-     "title": "I wanted Git push homelab main. Now I just text my agent",
-     "url": "https://dylanswartz.com/blog/heroku-is-not-the-vibe/",
-     "date": "2026-12-24",
-     "score": 3,
+     "source": "github",
+     "title": "Add a tool-using agent: SQL over XBRL facts for numbers, RAG for text",
+     "url": "https://github.com/JhanModi/financial-rag/pull/2",
+     "date": "2026-12-20",
+     "score": null,
      "comments": null
     },
     {
      "source": "hackernews",
-     "title": "Show HN: Connect AI agents to iMessage from your iPhone, no Mac needed",
-     "url": "https://misento.app/agents",
-     "date": "2026-12-08",
+     "title": "Show HN: Charter – open-source AI agents builder, alternative to Dify",
+     "url": "https://charterhq.io/",
+     "date": "2026-12-28",
      "score": 3,
      "comments": null
     },
     {
+     "source": "github",
+     "title": "feat: add safe Day 16 Text-to-SQL agent",
+     "url": "https://github.com/P-types/Bootcamp-26-ai-studio/pull/15",
+     "date": "2026-12-26",
+     "score": null,
+     "comments": null
+    },
+    {
+     "source": "github",
+     "title": "chore(deps): bump wcmatch from 10.1 to 13.0 in /examples/text-to-sql-agent",
+     "url": "https://github.com/empire-mind/langchain-ai-deepagents/pull/19",
+     "date": "2026-12-22",
+     "score": null,
+     "comments": null
+    },
+    {
+     "source": "github",
+     "title": "fix(agent): repair a failed query in a text language that is not SQL",
+     "url": "https://github.com/decisionbox-io/decisionbox-platform/pull/681",
+     "date": "2026-12-23",
+     "score": null,
+     "comments": null
+    },
+    {
      "source": "hackernews",
-     "title": "Show HN: Dez – AI multimedia studio in a plain text editor",
-     "url": "https://github.com/taoeffect/dez",
-     "date": "2026-12-15",
-     "score": 4,
+     "title": "Show HN: I turned Qwen into an interactive voice agent",
+     "url": "https://github.com/speakrail/speakrail",
+     "date": "2026-12-07",
+     "score": 6,
+     "comments": null
+    },
+    {
+     "source": "github",
+     "title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
+     "url": "https://github.com/KenUtsunomiya/distill/issues/357",
+     "date": "2026-12-22",
+     "score": null,
+     "comments": null
+    },
+    {
+     "source": "github",
+     "title": "Add Week 40: text-to-SQL agents, ERDs and the semantic layer",
+     "url": "https://github.com/kogantisasank831-ux/Prep/pull/40",
+     "date": "2026-12-22",
+     "score": null,
      "comments": null
     }
    ]
