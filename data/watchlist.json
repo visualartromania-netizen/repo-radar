@@ -1017,5 +1017,43 @@
   "added": "2026-12-30",
   "auto": true,
   "source": "118 stele pe zi de la lansare (72 zile); locul 5 pe Trendshift; în GitHub Trending; 10 contributori, 626 fork-uri, are release"
+ },
+ {
+  "key": "https://github.com/microsoft/powerbi-modeling-mcp",
+  "repo": "microsoft/powerbi-modeling-mcp",
+  "id": 1077436684,
+  "added": "2026-12-31",
+  "source": "adăugat manual"
+ },
+ {
+  "key": "https://github.com/fastrepl/anarlog",
+  "repo": "fastrepl/anarlog",
+  "id": 900550981,
+  "added": "2026-12-31",
+  "source": "adăugat manual"
+ },
+ {
+  "key": "https://github.com/remotion-dev/skills",
+  "repo": "remotion-dev/skills",
+  "id": 1137388347,
+  "added": "2026-12-31",
+  "auto": true,
+  "source": "62 stele pe zi în ultimele zile; în clasamentele recente skills.sh, după instalări"
+ },
+ {
+  "key": "https://github.com/weavon/weavon",
+  "repo": "weavon/weavon",
+  "id": 1451867290,
+  "added": "2026-12-31",
+  "auto": true,
+  "source": "351 puncte pe Hacker News: https://news.ycombinator.com/item?id=50762625; 10 contributori, 53 fork-uri, are release"
+ },
+ {
+  "key": "https://github.com/blotato/contentskills",
+  "repo": "blotato/contentskills",
+  "id": 1466778426,
+  "added": "2026-12-31",
+  "auto": true,
+  "source": "67 stele pe zi în ultimele zile; 10 contributori, 322 fork-uri, are release"
  }
 ]
