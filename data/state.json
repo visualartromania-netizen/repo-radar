@@ -5,8 +5,8 @@
    "repo": "mattpocock/skills",
    "description": "Skills for Real Engineers. Straight from my .agents directory.",
    "topics": [],
-   "stars": 362732,
-   "forks": 30671,
+   "stars": 363124,
+   "forks": 30699,
    "pushedAt": "2026-12-28T16:13:44Z",
    "createdAt": "2026-02-03T11:15:53Z",
    "archived": false,
@@ -96,7 +96,7 @@
     "claude-skills",
     "claude-code-skill"
    ],
-   "stars": 4311,
+   "stars": 4316,
    "forks": 452,
    "pushedAt": "2026-12-23T18:58:28Z",
    "createdAt": "2026-02-15T19:18:12Z",
@@ -134,8 +134,8 @@
    "repo": "cloudflare/security-audit-skill",
    "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
    "topics": [],
-   "stars": 91437,
-   "forks": 6337,
+   "stars": 91477,
+   "forks": 6338,
    "pushedAt": "2026-12-17T12:50:39Z",
    "createdAt": "2026-06-18T14:08:44Z",
    "archived": false,
@@ -162,8 +162,8 @@
    "repo": "bradautomates/claude-video",
    "description": "Give Claude the ability to watch any video. /watch downloads, extracts frames, transcribes, hands it all to Claude.",
    "topics": [],
-   "stars": 24762,
-   "forks": 2784,
+   "stars": 24779,
+   "forks": 2789,
    "pushedAt": "2026-09-25T01:25:54Z",
    "createdAt": "2026-04-24T04:40:43Z",
    "archived": false,
@@ -209,9 +209,9 @@
     "slide",
     "aippt"
    ],
-   "stars": 87848,
-   "forks": 6740,
-   "pushedAt": "2026-12-31T05:29:12Z",
+   "stars": 87917,
+   "forks": 6742,
+   "pushedAt": "2026-12-31T12:48:58Z",
    "createdAt": "2025-12-10T06:54:33Z",
    "archived": false,
    "license": "MIT",
@@ -221,13 +221,13 @@
     "url": "https://github.com/hugohe3/ppt-master/releases/tag/v8.4.1"
    },
    "branch": "main",
-   "head": "2dacfc3b08fcd6cf1bda35a77c71c28979c64e5d"
+   "head": "f3298244535ae680b9737be5d6529b739eac43b4"
   },
   "misses": 0,
   "sensitive": {
    ".claude-plugin/marketplace.json": "9c74011caceb",
    "skills/.claude-plugin/plugin.json": "bdf3e3eafd02",
-   "skills/ppt-master/SKILL.md": "ccc888fb77f8"
+   "skills/ppt-master/SKILL.md": "c2aee3502827"
   },
   "advisories": [
    "GHSA-8qv4-8xgv-jxp5",
@@ -254,8 +254,8 @@
     "superpowers",
     "subagent-driven-development"
    ],
-   "stars": 346281,
-   "forks": 30679,
+   "stars": 346429,
+   "forks": 30689,
    "pushedAt": "2026-12-31T01:49:58Z",
    "createdAt": "2025-10-09T19:45:18Z",
    "archived": false,
@@ -327,8 +327,8 @@
     "mcp",
     "graphify"
    ],
-   "stars": 167272,
-   "forks": 16151,
+   "stars": 167402,
+   "forks": 16162,
    "pushedAt": "2026-12-30T18:31:34Z",
    "createdAt": "2026-04-03T15:49:07Z",
    "archived": false,
@@ -375,8 +375,8 @@
     "mermaid",
     "svg"
    ],
-   "stars": 84919,
-   "forks": 5736,
+   "stars": 84948,
+   "forks": 5741,
    "pushedAt": "2026-12-30T22:48:43Z",
    "createdAt": "2026-04-16T18:01:16Z",
    "archived": false,
@@ -411,8 +411,8 @@
    "topics": [
     "playwright"
    ],
-   "stars": 16296,
-   "forks": 1042,
+   "stars": 16300,
+   "forks": 1043,
    "pushedAt": "2026-12-29T00:14:07Z",
    "createdAt": "2020-06-19T18:34:03Z",
    "archived": false,
@@ -465,9 +465,9 @@
     "visualization",
     "code-analysis"
    ],
-   "stars": 116035,
-   "forks": 7973,
-   "pushedAt": "2026-12-30T08:52:13Z",
+   "stars": 116158,
+   "forks": 7979,
+   "pushedAt": "2026-12-31T13:00:48Z",
    "createdAt": "2026-04-15T05:27:37Z",
    "archived": false,
    "license": "Apache-2.0",
@@ -524,8 +524,8 @@
     "qoder",
     "trae"
    ],
-   "stars": 176836,
-   "forks": 18267,
+   "stars": 177090,
+   "forks": 18287,
    "pushedAt": "2026-12-29T04:06:52Z",
    "createdAt": "2025-11-30T11:36:31Z",
    "archived": false,
@@ -579,7 +579,7 @@
     "statusline",
     "typescript"
    ],
-   "stars": 29463,
+   "stars": 29464,
    "forks": 1368,
    "pushedAt": "2026-12-30T20:22:23Z",
    "createdAt": "2026-01-02T01:35:07Z",
@@ -640,8 +640,8 @@
     "claude-code-skill",
     "opus-5-5"
    ],
-   "stars": 34763,
-   "forks": 4619,
+   "stars": 34835,
+   "forks": 4626,
    "pushedAt": "2026-11-26T09:48:06Z",
    "createdAt": "2026-09-26T10:10:41Z",
    "archived": false,
@@ -677,8 +677,8 @@
    "repo": "vercel-labs/skills",
    "description": "The open agent skills tool - npx skills",
    "topics": [],
-   "stars": 45855,
-   "forks": 4226,
+   "stars": 45896,
+   "forks": 4232,
    "pushedAt": "2026-12-29T10:14:17Z",
    "createdAt": "2026-01-14T21:31:18Z",
    "archived": false,
@@ -723,8 +723,8 @@
     "design",
     "slop"
    ],
-   "stars": 134246,
-   "forks": 8209,
+   "stars": 134463,
+   "forks": 8228,
    "pushedAt": "2026-12-31T06:01:20Z",
    "createdAt": "2025-11-16T01:52:04Z",
    "archived": false,
@@ -811,8 +811,8 @@
     "humanizer",
     "llm"
    ],
-   "stars": 86137,
-   "forks": 6862,
+   "stars": 86218,
+   "forks": 6868,
    "pushedAt": "2026-12-30T14:41:50Z",
    "createdAt": "2026-01-18T05:30:15Z",
    "archived": false,
@@ -867,9 +867,9 @@
     "video-editing",
     "video-generation"
    ],
-   "stars": 117219,
-   "forks": 11427,
-   "pushedAt": "2026-12-31T06:19:23Z",
+   "stars": 117420,
+   "forks": 11462,
+   "pushedAt": "2026-12-31T09:15:55Z",
    "createdAt": "2026-03-10T01:51:06Z",
    "archived": false,
    "license": "Apache-2.0",
@@ -879,7 +879,7 @@
     "url": "https://github.com/heygen-com/hyperframes/releases/tag/v0.10.84"
    },
    "branch": "main",
-   "head": "94bbc8d97f8870dcab361821a6e9a3b9d60bc3be"
+   "head": "b091a57706427a78f4cd726f586db7e374536c82"
   },
   "misses": 0,
   "sensitive": {
@@ -1444,8 +1444,8 @@
     "prompt-engineering",
     "yagni"
    ],
-   "stars": 222830,
-   "forks": 13287,
+   "stars": 223005,
+   "forks": 13304,
    "pushedAt": "2026-12-14T17:44:57Z",
    "createdAt": "2026-06-12T00:52:37Z",
    "archived": false,
@@ -1516,8 +1516,8 @@
    "repo": "multica-ai/andrej-karpathy-skills",
    "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
    "topics": [],
-   "stars": 244189,
-   "forks": 24276,
+   "stars": 244239,
+   "forks": 24287,
    "pushedAt": "2026-04-20T10:05:04Z",
    "createdAt": "2026-01-27T03:53:13Z",
    "archived": false,
@@ -1545,7 +1545,7 @@
    "repo": "DannyMac180/skills",
    "description": "AI agent skills created by me: Dan McAteer",
    "topics": [],
-   "stars": 1284,
+   "stars": 1285,
    "forks": 101,
    "pushedAt": "2026-12-28T22:17:56Z",
    "createdAt": "2026-05-29T14:54:55Z",
@@ -1621,8 +1621,8 @@
    "repo": "openai/codex-plugin-cc",
    "description": "Use Codex from Claude Code to review code or delegate tasks.",
    "topics": [],
-   "stars": 36322,
-   "forks": 2525,
+   "stars": 36328,
+   "forks": 2528,
    "pushedAt": "2026-07-08T00:17:31Z",
    "createdAt": "2026-03-30T15:29:52Z",
    "archived": false,
@@ -1658,8 +1658,8 @@
    "repo": "anthropics/knowledge-work-plugins",
    "description": "Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork",
    "topics": [],
-   "stars": 38810,
-   "forks": 4398,
+   "stars": 38816,
+   "forks": 4397,
    "pushedAt": "2026-12-18T19:16:27Z",
    "createdAt": "2026-01-23T20:11:54Z",
    "archived": false,
@@ -1998,19 +1998,19 @@
     "registry",
     "secrets"
    ],
-   "stars": 11778,
-   "forks": 1421,
-   "pushedAt": "2026-12-31T06:20:50Z",
+   "stars": 11787,
+   "forks": 1423,
+   "pushedAt": "2026-12-31T10:51:53Z",
    "createdAt": "2026-07-15T13:38:07Z",
    "archived": false,
    "license": "Nestandard",
    "release": {
-    "tag": "v1.9.0",
-    "date": "2026-12-30T06:35:32Z",
-    "url": "https://github.com/superdesigndev/treg/releases/tag/v1.9.0"
+    "tag": "v1.9.1",
+    "date": "2026-12-31T11:07:39Z",
+    "url": "https://github.com/superdesigndev/treg/releases/tag/v1.9.1"
    },
    "branch": "main",
-   "head": "857c26402d0209a9067065bad524ea090962d613"
+   "head": "66aa59a89aea3df50e89a7f35439d3de4b04af08"
   },
   "misses": 0,
   "sensitive": {
@@ -2101,13 +2101,13 @@
    "skills/review-analysis/SKILL.md": "2e008077f233",
    "skills/treg/SKILL.md": "e2ab4bc6f56c",
    "skills/web-access/SKILL.md": "59e3b0160f4a",
-   "src/treg/bootstrap.py": "ebf382b48e54",
+   "src/treg/bootstrap.py": "4e041e8ae56e",
    "src/treg/bootstrap_handlers.py": "dcd3f0cece80",
-   "src/treg/bootstrap_http.py": "29c445531517",
+   "src/treg/bootstrap_http.py": "e687924a2681",
    "src/treg/bootstrap_sponsored.py": "edd3f528ab4f",
-   "src/treg/web/install-bin.sh": "ee4268a90666",
-   "src/treg/web/install.ps1": "b24f1cff6d50",
-   "src/treg/web/install.sh": "b4e6676b4e22",
+   "src/treg/web/install-bin.sh": "44e7d03f5ac3",
+   "src/treg/web/install.ps1": "b4f657274beb",
+   "src/treg/web/install.sh": "0e2d79476da5",
    "src/treg/web/skill.md": "ea581eb7fd2b",
    "src/treg/web/skills/ai-ugc-video/SKILL.md": "a320eef34145",
    "src/treg/web/skills/doomscroll/SKILL.md": "9e261c098f7f",
@@ -2140,19 +2140,19 @@
     "mcp-server",
     "vibe-coding"
    ],
-   "stars": 67186,
-   "forks": 3446,
-   "pushedAt": "2026-12-30T14:42:51Z",
+   "stars": 67200,
+   "forks": 3450,
+   "pushedAt": "2026-12-31T12:38:20Z",
    "createdAt": "2025-03-26T23:40:39Z",
    "archived": false,
    "license": "MIT",
    "release": {
-    "tag": "@upstash/context7-mcp@4.9.21",
-    "date": "2026-12-29T09:27:40Z",
-    "url": "https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.21"
+    "tag": "@upstash/context7-sdk@0.7.2",
+    "date": "2026-12-31T11:57:40Z",
+    "url": "https://github.com/upstash/context7/releases/tag/%40upstash/context7-sdk%400.7.2"
    },
    "branch": "master",
-   "head": "98a38b71cfd5867f424f9f485d66212d86d90155"
+   "head": "b289978345e11765b8e84b1875c701c222ccfee3"
   },
   "misses": 0,
   "sensitive": {
@@ -2199,8 +2199,8 @@
     "skill",
     "tokens"
    ],
-   "stars": 129658,
-   "forks": 7610,
+   "stars": 129697,
+   "forks": 7612,
    "pushedAt": "2026-12-29T21:35:16Z",
    "createdAt": "2026-04-04T10:03:00Z",
    "archived": false,
@@ -2289,8 +2289,8 @@
     "agents",
     "ai-memory"
    ],
-   "stars": 77304,
-   "forks": 9336,
+   "stars": 77352,
+   "forks": 9333,
    "pushedAt": "2026-12-30T22:20:46Z",
    "createdAt": "2025-10-30T11:49:48Z",
    "archived": false,
@@ -2376,9 +2376,9 @@
     "mcp",
     "productivity"
    ],
-   "stars": 332366,
-   "forks": 48342,
-   "pushedAt": "2026-12-30T16:17:01Z",
+   "stars": 332487,
+   "forks": 48359,
+   "pushedAt": "2026-12-31T08:57:08Z",
    "createdAt": "2026-01-18T00:51:51Z",
    "archived": false,
    "license": "MIT",
@@ -2388,7 +2388,7 @@
     "url": "https://github.com/affaan-m/ECC/releases/tag/v2.2.3"
    },
    "branch": "main",
-   "head": "e6e43109fa6c1226ccdfa479bb968d3fa311b21e"
+   "head": "e9d7b7fea1f123b175ae11730b3ddb9af27930d9"
   },
   "misses": 0,
   "sensitive": {
@@ -3187,9 +3187,9 @@
     "memory-engine",
     "rag"
    ],
-   "stars": 124707,
-   "forks": 11072,
-   "pushedAt": "2026-12-31T06:02:24Z",
+   "stars": 124742,
+   "forks": 11075,
+   "pushedAt": "2026-12-31T12:54:04Z",
    "createdAt": "2025-08-31T20:50:03Z",
    "archived": false,
    "license": "Apache-2.0",
@@ -3199,7 +3199,7 @@
     "url": "https://github.com/thedotmack/claude-mem/releases/tag/v18.4.0"
    },
    "branch": "main",
-   "head": "07c396dd770dc970684a96088fb9f79ae5ffa7d2"
+   "head": "1daea5a23cf6800e4d2c4727fe4e42757e7712b2"
   },
   "misses": 0,
   "sensitive": {
@@ -3209,11 +3209,11 @@
    ".claude/skills/community-sweep/SKILL.md": "b55a5ce7a510",
    "claude-mem-cursor/hooks/hooks.json": "3583ab2b31cb",
    "claude-mem-cursor/skills/2026/SKILL.md": "1d6c61f220cd",
-   "claude-mem-cursor/skills/agent-cost-report/SKILL.md": "d27f92210bc4",
+   "claude-mem-cursor/skills/agent-cost-report/SKILL.md": "acad72fb914e",
    "claude-mem-cursor/skills/install/SKILL.md": "d23088ec955a",
    "claude-mem-cursor/skills/mem-search/SKILL.md": "d5dfea281d5f",
    "claude-mem-grok-bot/skills/2026/SKILL.md": "1d6c61f220cd",
-   "claude-mem-grok-bot/skills/agent-cost-report/SKILL.md": "d27f92210bc4",
+   "claude-mem-grok-bot/skills/agent-cost-report/SKILL.md": "acad72fb914e",
    "claude-mem-grok-bot/skills/host-observer/SKILL.md": "bb5770c93578",
    "claude-mem-grok-bot/skills/install/SKILL.md": "ead8817f00a2",
    "claude-mem-grok-bot/skills/mem-search/SKILL.md": "89e5317771fb",
@@ -3221,7 +3221,7 @@
    "cowork/.mcp.json": "cf143392e112",
    "cowork/hooks/hooks.json": "4a96fa737a93",
    "cowork/skills/2026/SKILL.md": "1d6c61f220cd",
-   "cowork/skills/agent-cost-report/SKILL.md": "d27f92210bc4",
+   "cowork/skills/agent-cost-report/SKILL.md": "acad72fb914e",
    "cowork/skills/mem-search/SKILL.md": "4568707b61c3",
    "cowork/skills/mem-setup/SKILL.md": "d3add7647255",
    "cowork/skills/top-of-mind/SKILL.md": "0f8faac0035e",
@@ -3235,15 +3235,15 @@
    "integrations/goose-plugin/hooks/hooks.json": "2d95ff18ea5a",
    "integrations/goose-plugin/skills/memory/SKILL.md": "e1731372a915",
    "ods/install.mjs": "9593b58a6a31",
-   "omp/hooks/claude-mem.ts": "6797d052dafc",
+   "omp/hooks/claude-mem.ts": "be722cdbe640",
    "openclaw/SKILL.md": "51e1be1df56d",
    "openclaw/install.sh": "740ddada71d1",
    "openclaw/skills/2026/SKILL.md": "1d6c61f220cd",
-   "openclaw/skills/agent-cost-report/SKILL.md": "d27f92210bc4",
+   "openclaw/skills/agent-cost-report/SKILL.md": "acad72fb914e",
    "openclaw/skills/do/SKILL.md": "d7d126850ac0",
    "openclaw/skills/make-plan/SKILL.md": "743121868e3a",
    "openclaw/src/install-sh-extension-dir.test.ts": "16ec731d800b",
-   "package.json": "7540710c42aa",
+   "package.json": "22774796f4ce",
    "plugin/.claude-plugin/plugin.json": "d389419ad9e4",
    "plugin/.mcp.json": "cb4ec16560e4",
    "plugin/hooks.json": "a6343d2f4701",
@@ -3254,7 +3254,7 @@
    "plugin/hooks/qoder-hooks.json": "af7504602760",
    "plugin/hooks/qoder-repo-hooks.json": "7e5d9dbc92e6",
    "plugin/skills/2026/SKILL.md": "75be955446f7",
-   "plugin/skills/agent-cost-report/SKILL.md": "d27f92210bc4",
+   "plugin/skills/agent-cost-report/SKILL.md": "acad72fb914e",
    "plugin/skills/babysit/SKILL.md": "850bef67b894",
    "plugin/skills/backup-setup/SKILL.md": "bfbaca68d0d4",
    "plugin/skills/build-and-release/SKILL.md": "aa5d90734daa",
@@ -3339,10 +3339,11 @@
    "src/ui/viewer/hooks/useFeedItemDelete.ts": "e36091651f9f",
    "src/ui/viewer/hooks/useGitHubStars.ts": "fe50f7fdd4c5",
    "src/ui/viewer/hooks/useMediaStates.ts": "50db873af733",
-   "src/ui/viewer/hooks/useMemorySearch.ts": "3937a6ad7e34",
+   "src/ui/viewer/hooks/useMemorySearch.ts": "ed30cfadd589",
    "src/ui/viewer/hooks/useObserverUsage.ts": "bde749a37d6a",
+   "src/ui/viewer/hooks/usePageTitle.ts": "5d56b56d4560",
    "src/ui/viewer/hooks/usePagination.ts": "8be501a9cb26",
-   "src/ui/viewer/hooks/useSSE.ts": "ddb7524a1793",
+   "src/ui/viewer/hooks/useSSE.ts": "c04e8625dcd5",
    "src/ui/viewer/hooks/useSessionCatalog.ts": "f11abc5608a9",
    "src/ui/viewer/hooks/useSettings.ts": "3298d04c66f1",
    "src/ui/viewer/hooks/useSettingsDraft.ts": "1ae9e968d5b4",
@@ -3372,8 +3373,8 @@
     "skills",
     "codex"
    ],
-   "stars": 127624,
-   "forks": 13288,
+   "stars": 127658,
+   "forks": 13298,
    "pushedAt": "2026-12-30T03:30:23Z",
    "createdAt": "2026-02-15T20:20:26Z",
    "archived": false,
@@ -3460,9 +3461,9 @@
     "tokens",
     "typescript"
    ],
-   "stars": 82835,
-   "forks": 6597,
-   "pushedAt": "2026-12-31T06:12:47Z",
+   "stars": 82843,
+   "forks": 6601,
+   "pushedAt": "2026-12-31T07:35:29Z",
    "createdAt": "2026-01-07T19:58:51Z",
    "archived": false,
    "license": "Apache-2.0",
@@ -3472,7 +3473,7 @@
     "url": "https://github.com/headroomlabs-ai/headroom/releases/tag/v0.46.0"
    },
    "branch": "main",
-   "head": "76256bb833ad423334388e129d0da6510fdbdd88"
+   "head": "a828de21879f24d4739858b4939e82bc74a94a17"
   },
   "misses": 0,
   "sensitive": {
@@ -3530,8 +3531,8 @@
     "spec-driven-development",
     "sdlc"
    ],
-   "stars": 57567,
-   "forks": 6309,
+   "stars": 57580,
+   "forks": 6310,
    "pushedAt": "2026-12-31T00:25:21Z",
    "createdAt": "2025-04-13T14:54:25Z",
    "archived": false,
@@ -3657,9 +3658,9 @@
     "code-review",
     "codex"
    ],
-   "stars": 146617,
-   "forks": 21584,
-   "pushedAt": "2026-12-31T06:01:43Z",
+   "stars": 146650,
+   "forks": 21583,
+   "pushedAt": "2026-12-31T12:04:21Z",
    "createdAt": "2026-03-11T21:22:45Z",
    "archived": false,
    "license": "MIT",
@@ -3669,7 +3670,7 @@
     "url": "https://github.com/garrytan/gstack/releases/tag/v1.116.2.0"
    },
    "branch": "main",
-   "head": "b6ebc84ff1f16cb4edeeebedbcc96d2915baf530"
+   "head": "9d992431514cb481dcc87e9b262c752214694cf9"
   },
   "misses": 0,
   "sensitive": {
@@ -3695,7 +3696,7 @@
    "design-consultation/SKILL.md": "a5b56dba8016",
    "design-html/SKILL.md": "360bd802c8c1",
    "design-motion/SKILL.md": "a983ef39b8a0",
-   "design-shotgun/SKILL.md": "db8bebd05682",
+   "design-shotgun/SKILL.md": "be7f690fb982",
    "design-taste/SKILL.md": "77dfa4aa86ba",
    "deslop-shared-libs/SKILL.md": "45dc0b7a8bb7",
    "devex-review/SKILL.md": "e987261f8f26",
@@ -3753,7 +3754,7 @@
    "make-pdf/src/setup.ts": "af249284ef4d",
    "merge-queue/SKILL.md": "7f59608ec1dc",
    "modernize/SKILL.md": "ae016a472db1",
-   "office-hours/SKILL.md": "fe809cc03da0",
+   "office-hours/SKILL.md": "c1e315e7c4da",
    "open-gstack-browser/SKILL.md": "e5063cf4ae1d",
    "openclaw/skills/gstack-openclaw-ceo-review/SKILL.md": "a71bb3bb8569",
    "openclaw/skills/gstack-openclaw-office-hours/SKILL.md": "9d52b3134e65",
@@ -3761,7 +3762,7 @@
    "package.json": "1981a348060d",
    "pair-agent/SKILL.md": "044d8455dd02",
    "plan-ceo-review/SKILL.md": "8751456269ff",
-   "plan-design-review/SKILL.md": "de291b9ee262",
+   "plan-design-review/SKILL.md": "8c46b8a4e03b",
    "plan-devex-review/SKILL.md": "8ff460bebe49",
    "plan-eng-review/SKILL.md": "afbe8f5fece5",
    "plan-tune/SKILL.md": "bbff89bbf4b0",
@@ -3782,7 +3783,7 @@
    "setup.ps1": "7e893e9877e8",
    "ship/SKILL.md": "ca58cca0a27b",
    "skillify/SKILL.md": "c0bbd6b4ea1a",
-   "spec/SKILL.md": "07d591a4515d",
+   "spec/SKILL.md": "1b5671796520",
    "sync-gbrain/SKILL.md": "711d6af5c05e",
    "test-audit/SKILL.md": "767d948b2ce6",
    "ubicloud/SKILL.md": "80bb29d7ecd6",
@@ -3823,8 +3824,8 @@
     "developer-tools-ai-agent",
     "vibe-coding"
    ],
-   "stars": 98469,
-   "forks": 8349,
+   "stars": 98507,
+   "forks": 8354,
    "pushedAt": "2026-12-27T10:13:40Z",
    "createdAt": "2026-03-15T02:30:51Z",
    "archived": false,
@@ -3878,8 +3879,8 @@
    "topics": [
     "agent-skills"
    ],
-   "stars": 213851,
-   "forks": 24953,
+   "stars": 213935,
+   "forks": 24967,
    "pushedAt": "2026-12-22T19:50:01Z",
    "createdAt": "2025-09-22T15:53:31Z",
    "archived": false,
@@ -3929,8 +3930,8 @@
     "code-graphs",
     "spanner-graph"
    ],
-   "stars": 4496,
-   "forks": 249,
+   "stars": 4551,
+   "forks": 256,
    "pushedAt": "2026-12-23T23:48:36Z",
    "createdAt": "2026-11-30T18:29:29Z",
    "archived": false,
@@ -3961,8 +3962,8 @@
    "repo": "anthropics/claude-cookbooks",
    "description": "A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.",
    "topics": [],
-   "stars": 57062,
-   "forks": 7030,
+   "stars": 57070,
+   "forks": 7031,
    "pushedAt": "2026-12-22T18:36:35Z",
    "createdAt": "2023-08-15T20:23:51Z",
    "archived": false,
@@ -3996,8 +3997,8 @@
    "repo": "vercel-labs/agent-browser",
    "description": "Browser automation CLI for AI agents",
    "topics": [],
-   "stars": 57116,
-   "forks": 3952,
+   "stars": 57139,
+   "forks": 3956,
    "pushedAt": "2026-12-30T21:12:20Z",
    "createdAt": "2026-01-11T05:38:15Z",
    "archived": false,
@@ -4057,8 +4058,8 @@
     "computer-use-agent",
     "computer-use-agents"
    ],
-   "stars": 29772,
-   "forks": 2241,
+   "stars": 29779,
+   "forks": 2242,
    "pushedAt": "2026-12-30T21:10:47Z",
    "createdAt": "2026-02-19T18:00:49Z",
    "archived": false,
@@ -4114,8 +4115,8 @@
     "tui",
     "workspace-manager"
    ],
-   "stars": 56991,
-   "forks": 4571,
+   "stars": 57028,
+   "forks": 4572,
    "pushedAt": "2026-12-05T21:06:12Z",
    "createdAt": "2026-03-27T17:54:33Z",
    "archived": false,
@@ -4162,7 +4163,7 @@
     "coding",
     "lifeos"
    ],
-   "stars": 21172,
+   "stars": 21175,
    "forks": 2630,
    "pushedAt": "2026-12-30T23:40:03Z",
    "createdAt": "2025-09-08T16:18:30Z",
@@ -4565,9 +4566,9 @@
     "llm",
     "project-management"
    ],
-   "stars": 125784,
-   "forks": 20928,
-   "pushedAt": "2026-12-31T06:12:24Z",
+   "stars": 125851,
+   "forks": 20934,
+   "pushedAt": "2026-12-31T12:51:43Z",
    "createdAt": "2026-03-02T15:01:51Z",
    "archived": false,
    "license": "MIT",
@@ -4577,7 +4578,7 @@
     "url": "https://github.com/paperclipai/paperclip/releases/tag/v2026.1221.0"
    },
    "branch": "master",
-   "head": "deeb14df1e256aa040bea3b2319125e76c2e6695"
+   "head": "e4793e22dd75b7546d67dd5c193c3ed6e2020902"
   },
   "misses": 0,
   "sensitive": {
@@ -5015,9 +5016,9 @@
     "ai-tools",
     "tool-calling"
    ],
-   "stars": 31829,
-   "forks": 5068,
-   "pushedAt": "2026-12-30T21:43:08Z",
+   "stars": 31833,
+   "forks": 5069,
+   "pushedAt": "2026-12-31T10:07:35Z",
    "createdAt": "2024-02-23T13:58:27Z",
    "archived": false,
    "license": "MIT",
@@ -5116,9 +5117,9 @@
     "code",
     "vibe-coding"
    ],
-   "stars": 118717,
-   "forks": 19307,
-   "pushedAt": "2026-12-31T06:22:01Z",
+   "stars": 119024,
+   "forks": 19358,
+   "pushedAt": "2026-12-31T13:01:15Z",
    "createdAt": "2026-02-08T23:46:22Z",
    "archived": false,
    "license": "MIT",
@@ -5128,7 +5129,7 @@
     "url": "https://github.com/pingdotgg/t3code/releases/tag/v0.1.18"
    },
    "branch": "main",
-   "head": "b9059a27dffb3e237beeed933ca202abc4b0e091"
+   "head": "18152825ca2c992d550a70f1820138b0bb88add2"
   },
   "misses": 0,
   "sensitive": {
@@ -5258,7 +5259,7 @@
    "apps/web/src/hooks/useRemoveProjectMembers.ts": "113fc1ae8d71",
    "apps/web/src/hooks/useResizableWidth.browser.test.tsx": "d6f3644ded3c",
    "apps/web/src/hooks/useResizableWidth.ts": "d01aa5897246",
-   "apps/web/src/hooks/useResizeDrag.ts": "b84eed963805",
+   "apps/web/src/hooks/useResizeDrag.ts": "d263eb0a287c",
    "apps/web/src/hooks/useResizeImageAttachments.ts": "ea30e47bf88e",
    "apps/web/src/hooks/useRightPanelSheetLayout.browser.test.tsx": "944618737881",
    "apps/web/src/hooks/useRightPanelSheetLayout.ts": "cb8f037d055c",
@@ -5333,15 +5334,15 @@
     "llm-agents",
     "terminal-agent"
    ],
-   "stars": 15459,
-   "forks": 1333,
-   "pushedAt": "2026-12-31T03:50:46Z",
+   "stars": 15501,
+   "forks": 1342,
+   "pushedAt": "2026-12-31T12:38:28Z",
    "createdAt": "2026-11-17T09:07:41Z",
    "archived": false,
    "license": "MIT",
    "release": null,
    "branch": "main",
-   "head": "c40513b32c72732ad2eed269481d1fde56ca4344"
+   "head": "07b98ccab6429f568f07a8393a47fa691001c66f"
   },
   "misses": 0,
   "sensitive": {
@@ -5368,8 +5369,8 @@
     "notes-app",
     "self-learning"
    ],
-   "stars": 43459,
-   "forks": 5033,
+   "stars": 43464,
+   "forks": 5035,
    "pushedAt": "2026-12-29T15:39:16Z",
    "createdAt": "2024-10-21T17:58:46Z",
    "archived": false,
@@ -5458,8 +5459,8 @@
     "xiaohongshu",
     "youtube-transcript"
    ],
-   "stars": 131412,
-   "forks": 11784,
+   "stars": 131598,
+   "forks": 11799,
    "pushedAt": "2026-12-28T09:25:09Z",
    "createdAt": "2026-02-24T02:10:24Z",
    "archived": false,
@@ -5512,19 +5513,19 @@
     "mcp-client",
     "mcp-server"
    ],
-   "stars": 216098,
-   "forks": 62056,
-   "pushedAt": "2026-12-31T06:17:59Z",
+   "stars": 216120,
+   "forks": 62061,
+   "pushedAt": "2026-12-31T12:41:38Z",
    "createdAt": "2019-06-22T09:24:21Z",
    "archived": false,
    "license": "Nestandard",
    "release": {
-    "tag": "n8n@3.7.8",
-    "date": "2026-12-30T14:05:25Z",
-    "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.7.8"
+    "tag": "n8n@3.7.9",
+    "date": "2026-12-31T08:22:33Z",
+    "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.7.9"
    },
    "branch": "master",
-   "head": "aab18d2b724f827e82c1c7cdd81e99d7145c2c38"
+   "head": "8705bbf0faded42a5fd2997d6043cdd007e96061"
   },
   "misses": 0,
   "sensitive": {
@@ -5533,15 +5534,16 @@
    ".agents/skills/content-design/SKILL.md": "c0fc03c01d24",
    ".agents/skills/context-mcp-qa/SKILL.md": "dfdabfcd642f",
    ".agents/skills/contract-probe/SKILL.md": "7bc2c5e8c875",
-   ".agents/skills/create-agent-builder-eval/SKILL.md": "d756bf60a787",
-   ".agents/skills/create-agent-runtime-eval/SKILL.md": "7623dec4d5f3",
+   ".agents/skills/create-agent-builder-eval/SKILL.md": "4013f50afb62",
+   ".agents/skills/create-agent-runtime-eval/SKILL.md": "b3810756955b",
    ".agents/skills/create-community-node-lint-rule/SKILL.md": "da56097df8c5",
-   ".agents/skills/create-instance-ai-eval/SKILL.md": "5602b9451842",
+   ".agents/skills/create-instance-ai-eval/SKILL.md": "e230d41ba8fc",
    ".agents/skills/create-issue/SKILL.md": "be59fde661de",
    ".agents/skills/create-pr/SKILL.md": "a5f5757ca5d2",
    ".agents/skills/create-skill/SKILL.md": "7bbb278dbfeb",
    ".agents/skills/db-migrations/SKILL.md": "6905da7f140f",
    ".agents/skills/env-var-docs/SKILL.md": "4734f55fd011",
+   ".agents/skills/eval-foundations/SKILL.md": "55e772ff7dd6",
    ".agents/skills/experiments/SKILL.md": "f6852c883610",
    ".agents/skills/gh-stack/SKILL.md": "7fec64fa8cc4",
    ".agents/skills/human-like-code-review/SKILL.md": "a65cedf7fa66",
@@ -5690,9 +5692,9 @@
    "repo": "THU-MAIC/OpenMAIC",
    "description": "Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click",
    "topics": [],
-   "stars": 49791,
-   "forks": 7634,
-   "pushedAt": "2026-12-31T06:16:50Z",
+   "stars": 49821,
+   "forks": 7635,
+   "pushedAt": "2026-12-31T12:43:25Z",
    "createdAt": "2026-03-11T10:13:16Z",
    "archived": false,
    "license": "MIT",
@@ -5702,7 +5704,7 @@
     "url": "https://github.com/THU-MAIC/OpenMAIC/releases/tag/v1.8.0"
    },
    "branch": "main",
-   "head": "88d1dd039e64e31dc0c211a7acf291a6c055eb1c"
+   "head": "41aeea0746f648ed6f9c238e2e0afa3e8cc52836"
   },
   "misses": 0,
   "sensitive": {
@@ -5757,7 +5759,7 @@
    "skills/agent-runtime/workshop-style/SKILL.md": "de6bd98adfb7",
    "skills/agent-runtime/zone-of-proximal-development/SKILL.md": "2d12a2718184",
    "skills/classroom/classroom-explanation/SKILL.md": "6655e3bfd968",
-   "skills/openmaic/SKILL.md": "f39c43564e7a",
+   "skills/openmaic/SKILL.md": "8c18279c055f",
    "skills/pbl/pbl-check/SKILL.md": "24d987ad12c0",
    "skills/pbl/pbl-code/SKILL.md": "c931d6d54f4d",
    "skills/pbl/pbl-decide/SKILL.md": "762ddfd48f61",
@@ -5822,9 +5824,9 @@
     "ai-agent",
     "dsh-plugin"
    ],
-   "stars": 89069,
-   "forks": 7935,
-   "pushedAt": "2026-12-30T17:14:08Z",
+   "stars": 89115,
+   "forks": 7943,
+   "pushedAt": "2026-12-31T06:29:41Z",
    "createdAt": "2026-01-23T20:37:37Z",
    "archived": false,
    "license": "MIT",
@@ -5865,9 +5867,9 @@
     "llms",
     "aiagentframework"
    ],
-   "stars": 62430,
-   "forks": 9721,
-   "pushedAt": "2026-12-30T23:22:06Z",
+   "stars": 62433,
+   "forks": 9725,
+   "pushedAt": "2026-12-31T10:41:01Z",
    "createdAt": "2023-10-27T03:26:59Z",
    "archived": false,
    "license": "MIT",
@@ -5877,7 +5879,7 @@
     "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.56"
    },
    "branch": "main",
-   "head": "7122963e4f05905a6c9581f8669830f362b4c5a6"
+   "head": "c31e61e119aa5bece18cea1ac2bb48c507c86621"
   },
   "misses": 0,
   "sensitive": {
@@ -5930,9 +5932,9 @@
     "web-scraper",
     "web-search"
    ],
-   "stars": 226653,
-   "forks": 11819,
-   "pushedAt": "2026-12-31T06:17:04Z",
+   "stars": 226942,
+   "forks": 11828,
+   "pushedAt": "2026-12-31T12:58:47Z",
    "createdAt": "2024-04-15T21:02:29Z",
    "archived": false,
    "license": "AGPL-3.0",
@@ -5942,7 +5944,7 @@
     "url": "https://github.com/firecrawl/firecrawl/releases/tag/v2.11.0"
    },
    "branch": "main",
-   "head": "703211b23bd5be69acae479e0c5c19ad4e7a7870"
+   "head": "3e2c88348f54b023c370a46d1c8d2aa48797ed13"
   },
   "misses": 0,
   "sensitive": {
@@ -5989,8 +5991,8 @@
     "grok",
     "grok-bot"
    ],
-   "stars": 13302,
-   "forks": 2646,
+   "stars": 13330,
+   "forks": 2653,
    "pushedAt": "2026-12-27T16:37:03Z",
    "createdAt": "2026-03-12T01:24:50Z",
    "archived": false,
@@ -6041,8 +6043,8 @@
     "seo",
     "skill-md"
    ],
-   "stars": 70120,
-   "forks": 10499,
+   "stars": 70286,
+   "forks": 10520,
    "pushedAt": "2026-12-29T08:53:44Z",
    "createdAt": "2026-01-15T19:45:23Z",
    "archived": false,
@@ -6147,8 +6149,8 @@
     "mcp",
     "mcp-server"
    ],
-   "stars": 111162,
-   "forks": 11739,
+   "stars": 111190,
+   "forks": 11743,
    "pushedAt": "2026-12-26T16:04:24Z",
    "createdAt": "2024-10-13T20:29:53Z",
    "archived": false,
@@ -6190,9 +6192,9 @@
     "seo-audit",
     "seo-automation"
    ],
-   "stars": 31816,
-   "forks": 4670,
-   "pushedAt": "2026-12-30T07:00:15Z",
+   "stars": 31838,
+   "forks": 4675,
+   "pushedAt": "2026-12-31T07:00:48Z",
    "createdAt": "2026-02-27T18:57:41Z",
    "archived": false,
    "license": "MIT",
@@ -6202,7 +6204,7 @@
     "url": "https://github.com/every-app/open-seo/releases/tag/v0.1.38"
    },
    "branch": "main",
-   "head": "b0686cc0ca0a80b2afe05a122b0266cbb63692d3"
+   "head": "f835ecf9260fdea78a972ccccb89b475a231c71f"
   },
   "misses": 0,
   "sensitive": {
@@ -6237,7 +6239,7 @@
    ".agents/skills/test-audit/SKILL.md": "cfe02a993e75",
    ".agents/skills/verify-local-mcp/SKILL.md": "ce05f2794faa",
    ".claude-plugin/marketplace.json": "4213b4f3d03f",
-   "package.json": "dcfe3247ae8f",
+   "package.json": "7703d11884c7",
    "plugins/openseo/.claude-plugin/plugin.json": "ca56f9566f14",
    "plugins/openseo/.mcp.json": "76d7d7f9f4d1",
    "plugins/openseo/skills/ai-prompt-research/SKILL.md": "cd0606e9bfd0",
@@ -6311,8 +6313,8 @@
     "tree-of-thought",
     "typescript"
    ],
-   "stars": 4745,
-   "forks": 317,
+   "stars": 4747,
+   "forks": 318,
    "pushedAt": "2026-12-05T15:47:05Z",
    "createdAt": "2026-05-25T11:06:35Z",
    "archived": false,
@@ -6358,8 +6360,8 @@
     "svg",
     "ui-design"
    ],
-   "stars": 2710,
-   "forks": 184,
+   "stars": 2729,
+   "forks": 185,
    "pushedAt": "2026-12-23T03:56:32Z",
    "createdAt": "2026-11-14T09:48:23Z",
    "archived": false,
@@ -6402,8 +6404,8 @@
     "vibe-design",
     "vibecoding"
    ],
-   "stars": 149500,
-   "forks": 15811,
+   "stars": 149683,
+   "forks": 15821,
    "pushedAt": "2026-12-21T15:13:32Z",
    "createdAt": "2026-03-31T16:37:01Z",
    "archived": false,
@@ -6439,8 +6441,8 @@
     "ui-design",
     "web-design"
    ],
-   "stars": 135609,
-   "forks": 9226,
+   "stars": 135751,
+   "forks": 9236,
    "pushedAt": "2026-12-28T16:57:34Z",
    "createdAt": "2026-02-19T21:44:05Z",
    "archived": false,
@@ -6496,8 +6498,8 @@
     "cursor",
     "design-engineering"
    ],
-   "stars": 69510,
-   "forks": 4253,
+   "stars": 69584,
+   "forks": 4258,
    "pushedAt": "2026-12-28T05:56:09Z",
    "createdAt": "2026-03-16T13:52:31Z",
    "archived": false,
@@ -6562,9 +6564,9 @@
     "job-board",
     "mcp"
    ],
-   "stars": 91839,
-   "forks": 16542,
-   "pushedAt": "2026-12-31T06:08:34Z",
+   "stars": 91908,
+   "forks": 16550,
+   "pushedAt": "2026-12-31T12:36:32Z",
    "createdAt": "2026-04-04T18:21:18Z",
    "archived": false,
    "license": "MIT",
@@ -6574,7 +6576,7 @@
     "url": "https://github.com/career-ops-hq/career-ops/releases/tag/career-ops-v2.0.0"
    },
    "branch": "main",
-   "head": "3f57218d4c2b11f78f0f234f31bba3a95d840f00"
+   "head": "ff6ebf42035371bca74c9f6019102e504644f72c"
   },
   "misses": 0,
   "sensitive": {
@@ -6634,8 +6636,8 @@
     "tauri",
     "ui-ux"
    ],
-   "stars": 10475,
-   "forks": 764,
+   "stars": 10534,
+   "forks": 766,
    "pushedAt": "2026-12-23T14:03:18Z",
    "createdAt": "2026-02-27T21:02:01Z",
    "archived": false,
@@ -6664,8 +6666,8 @@
    "repo": "vercel-labs/agent-skills",
    "description": "Vercel's official collection of agent skills",
    "topics": [],
-   "stars": 36573,
-   "forks": 3227,
+   "stars": 36584,
+   "forks": 3230,
    "pushedAt": "2026-12-28T20:39:10Z",
    "createdAt": "2025-12-08T19:10:06Z",
    "archived": false,
@@ -6715,7 +6717,7 @@
     "slides",
     "vibe-coding"
    ],
-   "stars": 35336,
+   "stars": 35350,
    "forks": 2666,
    "pushedAt": "2026-06-23T20:08:19Z",
    "createdAt": "2026-01-28T00:42:34Z",
@@ -6769,9 +6771,9 @@
     "web-scraping",
     "website-clone"
    ],
-   "stars": 41697,
-   "forks": 6076,
-   "pushedAt": "2026-12-30T12:47:56Z",
+   "stars": 41707,
+   "forks": 6077,
+   "pushedAt": "2026-12-31T07:25:43Z",
    "createdAt": "2026-03-13T11:14:39Z",
    "archived": false,
    "license": "MIT",
@@ -6813,7 +6815,7 @@
     "ui-design",
     "visual-design"
    ],
-   "stars": 2389,
+   "stars": 2391,
    "forks": 159,
    "pushedAt": "2026-08-28T01:58:49Z",
    "createdAt": "2026-03-23T10:10:39Z",
@@ -6854,7 +6856,7 @@
     "design",
     "shadcn-ui"
    ],
-   "stars": 7338,
+   "stars": 7340,
    "forks": 651,
    "pushedAt": "2026-12-31T04:58:13Z",
    "createdAt": "2025-02-19T13:17:50Z",
@@ -6913,9 +6915,9 @@
     "local-first",
     "vibe-coding"
    ],
-   "stars": 114178,
+   "stars": 114218,
    "forks": 12740,
-   "pushedAt": "2026-12-31T06:18:09Z",
+   "pushedAt": "2026-12-31T12:57:55Z",
    "createdAt": "2026-04-28T04:25:20Z",
    "archived": false,
    "license": "Apache-2.0",
@@ -7328,8 +7330,8 @@
    "repo": "greensock/gsap-skills",
    "description": "Official AI skills for GSAP. These skills teach AI coding agents how to correctly use GSAP (GreenSock Animation Platform), including best practices, common animation patterns, and plugin usage.",
    "topics": [],
-   "stars": 20758,
-   "forks": 1427,
+   "stars": 20788,
+   "forks": 1434,
    "pushedAt": "2026-07-29T17:36:08Z",
    "createdAt": "2026-03-04T17:22:35Z",
    "archived": false,
@@ -7364,8 +7366,8 @@
    "repo": "CloudAI-X/threejs-skills",
    "description": "",
    "topics": [],
-   "stars": 5890,
-   "forks": 710,
+   "stars": 5907,
+   "forks": 714,
    "pushedAt": "2026-12-23T18:37:17Z",
    "createdAt": "2026-01-19T21:15:21Z",
    "archived": false,
@@ -7414,8 +7416,8 @@
     "motion-design",
     "ui"
    ],
-   "stars": 5333,
-   "forks": 461,
+   "stars": 5345,
+   "forks": 463,
    "pushedAt": "2026-11-23T05:09:46Z",
    "createdAt": "2026-03-12T09:19:05Z",
    "archived": false,
@@ -7459,9 +7461,9 @@
     "generative-ai",
     "generative-ui"
    ],
-   "stars": 132107,
-   "forks": 11253,
-   "pushedAt": "2026-12-29T07:07:32Z",
+   "stars": 132135,
+   "forks": 11255,
+   "pushedAt": "2026-12-31T08:01:22Z",
    "createdAt": "2023-01-04T12:43:27Z",
    "archived": false,
    "license": "MIT",
@@ -7558,7 +7560,7 @@
     "motion-design",
     "ui-ux"
    ],
-   "stars": 1084,
+   "stars": 1085,
    "forks": 80,
    "pushedAt": "2026-12-30T18:13:54Z",
    "createdAt": "2026-03-28T00:23:39Z",
@@ -7632,7 +7634,7 @@
     "threejs",
     "visualization"
    ],
-   "stars": 3418,
+   "stars": 3433,
    "forks": 373,
    "pushedAt": "2026-12-31T05:15:57Z",
    "createdAt": "2026-11-11T00:46:03Z",
@@ -7685,8 +7687,8 @@
     "vite",
     "web-design"
    ],
-   "stars": 2286,
-   "forks": 256,
+   "stars": 2305,
+   "forks": 257,
    "pushedAt": "2026-12-22T18:23:03Z",
    "createdAt": "2026-11-23T15:23:25Z",
    "archived": false,
@@ -7738,8 +7740,8 @@
     "video-generation",
     "video-production"
    ],
-   "stars": 92134,
-   "forks": 12622,
+   "stars": 92197,
+   "forks": 12629,
    "pushedAt": "2026-12-28T19:48:41Z",
    "createdAt": "2026-03-29T15:23:22Z",
    "archived": false,
@@ -7907,8 +7909,8 @@
    "repo": "CK42BB/vox-explainer-skill",
    "description": "A Claude Code skill that turns one topic prompt into a finished Vox-style explainer video. Script, keyframes, animation, voiceover, music, and local assembly — end to end.",
    "topics": [],
-   "stars": 580,
-   "forks": 99,
+   "stars": 582,
+   "forks": 100,
    "pushedAt": "2026-07-11T01:27:54Z",
    "createdAt": "2026-07-11T01:26:00Z",
    "archived": false,
@@ -7955,7 +7957,7 @@
     "ukiyo-e",
     "cross-stitch"
    ],
-   "stars": 838,
+   "stars": 843,
    "forks": 112,
    "pushedAt": "2026-11-08T11:54:55Z",
    "createdAt": "2026-09-26T01:45:26Z",
@@ -7982,7 +7984,7 @@
    "repo": "bangtutorial/bang-motion",
    "description": "Agent skill for browser motion graphics — openers, promos, bumpers, kinetic typography, and seven explainer styles that move like video, not slides. Single index.html output. Works with Claude Code, Codex, Gemini CLI, Cursor.",
    "topics": [],
-   "stars": 4102,
+   "stars": 4108,
    "forks": 507,
    "pushedAt": "2026-12-23T21:34:34Z",
    "createdAt": "2026-09-05T21:07:55Z",
@@ -8011,8 +8013,8 @@
    "repo": "Jakeschincariol/youtube-agent-skill",
    "description": "Eleven Claude skills that run a YouTube channel: scripts off 21 hook formulas with a scored hook, title and thumbnail linted as one pairing, an edit decision list from your transcript, a retention reader that finds where viewers actually leave, a Shorts cutter, and a virality engine. Free, MIT.",
    "topics": [],
-   "stars": 12682,
-   "forks": 3260,
+   "stars": 12718,
+   "forks": 3271,
    "pushedAt": "2026-09-16T13:32:08Z",
    "createdAt": "2026-09-16T13:32:05Z",
    "archived": false,
@@ -8058,8 +8060,8 @@
     "launch-video",
     "video-generation"
    ],
-   "stars": 25321,
-   "forks": 2003,
+   "stars": 25341,
+   "forks": 2004,
    "pushedAt": "2026-12-21T20:56:53Z",
    "createdAt": "2026-06-16T19:36:36Z",
    "archived": false,
@@ -8096,9 +8098,9 @@
     "video",
     "javascript"
    ],
-   "stars": 82638,
-   "forks": 7387,
-   "pushedAt": "2026-12-30T18:04:24Z",
+   "stars": 82704,
+   "forks": 7396,
+   "pushedAt": "2026-12-31T12:56:25Z",
    "createdAt": "2020-06-23T19:49:10Z",
    "archived": false,
    "license": "Nestandard",
@@ -8108,7 +8110,7 @@
     "url": "https://github.com/remotion-dev/remotion/releases/tag/v4.0.553"
    },
    "branch": "main",
-   "head": "44da443b9c491361743ff8c049346aae2eee96ec"
+   "head": "6215b983422b9cd1f4e5ca3dcfb86eb77aabce84"
   },
   "misses": 0,
   "sensitive": {
@@ -8181,7 +8183,7 @@
    ".agents/skills/web-renderer-test/SKILL.md": "670671707d67",
    ".agents/skills/writing-docs/SKILL.md": "abc3b050d122",
    ".agents/skills/writing-tests/SKILL.md": "9a821c326351",
-   "package.json": "bd58039ea230",
+   "package.json": "250a6ed6006e",
    "packages/bundler/src/setup-environment.ts": "b2be4e772254",
    "packages/bundler/src/setup-sequence-stack-traces.ts": "7f1809728c31",
    "packages/bundler/src/setup-studio.ts": "eb6d44f101e1",
@@ -8216,7 +8218,7 @@
    "packages/skills/skills/remotion-upgrade/SKILL.md": "e254c2295df2",
    "packages/studio-protocol/src/install-in-studio.ts": "bc0bbbc1c0bf",
    "packages/studio-server/src/helpers/install-command.ts": "f5a32f7a8d9d",
-   "packages/studio-server/src/install-element.ts": "18d00187837d",
+   "packages/studio-server/src/install-element.ts": "796cd0b8598c",
    "packages/studio-server/src/preview-server/dev-middleware/setup-hooks.ts": "99287fa9bfe2",
    "packages/studio-server/src/preview-server/dev-middleware/setup-output-filesystem.ts": "2499b9d6f14c",
    "packages/studio-server/src/preview-server/routes/install-dependency.ts": "3fe28103baf0",
@@ -8246,8 +8248,8 @@
    "repo": "resemble-ai/chatterbox",
    "description": "SoTA open-source TTS",
    "topics": [],
-   "stars": 29434,
-   "forks": 3994,
+   "stars": 29441,
+   "forks": 3996,
    "pushedAt": "2026-12-26T01:54:30Z",
    "createdAt": "2025-04-23T08:16:38Z",
    "archived": false,
@@ -8295,8 +8297,8 @@
     "text-to-speech",
     "voicestudio"
    ],
-   "stars": 138485,
-   "forks": 15537,
+   "stars": 138636,
+   "forks": 15552,
    "pushedAt": "2026-12-31T05:48:45Z",
    "createdAt": "2026-04-09T21:40:26Z",
    "archived": false,
@@ -8436,8 +8438,8 @@
     "accessibility",
     "cross-platform"
    ],
-   "stars": 44413,
-   "forks": 4350,
+   "stars": 44432,
+   "forks": 4354,
    "pushedAt": "2026-12-22T05:47:39Z",
    "createdAt": "2025-02-13T02:42:29Z",
    "archived": false,
@@ -8483,8 +8485,8 @@
     "whisper",
     "openai"
    ],
-   "stars": 27973,
-   "forks": 2500,
+   "stars": 27982,
+   "forks": 2504,
    "pushedAt": "2026-12-21T12:13:34Z",
    "createdAt": "2023-02-11T09:17:27Z",
    "archived": false,
@@ -8529,8 +8531,8 @@
     "minimax",
     "muse"
    ],
-   "stars": 192004,
-   "forks": 20030,
+   "stars": 192028,
+   "forks": 20033,
    "pushedAt": "2026-12-31T04:38:00Z",
    "createdAt": "2023-06-26T19:39:32Z",
    "archived": false,
@@ -8562,8 +8564,8 @@
    "repo": "magnitudedev/magnitude",
    "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
    "topics": [],
-   "stars": 26290,
-   "forks": 2257,
+   "stars": 26344,
+   "forks": 2261,
    "pushedAt": "2026-12-30T23:15:44Z",
    "createdAt": "2026-06-12T09:06:26Z",
    "archived": false,
@@ -8635,9 +8637,9 @@
     "agents",
     "ai-agents"
    ],
-   "stars": 44878,
-   "forks": 8744,
-   "pushedAt": "2026-12-30T08:12:46Z",
+   "stars": 44899,
+   "forks": 8746,
+   "pushedAt": "2026-12-31T13:00:58Z",
    "createdAt": "2023-07-08T17:24:22Z",
    "archived": false,
    "license": "AGPL-3.0",
@@ -8647,7 +8649,7 @@
     "url": "https://github.com/gitroomhq/postiz-app/releases/tag/v2.31.0"
    },
    "branch": "main",
-   "head": "ac644b13554e90b7a8c8f366b6c03e63cb1c3519"
+   "head": "10d4b58f65dfe38ba63451c91d7bec32aea6a9cf"
   },
   "misses": 0,
   "sensitive": {
@@ -8705,8 +8707,8 @@
     "cli",
     "downloader"
    ],
-   "stars": 219718,
-   "forks": 19498,
+   "stars": 219787,
+   "forks": 19502,
    "pushedAt": "2026-12-26T23:39:35Z",
    "createdAt": "2020-10-26T04:22:55Z",
    "archived": false,
@@ -8769,8 +8771,8 @@
     "ffmpeg",
     "tensorflow"
    ],
-   "stars": 19135,
-   "forks": 1568,
+   "stars": 19136,
+   "forks": 1567,
    "pushedAt": "2026-12-24T18:47:59Z",
    "createdAt": "2020-11-01T15:16:31Z",
    "archived": false,
@@ -8806,7 +8808,7 @@
    ],
    "stars": 17695,
    "forks": 2311,
-   "pushedAt": "2026-12-31T02:01:20Z",
+   "pushedAt": "2026-12-31T12:50:59Z",
    "createdAt": "2021-12-03T19:19:49Z",
    "archived": false,
    "license": "MIT",
@@ -8816,7 +8818,7 @@
     "url": "https://github.com/vitest-dev/vitest/releases/tag/v5.1.2"
    },
    "branch": "main",
-   "head": "872d4b586a3860f78e43c592ec7dcf7702c42cae"
+   "head": "8c3a33b10659f84d226c213f58c062a30c82c0d2"
   },
   "misses": 0,
   "sensitive": {
@@ -8863,9 +8865,9 @@
     "sdl3",
     "virtualdisplay"
    ],
-   "stars": 159761,
-   "forks": 14605,
-   "pushedAt": "2026-12-27T11:16:27Z",
+   "stars": 159792,
+   "forks": 14610,
+   "pushedAt": "2026-12-31T11:48:14Z",
    "createdAt": "2017-11-21T18:00:27Z",
    "archived": false,
    "license": "Apache-2.0",
@@ -8910,9 +8912,9 @@
     "commercial-ready",
     "enterprise"
    ],
-   "stars": 11370,
-   "forks": 515,
-   "pushedAt": "2026-12-31T06:18:41Z",
+   "stars": 11376,
+   "forks": 517,
+   "pushedAt": "2026-12-31T08:48:18Z",
    "createdAt": "2025-04-19T00:43:29Z",
    "archived": false,
    "license": "BSD-3-Clause",
@@ -8922,7 +8924,7 @@
     "url": "https://github.com/getarcaneapp/arcane/releases/tag/v3.6.0"
    },
    "branch": "main",
-   "head": "0befbcdfcc2fef41a70258baf3f037cb3d1f3939"
+   "head": "e378e8d2f93c1cb75578ce25f3d9f8db901f54d9"
   },
   "misses": 0,
   "sensitive": {
@@ -8994,8 +8996,8 @@
     "dart",
     "flutter-apps"
    ],
-   "stars": 107496,
-   "forks": 6341,
+   "stars": 107553,
+   "forks": 6344,
    "pushedAt": "2026-12-25T20:56:49Z",
    "createdAt": "2022-12-16T00:46:07Z",
    "archived": false,
@@ -9047,8 +9049,8 @@
     "web",
     "json"
    ],
-   "stars": 26616,
-   "forks": 1440,
+   "stars": 26626,
+   "forks": 1444,
    "pushedAt": "2026-12-31T05:06:55Z",
    "createdAt": "2023-07-27T20:30:22Z",
    "archived": false,
@@ -9095,8 +9097,8 @@
     "resolver",
     "uv"
    ],
-   "stars": 94096,
-   "forks": 3996,
+   "stars": 94111,
+   "forks": 3997,
    "pushedAt": "2026-12-30T22:02:00Z",
    "createdAt": "2023-10-02T20:24:11Z",
    "archived": false,
@@ -9146,7 +9148,7 @@
     "meta-prompting",
     "spec-driven-development"
    ],
-   "stars": 63980,
+   "stars": 63982,
    "forks": 5440,
    "pushedAt": "2026-05-31T17:46:54Z",
    "createdAt": "2025-12-14T14:17:12Z",
@@ -9193,8 +9195,8 @@
    "repo": "karpathy/autoresearch",
    "description": "AI agents running research on single-GPU nanochat training automatically",
    "topics": [],
-   "stars": 103587,
-   "forks": 14085,
+   "stars": 103627,
+   "forks": 14091,
    "pushedAt": "2026-03-26T00:07:37Z",
    "createdAt": "2026-03-06T22:00:43Z",
    "archived": false,
@@ -9222,8 +9224,8 @@
     "nlp",
     "video-processing"
    ],
-   "stars": 938,
-   "forks": 190,
+   "stars": 940,
+   "forks": 191,
    "pushedAt": "2024-01-17T13:31:25Z",
    "createdAt": "2023-12-16T22:27:55Z",
    "archived": false,
@@ -9268,7 +9270,7 @@
     "multiagent-systems"
    ],
    "stars": 55637,
-   "forks": 25053,
+   "forks": 25051,
    "pushedAt": "2026-08-13T12:38:19Z",
    "createdAt": "2023-03-31T12:23:09Z",
    "archived": true,
@@ -9369,8 +9371,8 @@
     "rust",
     "step"
    ],
-   "stars": 42723,
-   "forks": 3279,
+   "stars": 42907,
+   "forks": 3297,
    "pushedAt": "2026-12-29T09:22:53Z",
    "createdAt": "2026-12-02T18:09:07Z",
    "archived": false,
@@ -9560,8 +9562,8 @@
     "html",
     "blood"
    ],
-   "stars": 517533,
-   "forks": 122300,
+   "stars": 517936,
+   "forks": 122348,
    "pushedAt": "2026-12-30T17:27:47Z",
    "createdAt": "2026-04-14T00:51:32Z",
    "archived": false,
@@ -9658,9 +9660,9 @@
     "typescript",
     "artex"
    ],
-   "stars": 60132,
-   "forks": 21646,
-   "pushedAt": "2026-12-31T05:24:56Z",
+   "stars": 60509,
+   "forks": 21822,
+   "pushedAt": "2026-12-31T11:18:57Z",
    "createdAt": "2026-10-08T21:14:39Z",
    "archived": false,
    "license": "AGPL-3.0",
@@ -9670,7 +9672,7 @@
     "url": "https://github.com/BaaRai/ARTEX/releases/tag/v0.7.3"
    },
    "branch": "main",
-   "head": "9ec6a655f6d9b90887e429a800475e20e8e02730"
+   "head": "1e13d21a85077429852c80adce9429372b21fb98"
   },
   "misses": 0,
   "sensitive": {
@@ -9761,8 +9763,8 @@
     "trading",
     "investment"
    ],
-   "stars": 128035,
-   "forks": 24339,
+   "stars": 128069,
+   "forks": 24342,
    "pushedAt": "2026-12-29T21:46:53Z",
    "createdAt": "2024-12-28T03:31:08Z",
    "archived": false,
@@ -9832,7 +9834,7 @@
     "vercel"
    ],
    "stars": 22756,
-   "forks": 2898,
+   "forks": 2900,
    "pushedAt": "2026-12-30T20:59:44Z",
    "createdAt": "2025-04-11T06:33:48Z",
    "archived": false,
@@ -10085,7 +10087,7 @@
     "research",
     "deep-learning"
    ],
-   "stars": 51764,
+   "stars": 51777,
    "forks": 8189,
    "pushedAt": "2026-12-09T12:44:03Z",
    "createdAt": "2020-08-14T06:46:00Z",
@@ -10123,8 +10125,8 @@
     "trading-strategies",
     "derivatives"
    ],
-   "stars": 15485,
-   "forks": 2202,
+   "stars": 15510,
+   "forks": 2204,
    "pushedAt": "2026-12-30T01:17:44Z",
    "createdAt": "2018-12-14T21:10:40Z",
    "archived": false,
@@ -10156,8 +10158,8 @@
    "repo": "janestreet/agent_skills",
    "description": "Agent skills",
    "topics": [],
-   "stars": 22673,
-   "forks": 1609,
+   "stars": 23075,
+   "forks": 1632,
    "pushedAt": "2026-11-30T15:10:47Z",
    "createdAt": "2026-11-03T16:50:21Z",
    "archived": false,
@@ -10237,8 +10239,8 @@
     "fixed-income",
     "options"
    ],
-   "stars": 77255,
-   "forks": 8129,
+   "stars": 77265,
+   "forks": 8127,
    "pushedAt": "2026-11-29T20:31:11Z",
    "createdAt": "2020-12-20T10:46:38Z",
    "archived": false,
@@ -10288,8 +10290,8 @@
     "mcp",
     "python"
    ],
-   "stars": 45032,
-   "forks": 7007,
+   "stars": 45064,
+   "forks": 7013,
    "pushedAt": "2026-12-30T19:30:54Z",
    "createdAt": "2026-04-01T09:52:20Z",
    "archived": false,
@@ -10428,8 +10430,8 @@
     "day-trading",
     "stock-market"
    ],
-   "stars": 13911,
-   "forks": 3402,
+   "stars": 13948,
+   "forks": 3406,
    "pushedAt": "2026-10-20T14:18:00Z",
    "createdAt": "2026-10-20T14:17:54Z",
    "archived": false,
@@ -10475,9 +10477,9 @@
     "windows-11",
     "gpui"
    ],
-   "stars": 45683,
-   "forks": 1448,
-   "pushedAt": "2026-12-31T05:22:45Z",
+   "stars": 46150,
+   "forks": 1462,
+   "pushedAt": "2026-12-31T13:00:43Z",
    "createdAt": "2026-10-12T12:11:07Z",
    "archived": false,
    "license": "AGPL-3.0",
@@ -10487,7 +10489,7 @@
     "url": "https://github.com/Ray-lea/Argus/releases/tag/v0.10.1"
    },
    "branch": "main",
-   "head": "71c9b3f3629536c971ca74f35474febe82596bb8"
+   "head": "24ecc344333b7b829c9711a7cc7ebbf5d74029c9"
   },
   "misses": 0,
   "sensitive": {
@@ -10521,9 +10523,9 @@
     "webgl",
     "worldview"
    ],
-   "stars": 70819,
-   "forks": 14071,
-   "pushedAt": "2026-12-31T01:21:46Z",
+   "stars": 70856,
+   "forks": 14075,
+   "pushedAt": "2026-12-31T12:47:53Z",
    "createdAt": "2026-06-22T23:37:22Z",
    "archived": false,
    "license": "Nestandard",
@@ -10533,7 +10535,7 @@
     "url": "https://github.com/bilawalsidhu/gods-eye-view/releases/tag/v0.4.0"
    },
    "branch": "main",
-   "head": "28debdaf2fba6f00ca866d9ebac1ea18cbed5c73"
+   "head": "661cd4479dfdfdf4caa777ae76b3a7211dd636a2"
   },
   "misses": 0,
   "sensitive": {
@@ -10570,8 +10572,8 @@
     "artificial-intelligence",
     "large-language-model"
    ],
-   "stars": 78119,
-   "forks": 10049,
+   "stars": 78134,
+   "forks": 10055,
    "pushedAt": "2026-12-17T13:10:40Z",
    "createdAt": "2024-07-27T04:34:12Z",
    "archived": false,
@@ -10609,9 +10611,9 @@
     "gestures",
     "ux-design"
    ],
-   "stars": 6922,
-   "forks": 282,
-   "pushedAt": "2026-12-31T05:30:01Z",
+   "stars": 6923,
+   "forks": 283,
+   "pushedAt": "2026-12-31T12:41:02Z",
    "createdAt": "2023-04-16T13:12:30Z",
    "archived": false,
    "license": "Nestandard",
@@ -10621,7 +10623,7 @@
     "url": "https://github.com/kando-menu/kando/releases/tag/v3.0.1"
    },
    "branch": "main",
-   "head": "05ee3e5ebf3cd7777a40dfb891ee135e89470acc"
+   "head": "f00c0fa47d40c6412bdbff1ff6eb28cbc2306cc6"
   },
   "misses": 0,
   "sensitive": {
@@ -10654,9 +10656,9 @@
     "mcp-server",
     "gemini-cli-extension"
    ],
-   "stars": 96600,
-   "forks": 14796,
-   "pushedAt": "2026-12-31T06:02:06Z",
+   "stars": 96628,
+   "forks": 14802,
+   "pushedAt": "2026-12-31T13:02:06Z",
    "createdAt": "2026-01-08T17:26:06Z",
    "archived": false,
    "license": "AGPL-3.0",
@@ -10666,7 +10668,7 @@
     "url": "https://github.com/koala73/worldmonitor/releases/tag/v2.11.12"
    },
    "branch": "main",
-   "head": "fcc197db433414a6584647bffb4deafc9ecd3f14"
+   "head": "4d3867e8df513620bf1df20c20666eea1b9dbc44"
   },
   "misses": 0,
   "sensitive": {
@@ -10812,8 +10814,8 @@
     "open-source",
     "mailflare"
    ],
-   "stars": 9817,
-   "forks": 1878,
+   "stars": 9820,
+   "forks": 1881,
    "pushedAt": "2026-12-31T03:08:46Z",
    "createdAt": "2026-05-26T01:06:12Z",
    "archived": false,
@@ -10878,7 +10880,7 @@
    "repo": "Tichau/FileConverter",
    "description": "File Converter is a very simple tool which allows you to convert and compress files using the context menu in windows explorer.",
    "topics": [],
-   "stars": 16037,
+   "stars": 16038,
    "forks": 985,
    "pushedAt": "2026-10-22T09:25:56Z",
    "createdAt": "2015-04-06T10:15:53Z",
@@ -10907,7 +10909,7 @@
    "repo": "casey/just",
    "description": "🤖 Just a command runner",
    "topics": [],
-   "stars": 37257,
+   "stars": 37259,
    "forks": 911,
    "pushedAt": "2026-12-30T04:32:43Z",
    "createdAt": "2016-06-17T06:08:08Z",
@@ -10960,9 +10962,9 @@
     "crosspoint-plugin",
     "calibre-plugin"
    ],
-   "stars": 27976,
-   "forks": 2149,
-   "pushedAt": "2026-12-31T05:54:53Z",
+   "stars": 27986,
+   "forks": 2148,
+   "pushedAt": "2026-12-31T06:23:50Z",
    "createdAt": "2024-10-12T23:16:55Z",
    "archived": false,
    "license": "AGPL-3.0",
@@ -11171,7 +11173,7 @@
    "repo": "elvarofficial/teardown",
    "description": "A Claude Code skill that turns any machine into a 3D simulator you can take apart",
    "topics": [],
-   "stars": 5642,
+   "stars": 5655,
    "forks": 810,
    "pushedAt": "2026-11-25T11:39:22Z",
    "createdAt": "2026-10-30T09:29:01Z",
@@ -11199,19 +11201,19 @@
    "repo": "jdx/mise",
    "description": "dev tools, env vars, task runner",
    "topics": [],
-   "stars": 37635,
+   "stars": 37646,
    "forks": 1594,
-   "pushedAt": "2026-12-31T06:20:43Z",
+   "pushedAt": "2026-12-31T12:59:41Z",
    "createdAt": "2023-01-09T14:44:21Z",
    "archived": false,
    "license": "MIT",
    "release": {
-    "tag": "v2026.12.22",
-    "date": "2026-12-30T11:02:54Z",
-    "url": "https://github.com/jdx/mise/releases/tag/v2026.12.22"
+    "tag": "v2026.12.23",
+    "date": "2026-12-31T12:50:54Z",
+    "url": "https://github.com/jdx/mise/releases/tag/v2026.12.23"
    },
    "branch": "main",
-   "head": "95043bef82e35b11a9e8e06c94d10957931ad339"
+   "head": "9824b4fac05a3ad7bc6b4364aeb56298126871b0"
   },
   "misses": 0,
   "sensitive": {
@@ -11478,7 +11480,7 @@
     "styleguide",
     "ruff"
    ],
-   "stars": 52342,
+   "stars": 52350,
    "forks": 2885,
    "pushedAt": "2026-12-31T04:43:41Z",
    "createdAt": "2022-08-09T17:17:44Z",
@@ -11525,8 +11527,8 @@
     "svg",
     "vizualization"
    ],
-   "stars": 33585,
-   "forks": 2882,
+   "stars": 33610,
+   "forks": 2884,
    "pushedAt": "2026-10-18T20:20:24Z",
    "createdAt": "2026-10-08T10:12:49Z",
    "archived": false,
@@ -11567,8 +11569,8 @@
     "simulation",
     "threejs"
    ],
-   "stars": 449,
-   "forks": 67,
+   "stars": 450,
+   "forks": 68,
    "pushedAt": "2026-10-12T23:12:47Z",
    "createdAt": "2026-10-12T23:09:35Z",
    "archived": false,
@@ -11615,7 +11617,7 @@
     "system-design",
     "visualization"
    ],
-   "stars": 1356,
+   "stars": 1357,
    "forks": 109,
    "pushedAt": "2026-12-25T07:24:35Z",
    "createdAt": "2026-10-02T18:41:07Z",
@@ -11662,9 +11664,9 @@
     "rust",
     "rust-lang"
    ],
-   "stars": 97693,
-   "forks": 5306,
-   "pushedAt": "2026-12-31T05:57:52Z",
+   "stars": 97702,
+   "forks": 5310,
+   "pushedAt": "2026-12-31T12:52:24Z",
    "createdAt": "2021-04-14T00:48:17Z",
    "archived": false,
    "license": "Nestandard",
@@ -11730,7 +11732,7 @@
     "pharmacology",
     "svg"
    ],
-   "stars": 552,
+   "stars": 554,
    "forks": 54,
    "pushedAt": "2026-12-29T21:38:08Z",
    "createdAt": "2026-10-11T11:54:57Z",
@@ -11778,8 +11780,8 @@
     "voice-assistant",
     "ai-agent"
    ],
-   "stars": 10004,
-   "forks": 1509,
+   "stars": 10074,
+   "forks": 1523,
    "pushedAt": "2026-12-31T00:48:45Z",
    "createdAt": "2026-12-14T22:23:08Z",
    "archived": false,
@@ -11822,9 +11824,9 @@
     "text-to-music",
     "vllm"
    ],
-   "stars": 8712,
-   "forks": 507,
-   "pushedAt": "2026-12-31T04:55:03Z",
+   "stars": 8908,
+   "forks": 514,
+   "pushedAt": "2026-12-31T08:47:37Z",
    "createdAt": "2026-12-11T04:21:45Z",
    "archived": false,
    "license": "Apache-2.0",
@@ -11834,7 +11836,7 @@
     "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/tag/v0.4.4"
    },
    "branch": "main",
-   "head": "bfce8631e4bb70566bf9a6b9f28dfa998af9cfde"
+   "head": "a6f4d7b867d85a3f4cb4fd235e5226f5d36d696a"
   },
   "misses": 0,
   "sensitive": {
@@ -11882,8 +11884,8 @@
     "claude-code",
     "wayland"
    ],
-   "stars": 7359,
-   "forks": 829,
+   "stars": 7418,
+   "forks": 834,
    "pushedAt": "2026-12-29T13:16:48Z",
    "createdAt": "2026-12-15T09:45:49Z",
    "archived": false,
@@ -11938,8 +11940,8 @@
     "linux",
     "loom-alternative"
    ],
-   "stars": 6659,
-   "forks": 5396,
+   "stars": 6660,
+   "forks": 5395,
    "pushedAt": "2026-12-28T04:04:24Z",
    "createdAt": "2026-11-22T16:08:49Z",
    "archived": false,
@@ -12013,9 +12015,9 @@
     "mqtt",
     "self-hosted"
    ],
-   "stars": 21320,
-   "forks": 2004,
-   "pushedAt": "2026-12-30T22:41:05Z",
+   "stars": 21396,
+   "forks": 2014,
+   "pushedAt": "2026-12-31T12:50:29Z",
    "createdAt": "2026-11-07T16:45:16Z",
    "archived": false,
    "license": "MIT",
@@ -12025,7 +12027,7 @@
     "url": "https://github.com/ersinkoc/phonebox/releases/tag/v0.13.10"
    },
    "branch": "main",
-   "head": "a2554be569b3b99fdf08d164fe8237e680525819"
+   "head": "541fd874d7f657feeb058a6799425c47ab714d4a"
   },
   "misses": 0,
   "sensitive": {
@@ -12082,9 +12084,9 @@
     "wgpu",
     "windows"
    ],
-   "stars": 8839,
-   "forks": 651,
-   "pushedAt": "2026-12-31T00:38:51Z",
+   "stars": 9023,
+   "forks": 659,
+   "pushedAt": "2026-12-31T13:00:16Z",
    "createdAt": "2026-10-18T18:08:48Z",
    "archived": false,
    "license": "Nestandard",
@@ -12094,13 +12096,13 @@
     "url": "https://github.com/shinyobjectz/raea/releases/tag/v0.3.1"
    },
    "branch": "main",
-   "head": "549d8bea9462a7d19fd72e60992d7f06f7461ace"
+   "head": "af356dccd06eb838383995e71e6cc07709559459"
   },
   "misses": 0,
   "sensitive": {
    "deploy/install.sh": "dc25d1a59f0d",
-   "package.json": "44c4389776bf",
-   "skills/raea/SKILL.md": "2832889d11a6"
+   "package.json": "4fc49cba85f0",
+   "skills/raea/SKILL.md": "92a7cb357b51"
   },
   "advisories": [],
   "scorecard": null,
@@ -12160,9 +12162,9 @@
     "sqlite",
     "whisper"
    ],
-   "stars": 15467,
-   "forks": 1123,
-   "pushedAt": "2026-12-31T06:08:45Z",
+   "stars": 15486,
+   "forks": 1124,
+   "pushedAt": "2026-12-31T12:48:39Z",
    "createdAt": "2024-12-09T02:51:21Z",
    "archived": false,
    "license": "MIT",
@@ -12172,7 +12174,7 @@
     "url": "https://github.com/fastrepl/anarlog/releases/tag/desktop_v2.0.22"
    },
    "branch": "main",
-   "head": "3b9d3f471fcfc9c1085acfcd5fb831feeaf39aec"
+   "head": "6066ac6f91a950262b1614a8680932b3c48c8416"
   },
   "misses": 0,
   "sensitive": {
@@ -12238,8 +12240,8 @@
    "repo": "remotion-dev/skills",
    "description": "Agent Skills",
    "topics": [],
-   "stars": 10672,
-   "forks": 1225,
+   "stars": 10688,
+   "forks": 1229,
    "pushedAt": "2026-12-30T18:03:10Z",
    "createdAt": "2026-01-19T09:58:43Z",
    "archived": false,
@@ -12300,9 +12302,9 @@
     "pandoc-replacement",
     "weavon"
    ],
-   "stars": 1446,
+   "stars": 1448,
    "forks": 53,
-   "pushedAt": "2026-12-31T05:08:24Z",
+   "pushedAt": "2026-12-31T13:01:34Z",
    "createdAt": "2026-11-09T20:51:25Z",
    "archived": false,
    "license": "Apache-2.0",
@@ -12312,7 +12314,7 @@
     "url": "https://github.com/weavon/weavon/releases/tag/v0.3.3"
    },
    "branch": "main",
-   "head": "9baaf9513d73db0bdee52532471e9aa07c9734db"
+   "head": "ff9a5812340864f0b39b4eb16d0c0ae3e78a14e9"
   },
   "misses": 0,
   "sensitive": {
@@ -12350,8 +12352,8 @@
     "codex",
     "video-editor"
    ],
-   "stars": 1401,
-   "forks": 322,
+   "stars": 1410,
+   "forks": 323,
    "pushedAt": "2026-12-30T00:42:50Z",
    "createdAt": "2026-11-21T17:15:13Z",
    "archived": false,

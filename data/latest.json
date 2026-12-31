@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T06:24:34.362Z",
+ "generatedAt": "2026-12-31T13:04:29.155Z",
  "date": "2026-12-31",
  "count": 142,
  "last30days": {
@@ -18,8 +18,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 362732,
-   "forks": 30671,
+   "stars": 363124,
+   "forks": 30699,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -40,7 +40,7 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 4311,
+   "stars": 4316,
    "forks": 452,
    "g7": null,
    "g30": null,
@@ -62,8 +62,8 @@
    "risk": "Mediu",
    "riskText": "GHSA-g6c9-j4vm-mwq4 (high): Indexing a repository stats UNC paths chosen by the repository (bash `source` lines and a `.git` gitdir), coercing outbound SMB authenticati, există versiune reparată",
    "riskUrl": "https://github.com/Graphify-Labs/graphify/security/advisories/GHSA-g6c9-j4vm-mwq4",
-   "stars": 167272,
-   "forks": 16151,
+   "stars": 167402,
+   "forks": 16162,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -84,8 +84,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 24762,
-   "forks": 2784,
+   "stars": 24779,
+   "forks": 2789,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -106,8 +106,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 87848,
-   "forks": 6740,
+   "stars": 87917,
+   "forks": 6742,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -128,8 +128,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 91437,
-   "forks": 6337,
+   "stars": 91477,
+   "forks": 6338,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -150,8 +150,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 16296,
-   "forks": 1042,
+   "stars": 16300,
+   "forks": 1043,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -172,8 +172,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 346281,
-   "forks": 30679,
+   "stars": 346429,
+   "forks": 30689,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -194,8 +194,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 84919,
-   "forks": 5736,
+   "stars": 84948,
+   "forks": 5741,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -216,12 +216,12 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 116035,
-   "forks": 7973,
+   "stars": 116158,
+   "forks": 7979,
    "g7": null,
    "g30": null,
    "hype": null,
-   "pushed": "2026-12-30",
+   "pushed": "2026-12-31",
    "license": "Apache-2.0",
    "release": "v3.5.0",
    "releaseDate": "2026-12-27",
@@ -238,8 +238,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 134246,
-   "forks": 8209,
+   "stars": 134463,
+   "forks": 8228,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -260,8 +260,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 176836,
-   "forks": 18267,
+   "stars": 177090,
+   "forks": 18287,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -282,8 +282,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 117219,
-   "forks": 11427,
+   "stars": 117420,
+   "forks": 11462,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -304,8 +304,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 34763,
-   "forks": 4619,
+   "stars": 34835,
+   "forks": 4626,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -326,7 +326,7 @@
    "risk": "Mediu",
    "riskText": "GHSA-25hg-g83m-4w35 (high): Command execution via lazy fetch in a partial-clone repository during git line-diff collection, există versiune reparată | GHSA-f7gq-pcm8-rxr4 (high): Arbitrary command execution via a repository's git config bypasses the v0.11.1 filter/fsmonitor hardening, există versiune reparată | și încă 2",
    "riskUrl": "https://github.com/jarrodwatts/claude-hud/security/advisories/GHSA-25hg-g83m-4w35",
-   "stars": 29463,
+   "stars": 29464,
    "forks": 1368,
    "g7": null,
    "g30": null,
@@ -348,8 +348,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 45855,
-   "forks": 4226,
+   "stars": 45896,
+   "forks": 4232,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -370,8 +370,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 86137,
-   "forks": 6862,
+   "stars": 86218,
+   "forks": 6868,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -392,8 +392,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 222830,
-   "forks": 13287,
+   "stars": 223005,
+   "forks": 13304,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -414,8 +414,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 244189,
-   "forks": 24276,
+   "stars": 244239,
+   "forks": 24287,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -436,8 +436,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 38810,
-   "forks": 4398,
+   "stars": 38816,
+   "forks": 4397,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -458,7 +458,7 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 1284,
+   "stars": 1285,
    "forks": 101,
    "g7": null,
    "g30": null,
@@ -480,8 +480,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 36322,
-   "forks": 2525,
+   "stars": 36328,
+   "forks": 2528,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -502,15 +502,15 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 11778,
-   "forks": 1421,
+   "stars": 11787,
+   "forks": 1423,
    "g7": null,
    "g30": null,
    "hype": null,
    "pushed": "2026-12-31",
    "license": "Nestandard",
-   "release": "v1.9.0",
-   "releaseDate": "2026-12-30",
+   "release": "v1.9.1",
+   "releaseDate": "2026-12-31",
    "scorecard": null,
    "checked": "2026-12-31",
    "description": "OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn"
@@ -524,15 +524,15 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 67186,
-   "forks": 3446,
+   "stars": 67200,
+   "forks": 3450,
    "g7": null,
    "g30": null,
    "hype": null,
-   "pushed": "2026-12-30",
+   "pushed": "2026-12-31",
    "license": "MIT",
-   "release": "@upstash/context7-mcp@4.9.21",
-   "releaseDate": "2026-12-29",
+   "release": "@upstash/context7-sdk@0.7.2",
+   "releaseDate": "2026-12-31",
    "scorecard": null,
    "checked": "2026-12-31",
    "description": "Context7 Platform -- Up-to-date docs for AI agents"
@@ -546,8 +546,8 @@
    "risk": "Mediu",
    "riskText": "GHSA-w94x-f842-fvjv (medium): Secrets in tool output and prompts are stored and sent in plaintext by default (redaction is off), există versiune reparată",
    "riskUrl": "https://github.com/thedotmack/claude-mem/security/advisories/GHSA-w94x-f842-fvjv",
-   "stars": 124707,
-   "forks": 11072,
+   "stars": 124742,
+   "forks": 11075,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -568,8 +568,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 77304,
-   "forks": 9336,
+   "stars": 77352,
+   "forks": 9333,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -590,8 +590,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 129658,
-   "forks": 7610,
+   "stars": 129697,
+   "forks": 7612,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -612,8 +612,8 @@
    "risk": "Mediu",
    "riskText": "GHSA-8g49-pg6g-xgrf (medium): headroom MCP Server vulnerable to arbitrary file read in headroom_read tool, există versiune reparată",
    "riskUrl": "https://github.com/headroomlabs-ai/headroom/security/advisories/GHSA-8g49-pg6g-xgrf",
-   "stars": 82835,
-   "forks": 6597,
+   "stars": 82843,
+   "forks": 6601,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -634,12 +634,12 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 332366,
-   "forks": 48342,
+   "stars": 332487,
+   "forks": 48359,
    "g7": null,
    "g30": null,
    "hype": null,
-   "pushed": "2026-12-30",
+   "pushed": "2026-12-31",
    "license": "MIT",
    "release": "v2.2.3",
    "releaseDate": "2026-10-01",
@@ -656,8 +656,8 @@
    "risk": "Mediu",
    "riskText": "GHSA-249x-w96r-pw6c (high): gstack programs take configuration and code from the repository they run in (.env and bunfig.toml preload), există versiune reparată",
    "riskUrl": "https://github.com/garrytan/gstack/security/advisories/GHSA-249x-w96r-pw6c",
-   "stars": 146617,
-   "forks": 21584,
+   "stars": 146650,
+   "forks": 21583,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -678,8 +678,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 127624,
-   "forks": 13288,
+   "stars": 127658,
+   "forks": 13298,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -700,8 +700,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 57567,
-   "forks": 6309,
+   "stars": 57580,
+   "forks": 6310,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -722,8 +722,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 98469,
-   "forks": 8349,
+   "stars": 98507,
+   "forks": 8354,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -744,8 +744,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 4496,
-   "forks": 249,
+   "stars": 4551,
+   "forks": 256,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -766,8 +766,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 213851,
-   "forks": 24953,
+   "stars": 213935,
+   "forks": 24967,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -788,8 +788,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 57062,
-   "forks": 7030,
+   "stars": 57070,
+   "forks": 7031,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -810,8 +810,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 57116,
-   "forks": 3952,
+   "stars": 57139,
+   "forks": 3956,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -832,8 +832,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 29772,
-   "forks": 2241,
+   "stars": 29779,
+   "forks": 2242,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -854,8 +854,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 118717,
-   "forks": 19307,
+   "stars": 119024,
+   "forks": 19358,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -876,8 +876,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 56991,
-   "forks": 4571,
+   "stars": 57028,
+   "forks": 4572,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -898,8 +898,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 125784,
-   "forks": 20928,
+   "stars": 125851,
+   "forks": 20934,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -920,7 +920,7 @@
    "risk": "Mediu",
    "riskText": "GHSA-jh3h-j8vm-cwx4 (medium): EventLogger redaction (the GHSA-8qfr-7fpx-68x9 fix) misses tokens right after a backslash escape, and secrets that have no label or known sh, fără versiune reparată declarată | GHSA-7c85-jw54-cgx5 (low): Harvested notes reach every prompt as memory, with no mark that a stranger wrote them, există versiune reparată | și încă 12",
    "riskUrl": "https://github.com/danielmiessler/LifeOS/security/advisories/GHSA-jh3h-j8vm-cwx4",
-   "stars": 21172,
+   "stars": 21175,
    "forks": 2630,
    "g7": null,
    "g30": null,
@@ -942,15 +942,15 @@
    "risk": "Ridicat",
    "riskText": "GHSA-35pc-7m6h-6c56 (high): Binary Data in Expressions Exposes Main-Process Memory, există versiune reparată | GHSA-p92p-r46p-g8gw (high): Disabling Community Packages Does Not Stop Their Installation or Loading, există versiune reparată | și încă 28",
    "riskUrl": "https://github.com/n8n-io/n8n/security/advisories/GHSA-35pc-7m6h-6c56",
-   "stars": 216098,
-   "forks": 62056,
+   "stars": 216120,
+   "forks": 62061,
    "g7": null,
    "g30": null,
    "hype": null,
    "pushed": "2026-12-31",
    "license": "Nestandard",
-   "release": "n8n@3.7.8",
-   "releaseDate": "2026-12-30",
+   "release": "n8n@3.7.9",
+   "releaseDate": "2026-12-31",
    "scorecard": 7,
    "checked": "2026-12-31",
    "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations."
@@ -964,12 +964,12 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 31829,
-   "forks": 5068,
+   "stars": 31833,
+   "forks": 5069,
    "g7": null,
    "g30": null,
    "hype": null,
-   "pushed": "2026-12-30",
+   "pushed": "2026-12-31",
    "license": "MIT",
    "release": "@composio/cli@0.6.10",
    "releaseDate": "2026-12-29",
@@ -986,12 +986,12 @@
    "risk": "Mediu",
    "riskText": "GHSA-r7cq-p8qg-7h3w (high): SQL filter injection in the default LanceDB memory backend, există versiune reparată | GHSA-wp6h-6xxh-g8fp (high): CREWAI_DESERIALIZE_CALLBACKS guard bypass in BaseTool deserialization, NL2SQLTool read-only mode SQL bypasses, and FilePath symlink containm, există versiune reparată",
    "riskUrl": "https://github.com/crewAIInc/crewAI/security/advisories/GHSA-r7cq-p8qg-7h3w",
-   "stars": 62430,
-   "forks": 9721,
+   "stars": 62433,
+   "forks": 9725,
    "g7": null,
    "g30": null,
    "hype": null,
-   "pushed": "2026-12-30",
+   "pushed": "2026-12-31",
    "license": "MIT",
    "release": "1.15.56",
    "releaseDate": "2026-12-27",
@@ -1008,8 +1008,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 15459,
-   "forks": 1333,
+   "stars": 15501,
+   "forks": 1342,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -1030,8 +1030,8 @@
    "risk": "Mediu",
    "riskText": "GHSA-fjjw-p65j-gm2x (low): LLM provider API key written to the log file in plaintext (CWE-532), există versiune reparată | GHSA-mg8j-fmqp-8rx8 (high): DNS rebinding bypasses SSRF protection in asynchronous link-source ingestion, există versiune reparată | și încă 5",
    "riskUrl": "https://github.com/lfnovo/open-notebook/security/advisories/GHSA-fjjw-p65j-gm2x",
-   "stars": 43459,
-   "forks": 5033,
+   "stars": 43464,
+   "forks": 5035,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -1052,8 +1052,8 @@
    "risk": "Ridicat",
    "riskText": "GHSA-3qc9-r3w9-wqhp (high): Unbounded, transparently decompressed provider responses: an anonymous caller-chosen provider base URL makes /api/provider/probe-models buff, există versiune reparată | GHSA-jjww-r99g-fw25 (high): Unbounded upstream response buffering in /api/proxy-media enables denial of service, există versiune reparată | și încă 4",
    "riskUrl": "https://github.com/THU-MAIC/OpenMAIC/security/advisories/GHSA-3qc9-r3w9-wqhp",
-   "stars": 49791,
-   "forks": 7634,
+   "stars": 49821,
+   "forks": 7635,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -1074,12 +1074,12 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 89069,
-   "forks": 7935,
+   "stars": 89115,
+   "forks": 7943,
    "g7": null,
    "g30": null,
    "hype": null,
-   "pushed": "2026-12-30",
+   "pushed": "2026-12-31",
    "license": "MIT",
    "release": "v5.1.2",
    "releaseDate": "2026-12-21",
@@ -1096,8 +1096,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 131412,
-   "forks": 11784,
+   "stars": 131598,
+   "forks": 11799,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -1118,8 +1118,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 226653,
-   "forks": 11819,
+   "stars": 226942,
+   "forks": 11828,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -1140,8 +1140,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 111162,
-   "forks": 11739,
+   "stars": 111190,
+   "forks": 11743,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -1162,8 +1162,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 13302,
-   "forks": 2646,
+   "stars": 13330,
+   "forks": 2653,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -1184,8 +1184,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 70120,
-   "forks": 10499,
+   "stars": 70286,
+   "forks": 10520,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -1206,12 +1206,12 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 31816,
-   "forks": 4670,
+   "stars": 31838,
+   "forks": 4675,
    "g7": null,
    "g30": null,
    "hype": null,
-   "pushed": "2026-12-30",
+   "pushed": "2026-12-31",
    "license": "MIT",
    "release": "v0.1.38",
    "releaseDate": "2026-12-24",
@@ -1228,8 +1228,8 @@
    "risk": "Mediu",
    "riskText": "GHSA-rm8h-2825-ww26 (medium): web: apply drive loop can submit the application form (a typed Enter or Space bypasses the never-submit guard), există versiune reparată | GHSA-x4g9-f33j-wx96 (medium): Gmail plugin DMARC gate accepts a sender-supplied Authentication-Results header, există versiune reparată",
    "riskUrl": "https://github.com/career-ops-hq/career-ops/security/advisories/GHSA-rm8h-2825-ww26",
-   "stars": 91839,
-   "forks": 16542,
+   "stars": 91908,
+   "forks": 16550,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -1250,8 +1250,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 4745,
-   "forks": 317,
+   "stars": 4747,
+   "forks": 318,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -1272,8 +1272,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 2710,
-   "forks": 184,
+   "stars": 2729,
+   "forks": 185,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -1294,8 +1294,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 135609,
-   "forks": 9226,
+   "stars": 135751,
+   "forks": 9236,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -1316,8 +1316,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 149500,
-   "forks": 15811,
+   "stars": 149683,
+   "forks": 15821,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -1338,8 +1338,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 69510,
-   "forks": 4253,
+   "stars": 69584,
+   "forks": 4258,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -1360,8 +1360,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 10475,
-   "forks": 764,
+   "stars": 10534,
+   "forks": 766,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -1382,8 +1382,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 36573,
-   "forks": 3227,
+   "stars": 36584,
+   "forks": 3230,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -1404,7 +1404,7 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 114178,
+   "stars": 114218,
    "forks": 12740,
    "g7": null,
    "g30": null,
@@ -1426,7 +1426,7 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 35336,
+   "stars": 35350,
    "forks": 2666,
    "g7": null,
    "g30": null,
@@ -1448,12 +1448,12 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 41697,
-   "forks": 6076,
+   "stars": 41707,
+   "forks": 6077,
    "g7": null,
    "g30": null,
    "hype": null,
-   "pushed": "2026-12-30",
+   "pushed": "2026-12-31",
    "license": "MIT",
    "release": "v0.6.2",
    "releaseDate": "2026-11-26",
@@ -1470,7 +1470,7 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 2389,
+   "stars": 2391,
    "forks": 159,
    "g7": null,
    "g30": null,
@@ -1492,7 +1492,7 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 7338,
+   "stars": 7340,
    "forks": 651,
    "g7": null,
    "g30": null,
@@ -1514,12 +1514,12 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 132107,
-   "forks": 11253,
+   "stars": 132135,
+   "forks": 11255,
    "g7": null,
    "g30": null,
    "hype": null,
-   "pushed": "2026-12-29",
+   "pushed": "2026-12-31",
    "license": "MIT",
    "release": "shadcn@4.24.1",
    "releaseDate": "2026-12-04",
@@ -1536,8 +1536,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 20758,
-   "forks": 1427,
+   "stars": 20788,
+   "forks": 1434,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -1558,8 +1558,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 5890,
-   "forks": 710,
+   "stars": 5907,
+   "forks": 714,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -1580,8 +1580,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 5333,
-   "forks": 461,
+   "stars": 5345,
+   "forks": 463,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -1602,7 +1602,7 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 1084,
+   "stars": 1085,
    "forks": 80,
    "g7": null,
    "g30": null,
@@ -1624,8 +1624,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 2286,
-   "forks": 256,
+   "stars": 2305,
+   "forks": 257,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -1646,7 +1646,7 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 3418,
+   "stars": 3433,
    "forks": 373,
    "g7": null,
    "g30": null,
@@ -1668,8 +1668,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 92134,
-   "forks": 12622,
+   "stars": 92197,
+   "forks": 12629,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -1690,12 +1690,12 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 82638,
-   "forks": 7387,
+   "stars": 82704,
+   "forks": 7396,
    "g7": null,
    "g30": null,
    "hype": null,
-   "pushed": "2026-12-30",
+   "pushed": "2026-12-31",
    "license": "Nestandard",
    "release": "v4.0.553",
    "releaseDate": "2026-12-30",
@@ -1712,8 +1712,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 580,
-   "forks": 99,
+   "stars": 582,
+   "forks": 100,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -1734,7 +1734,7 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 838,
+   "stars": 843,
    "forks": 112,
    "g7": null,
    "g30": null,
@@ -1756,7 +1756,7 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 4102,
+   "stars": 4108,
    "forks": 507,
    "g7": null,
    "g30": null,
@@ -1778,8 +1778,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 12682,
-   "forks": 3260,
+   "stars": 12718,
+   "forks": 3271,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -1800,8 +1800,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 25321,
-   "forks": 2003,
+   "stars": 25341,
+   "forks": 2004,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -1822,8 +1822,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 138485,
-   "forks": 15537,
+   "stars": 138636,
+   "forks": 15552,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -1844,8 +1844,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 29434,
-   "forks": 3994,
+   "stars": 29441,
+   "forks": 3996,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -1866,8 +1866,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 44413,
-   "forks": 4350,
+   "stars": 44432,
+   "forks": 4354,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -1888,8 +1888,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 27973,
-   "forks": 2500,
+   "stars": 27982,
+   "forks": 2504,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -1910,8 +1910,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 192004,
-   "forks": 20030,
+   "stars": 192028,
+   "forks": 20033,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -1932,8 +1932,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 26290,
-   "forks": 2257,
+   "stars": 26344,
+   "forks": 2261,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -1954,8 +1954,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 219718,
-   "forks": 19498,
+   "stars": 219787,
+   "forks": 19502,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -1976,12 +1976,12 @@
    "risk": "Mediu",
    "riskText": "GHSA-6584-fm9c-r8hx (medium): Forged refund review notice lets a customer get any charge refunded past the refund limits, există versiune reparată | GHSA-m8xr-qwjp-8rw9 (medium): Account linking did not confirm the Discord account, letting a member link a customer's Postiz account to their own, există versiune reparată | și încă 28",
    "riskUrl": "https://github.com/gitroomhq/postiz-app/security/advisories/GHSA-6584-fm9c-r8hx",
-   "stars": 44878,
-   "forks": 8744,
+   "stars": 44899,
+   "forks": 8746,
    "g7": null,
    "g30": null,
    "hype": null,
-   "pushed": "2026-12-30",
+   "pushed": "2026-12-31",
    "license": "AGPL-3.0",
    "release": "v2.31.0",
    "releaseDate": "2026-12-23",
@@ -1998,8 +1998,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 26616,
-   "forks": 1440,
+   "stars": 26626,
+   "forks": 1444,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -2042,8 +2042,8 @@
    "risk": "Ridicat",
    "riskText": "GHSA-qhq5-x24f-7w4r (high): Swarm node agent deployment endpoint lets `swarm-nodes:update` users take over an existing node agent environment, există versiune reparată | GHSA-3www-px72-xc3p (high): Project-scoped roles can access containers and volumes of other Compose stacks by changing their compose project name, există versiune reparată | și încă 11",
    "riskUrl": "https://github.com/getarcaneapp/arcane/security/advisories/GHSA-qhq5-x24f-7w4r",
-   "stars": 11370,
-   "forks": 515,
+   "stars": 11376,
+   "forks": 517,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -2064,8 +2064,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 19135,
-   "forks": 1568,
+   "stars": 19136,
+   "forks": 1567,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -2086,8 +2086,8 @@
    "risk": "Mediu",
    "riskText": "GHSA-w25f-p33v-mqf4 (medium): Untrusted X-Forwarded-For header allows signaling room impersonation, există versiune reparată | GHSA-8873-jx33-49rq (medium): Unbounded JSON request-body buffering can cause memory exhaustion, există versiune reparată | și încă 5",
    "riskUrl": "https://github.com/localsend/localsend/security/advisories/GHSA-w25f-p33v-mqf4",
-   "stars": 107496,
-   "forks": 6341,
+   "stars": 107553,
+   "forks": 6344,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -2108,12 +2108,12 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 159761,
-   "forks": 14605,
+   "stars": 159792,
+   "forks": 14610,
    "g7": null,
    "g30": null,
    "hype": null,
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-31",
    "license": "Apache-2.0",
    "release": "v5.2",
    "releaseDate": "2026-12-22",
@@ -2130,8 +2130,8 @@
    "risk": "Mediu",
    "riskText": "GHSA-vjvj-3m3f-fgmm (low): ZIP payload obfuscation through conflicting compressed sizes, există versiune reparată | GHSA-hq85-5cpj-mr62 (high): Removal of emSign root certificate, există versiune reparată",
    "riskUrl": "https://github.com/astral-sh/uv/security/advisories/GHSA-vjvj-3m3f-fgmm",
-   "stars": 94096,
-   "forks": 3996,
+   "stars": 94111,
+   "forks": 3997,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -2152,7 +2152,7 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 63980,
+   "stars": 63982,
    "forks": 5440,
    "g7": null,
    "g30": null,
@@ -2175,7 +2175,7 @@
    "riskText": "",
    "riskUrl": "",
    "stars": 55637,
-   "forks": 25053,
+   "forks": 25051,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -2196,8 +2196,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 938,
-   "forks": 190,
+   "stars": 940,
+   "forks": 191,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -2218,8 +2218,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 103587,
-   "forks": 14085,
+   "stars": 103627,
+   "forks": 14091,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -2240,8 +2240,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 517533,
-   "forks": 122300,
+   "stars": 517936,
+   "forks": 122348,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -2262,8 +2262,8 @@
    "risk": "Ridicat",
    "riskText": "GHSA-jh25-wxvm-wgwm (high): ARTEX v0.7.2 – Six dependency vulnerability findings, including four High severity matches, există versiune reparată | GHSA-x279-r2pj-m992 (high): server/stream_evidence.go allows multi-line JSON callback receipts and telemetry beacons to bypass classifyBoundBody, există versiune reparată | și încă 28",
    "riskUrl": "https://github.com/BaaRai/ARTEX/security/advisories/GHSA-jh25-wxvm-wgwm",
-   "stars": 60132,
-   "forks": 21646,
+   "stars": 60509,
+   "forks": 21822,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -2285,7 +2285,7 @@
    "riskText": "",
    "riskUrl": "",
    "stars": 22756,
-   "forks": 2898,
+   "forks": 2900,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -2328,8 +2328,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 42723,
-   "forks": 3279,
+   "stars": 42907,
+   "forks": 3297,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -2350,8 +2350,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 128035,
-   "forks": 24339,
+   "stars": 128069,
+   "forks": 24342,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -2372,8 +2372,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 77255,
-   "forks": 8129,
+   "stars": 77265,
+   "forks": 8127,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -2394,7 +2394,7 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 51764,
+   "stars": 51777,
    "forks": 8189,
    "g7": null,
    "g30": null,
@@ -2416,8 +2416,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 15485,
-   "forks": 2202,
+   "stars": 15510,
+   "forks": 2204,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -2438,8 +2438,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 22673,
-   "forks": 1609,
+   "stars": 23075,
+   "forks": 1632,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -2482,8 +2482,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 45032,
-   "forks": 7007,
+   "stars": 45064,
+   "forks": 7013,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -2504,8 +2504,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 13911,
-   "forks": 3402,
+   "stars": 13948,
+   "forks": 3406,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -2526,8 +2526,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 70819,
-   "forks": 14071,
+   "stars": 70856,
+   "forks": 14075,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -2548,8 +2548,8 @@
    "risk": "Mediu",
    "riskText": "GHSA-r2f7-78jx-q83x (medium): 32-bit framework hash collisions allow cross-user poisoning of shared AI-analysis caches, există versiune reparată | GHSA-jrxc-68ww-p4m4 (medium): WorldMonitor /docs/mcp facade forwards the caller's Authorization credential verbatim to the third-party Mintlify host, există versiune reparată | și încă 8",
    "riskUrl": "https://github.com/koala73/worldmonitor/security/advisories/GHSA-r2f7-78jx-q83x",
-   "stars": 96600,
-   "forks": 14796,
+   "stars": 96628,
+   "forks": 14802,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -2570,8 +2570,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 45683,
-   "forks": 1448,
+   "stars": 46150,
+   "forks": 1462,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -2592,8 +2592,8 @@
    "risk": "Ridicat",
    "riskText": "GHSA-f3p5-jm88-58h3 (critical): Host header injection in password-reset flow leads to token theft and account takeover, fără versiune reparată declarată | GHSA-j9c2-qpwx-6fpq (high): Multiple vulnerabilities: inbound mail DoS, pre-auth body exhaustion, delegate permission gaps, account takeover paths, IPv6 SSRF bypass, li, fără versiune reparată declarată | și încă 5",
    "riskUrl": "https://github.com/coworkinc/mailflare/security/advisories/GHSA-f3p5-jm88-58h3",
-   "stars": 9817,
-   "forks": 1878,
+   "stars": 9820,
+   "forks": 1881,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -2614,8 +2614,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 78119,
-   "forks": 10049,
+   "stars": 78134,
+   "forks": 10055,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -2636,8 +2636,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 6922,
-   "forks": 282,
+   "stars": 6923,
+   "forks": 283,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -2658,8 +2658,8 @@
    "risk": "Mediu",
    "riskText": "GHSA-g6g6-mrm9-2gvq (low): Directory scope check bypassed lexically via contains(\"Readest\") substring with no traversal guard, există versiune reparată | GHSA-3qrv-f3p2-2pcg (high): Unauthenticated KOSync proxy follows redirects to internal addresses (SSRF), există versiune reparată | și încă 9",
    "riskUrl": "https://github.com/readest/readest/security/advisories/GHSA-g6g6-mrm9-2gvq",
-   "stars": 27976,
-   "forks": 2149,
+   "stars": 27986,
+   "forks": 2148,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -2680,7 +2680,7 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 16037,
+   "stars": 16038,
    "forks": 985,
    "g7": null,
    "g30": null,
@@ -2702,8 +2702,8 @@
    "risk": "Mediu",
    "riskText": "GHSA-p268-p2w7-qr8x (high): Bundled LSQUIC has a use-after-free in HTTP/3 header decoding, există versiune reparată | GHSA-cf8x-9m69-3gg3 (high): HTTP/3 QPACK amplification allows remote memory exhaustion and CPU stall, există versiune reparată | și încă 2",
    "riskUrl": "https://github.com/oven-sh/bun/security/advisories/GHSA-p268-p2w7-qr8x",
-   "stars": 97693,
-   "forks": 5306,
+   "stars": 97702,
+   "forks": 5310,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -2724,7 +2724,7 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 52342,
+   "stars": 52350,
    "forks": 2885,
    "g7": null,
    "g30": null,
@@ -2746,7 +2746,7 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 37257,
+   "stars": 37259,
    "forks": 911,
    "g7": null,
    "g30": null,
@@ -2768,15 +2768,15 @@
    "risk": "Ridicat",
    "riskText": "GHSA-88vw-p7pp-r9v8 (high): Untrusted project config can run an unpublished commit of a tool installed from Git: plain Git refs skip the trust check for ref: and rev:, există versiune reparată | GHSA-6mpx-394w-6p3x (medium): Bundled Node.js keyring (node.asc) still trusts the revoked release key CC68F5A3… without its revocation, există versiune reparată | și încă 2",
    "riskUrl": "https://github.com/jdx/mise/security/advisories/GHSA-88vw-p7pp-r9v8",
-   "stars": 37635,
+   "stars": 37646,
    "forks": 1594,
    "g7": null,
    "g30": null,
    "hype": null,
    "pushed": "2026-12-31",
    "license": "MIT",
-   "release": "v2026.12.22",
-   "releaseDate": "2026-12-30",
+   "release": "v2026.12.23",
+   "releaseDate": "2026-12-31",
    "scorecard": null,
    "checked": "2026-12-31",
    "description": "dev tools, env vars, task runner"
@@ -2790,7 +2790,7 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 5642,
+   "stars": 5655,
    "forks": 810,
    "g7": null,
    "g30": null,
@@ -2812,8 +2812,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 33585,
-   "forks": 2882,
+   "stars": 33610,
+   "forks": 2884,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -2834,8 +2834,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 449,
-   "forks": 67,
+   "stars": 450,
+   "forks": 68,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -2856,7 +2856,7 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 1356,
+   "stars": 1357,
    "forks": 109,
    "g7": null,
    "g30": null,
@@ -2878,7 +2878,7 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 552,
+   "stars": 554,
    "forks": 54,
    "g7": null,
    "g30": null,
@@ -2900,8 +2900,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 10004,
-   "forks": 1509,
+   "stars": 10074,
+   "forks": 1523,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -2922,8 +2922,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 8712,
-   "forks": 507,
+   "stars": 8908,
+   "forks": 514,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -2944,8 +2944,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 7359,
-   "forks": 829,
+   "stars": 7418,
+   "forks": 834,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -2966,8 +2966,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 6659,
-   "forks": 5396,
+   "stars": 6660,
+   "forks": 5395,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -2988,12 +2988,12 @@
    "risk": "Ridicat",
    "riskText": "GHSA-crm9-vj2f-xh4j (high): The local port let a connection through when the system could not say which account opened it, există versiune reparată | GHSA-wfq2-6pcj-grmg (high): Local port 127.0.0.1:8765 accepted programs of other OS accounts: commands, settings and permission answers, există versiune reparată | și încă 9",
    "riskUrl": "https://github.com/ersinkoc/phonebox/security/advisories/GHSA-crm9-vj2f-xh4j",
-   "stars": 21320,
-   "forks": 2004,
+   "stars": 21396,
+   "forks": 2014,
    "g7": null,
    "g30": null,
    "hype": null,
-   "pushed": "2026-12-30",
+   "pushed": "2026-12-31",
    "license": "MIT",
    "release": "v0.13.10",
    "releaseDate": "2026-12-30",
@@ -3010,8 +3010,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 8839,
-   "forks": 651,
+   "stars": 9023,
+   "forks": 659,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -3054,8 +3054,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 15467,
-   "forks": 1123,
+   "stars": 15486,
+   "forks": 1124,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -3076,8 +3076,8 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 10672,
-   "forks": 1225,
+   "stars": 10688,
+   "forks": 1229,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -3098,7 +3098,7 @@
    "risk": "Nicio alertă găsită",
    "riskText": "",
    "riskUrl": "",
-   "stars": 1446,
+   "stars": 1448,
    "forks": 53,
    "g7": null,
    "g30": null,
@@ -3120,8 +3120,8 @@
    "risk": "Mediu",
    "riskText": "GHSA-rxfv-ghv3-57cp (medium): Follow-up fixes for GHSA-c767-xxv7-65f8, există versiune reparată | GHSA-c767-xxv7-65f8 (high): Stage XSS and loopback request forgery in dashboard/serve.mjs can start claude -p, există versiune reparată",
    "riskUrl": "https://github.com/blotato/contentskills/security/advisories/GHSA-rxfv-ghv3-57cp",
-   "stars": 1401,
-   "forks": 322,
+   "stars": 1410,
+   "forks": 323,
    "g7": null,
    "g30": null,
    "hype": null,
@@ -3918,9 +3918,84 @@
    "kind": "Intrat în listă",
    "text": "67 stele pe zi în ultimele zile; 10 contributori, 322 fork-uri, are release",
    "url": "https://github.com/blotato/contentskills"
+  },
+  {
+   "date": "2026-12-31",
+   "key": "https://github.com/superdesigndev/treg",
+   "kind": "Versiune nouă",
+   "text": "v1.9.0 a trecut la v1.9.1",
+   "url": "https://github.com/superdesigndev/treg/releases/tag/v1.9.1"
+  },
+  {
+   "date": "2026-12-31",
+   "key": "https://github.com/upstash/context7",
+   "kind": "Versiune nouă",
+   "text": "@upstash/context7-mcp@4.9.21 a trecut la @upstash/context7-sdk@0.7.2",
+   "url": "https://github.com/upstash/context7/releases/tag/%40upstash/context7-sdk%400.7.2"
+  },
+  {
+   "date": "2026-12-31",
+   "key": "https://github.com/superdesigndev/treg",
+   "kind": "Fișiere sensibile",
+   "text": "S-au schimbat 5 fișiere care se execută la tine: src/treg/bootstrap.py, src/treg/bootstrap_http.py, src/treg/web/install-bin.sh, src/treg/web/install.ps1",
+   "url": "https://github.com/superdesigndev/treg/compare/857c26402d02...66aa59a89aea"
+  },
+  {
+   "date": "2026-12-31",
+   "key": "https://github.com/n8n-io/n8n",
+   "kind": "Versiune nouă",
+   "text": "n8n@3.7.8 a trecut la n8n@3.7.9",
+   "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.7.9"
+  },
+  {
+   "date": "2026-12-31",
+   "key": "https://github.com/thedotmack/claude-mem",
+   "kind": "Fișiere sensibile",
+   "text": "S-au schimbat 4 fișiere care se execută la tine: omp/hooks/claude-mem.ts, src/ui/viewer/hooks/useMemorySearch.ts, src/ui/viewer/hooks/usePageTitle.ts, src/ui/viewer/hooks/useSSE.ts",
+   "url": "https://github.com/thedotmack/claude-mem/compare/07c396dd770d...1daea5a23cf6"
+  },
+  {
+   "date": "2026-12-31",
+   "key": "https://github.com/pingdotgg/t3code",
+   "kind": "Fișiere sensibile",
+   "text": "S-au schimbat 1 fișiere care se execută la tine: apps/web/src/hooks/useResizeDrag.ts",
+   "url": "https://github.com/pingdotgg/t3code/compare/b9059a27dffb...18152825ca2c"
+  },
+  {
+   "date": "2026-12-31",
+   "key": "https://github.com/remotion-dev/remotion",
+   "kind": "Fișiere sensibile",
+   "text": "S-au schimbat 1 fișiere care se execută la tine: packages/studio-server/src/install-element.ts",
+   "url": "https://github.com/remotion-dev/remotion/compare/44da443b9c49...6215b983422b"
+  },
+  {
+   "date": "2026-12-31",
+   "key": "https://github.com/jdx/mise",
+   "kind": "Versiune nouă",
+   "text": "v2026.12.22 a trecut la v2026.12.23",
+   "url": "https://github.com/jdx/mise/releases/tag/v2026.12.23"
   }
  ],
  "candidates": [
+  {
+   "repo": "ZhuLinsen/daily_stock_analysis",
+   "stars": 79198,
+   "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+   "firstSeen": "2026-12-31",
+   "fit": {
+    "score": 3,
+    "areas": [
+     "BI",
+     "Claude Code"
+    ]
+   },
+   "rate": null,
+   "signals": {
+    "trending": "în GitHub Trending",
+    "adoptare": "10 contributori, 60568 fork-uri, are release"
+   },
+   "suspicious": false
+  },
   {
    "repo": "NVIDIA/SkillSpector",
    "stars": 31281,
@@ -3942,7 +4017,7 @@
   },
   {
    "repo": "mrnote-ai/MRNote",
-   "stars": 4953,
+   "stars": 4967,
    "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on G",
    "firstSeen": "2026-12-29",
    "fit": {
@@ -3952,15 +4027,15 @@
      "Claude Code"
     ]
    },
-   "rate": 83,
+   "rate": 97,
    "signals": {
-    "crestere": "83 stele pe zi în ultimele zile"
+    "crestere": "97 stele pe zi în ultimele zile"
    },
    "suspicious": false
   },
   {
    "repo": "brianlee0113/hire-your-mck",
-   "stars": 2625,
+   "stars": 2646,
    "description": "Brief it like a partner. Get the deck in minutes. McKinsey-style decks with editable charts and a source for every number — built by an ex-McKinsey consultant. Not affiliated with McKinsey & Company.",
    "firstSeen": "2026-12-31",
    "fit": {
@@ -3970,15 +4045,53 @@
      "Claude Code"
     ]
    },
-   "rate": 61,
+   "rate": 82,
    "signals": {
-    "crestere": "61 stele pe zi în ultimele zile"
+    "crestere": "82 stele pe zi în ultimele zile"
+   },
+   "suspicious": false
+  },
+  {
+   "repo": "nexu-io/opentv",
+   "stars": 2964,
+   "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama",
+   "firstSeen": "2026-12-29",
+   "fit": {
+    "score": 2,
+    "areas": [
+     "Claude Code",
+     "Video"
+    ]
+   },
+   "rate": 67,
+   "signals": {
+    "crestere": "67 stele pe zi în ultimele zile",
+    "adoptare": "10 contributori, 611 fork-uri, are release"
+   },
+   "suspicious": false
+  },
+  {
+   "repo": "fahniazz/shorts-studio-skills",
+   "stars": 1356,
+   "description": "Agent skills for Claude Code, Codex and Gemini CLI to create vertical shorts with 3D animation, Minecraft stories and word-synced captions using Remotion and three.js.",
+   "firstSeen": "2026-12-29",
+   "fit": {
+    "score": 2,
+    "areas": [
+     "Claude Code",
+     "Video"
+    ]
+   },
+   "rate": 69,
+   "signals": {
+    "crestere": "69 stele pe zi în ultimele zile",
+    "adoptare": "8 contributori, 185 fork-uri, are release"
    },
    "suspicious": false
   },
   {
    "repo": "opendatalab/MinerU",
-   "stars": 89989,
+   "stars": 90245,
    "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
    "firstSeen": "2026-12-30",
    "fit": {
@@ -3987,18 +4100,74 @@
      "Documente"
     ]
    },
-   "rate": 776,
+   "rate": 1032,
    "signals": {
-    "crestere": "776 stele pe zi în ultimele zile",
-    "trendshift": "locul 23 pe Trendshift",
+    "crestere": "1032 stele pe zi în ultimele zile",
+    "trendshift": "locul 24 pe Trendshift",
     "trending": "în GitHub Trending",
-    "adoptare": "10 contributori, 7242 fork-uri, are release"
+    "adoptare": "10 contributori, 7249 fork-uri, are release"
+   },
+   "suspicious": false
+  },
+  {
+   "repo": "mastra-ai/mastra",
+   "stars": 30444,
+   "description": "Mastra is the modern TypeScript framework for AI-powered applications and agents.",
+   "firstSeen": "2026-12-31",
+   "fit": {
+    "score": 2,
+    "areas": [
+     "Claude Code",
+     "Video"
+    ]
+   },
+   "rate": null,
+   "signals": {
+    "trending": "în GitHub Trending",
+    "adoptare": "10 contributori, 3281 fork-uri, are release"
+   },
+   "suspicious": false
+  },
+  {
+   "repo": "nocobase/nocobase",
+   "stars": 25492,
+   "description": "NocoBase is the open-source foundation for building business software with AI.  With 30+ built-in enterprise capabilities including authentication, permissions, organization management, and approvals, coding agents ship faster and more reliably.",
+   "firstSeen": "2026-12-31",
+   "fit": {
+    "score": 2,
+    "areas": [
+     "BI"
+    ]
+   },
+   "rate": null,
+   "signals": {
+    "trending": "în GitHub Trending",
+    "adoptare": "10 contributori, 3021 fork-uri, are release"
+   },
+   "suspicious": false
+  },
+  {
+   "repo": "nexu-io/openmotion",
+   "stars": 21847,
+   "description": "The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A full-stack agentic video studio with 300+ Motion.md guides and support for 22 agents, including Claude",
+   "firstSeen": "2026-12-31",
+   "fit": {
+    "score": 2,
+    "areas": [
+     "Claude Code",
+     "Video"
+    ]
+   },
+   "rate": null,
+   "signals": {
+    "trending": "în GitHub Trending",
+    "adoptare": "10 contributori, 2202 fork-uri, are release"
    },
    "suspicious": false
   },
   {
    "repo": "Leonxlnx/cinetic",
-   "stars": 16526,
+   "stars": 16692,
    "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
    "firstSeen": "2026-12-29",
    "fit": {
@@ -4008,16 +4177,16 @@
      "Video"
     ]
    },
-   "rate": 498,
+   "rate": 664,
    "signals": {
-    "crestere": "498 stele pe zi în ultimele zile",
+    "crestere": "664 stele pe zi în ultimele zile",
     "trending": "în GitHub Trending"
    },
    "suspicious": false
   },
   {
    "repo": "PopostAI/popost",
-   "stars": 13779,
+   "stars": 13914,
    "description": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.",
    "firstSeen": "2026-12-29",
    "fit": {
@@ -4027,15 +4196,15 @@
      "Video"
     ]
    },
-   "rate": 318,
+   "rate": 453,
    "signals": {
-    "crestere": "318 stele pe zi în ultimele zile"
+    "crestere": "453 stele pe zi în ultimele zile"
    },
    "suspicious": false
   },
   {
    "repo": "doorlessai/explainer-video",
-   "stars": 8077,
+   "stars": 8163,
    "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
    "firstSeen": "2026-12-29",
    "fit": {
@@ -4045,15 +4214,15 @@
      "Video"
     ]
    },
-   "rate": 248,
+   "rate": 334,
    "signals": {
-    "crestere": "248 stele pe zi în ultimele zile"
+    "crestere": "334 stele pe zi în ultimele zile"
    },
    "suspicious": false
   },
   {
    "repo": "artemnovitckii/claude-animation-skills",
-   "stars": 4665,
+   "stars": 4702,
    "description": "Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more. Type a skill name and your idea.",
    "firstSeen": "2026-12-29",
    "fit": {
@@ -4063,15 +4232,15 @@
      "Video"
     ]
    },
-   "rate": 127,
+   "rate": 164,
    "signals": {
-    "crestere": "127 stele pe zi în ultimele zile"
+    "crestere": "164 stele pe zi în ultimele zile"
    },
    "suspicious": false
   },
   {
    "repo": "Bennettxai/FounderOS",
-   "stars": 3155,
+   "stars": 3186,
    "description": "An open-source, single-operator business command center: run a one-person operated company as AI-assisted departments (comms, funnel, social, finances, agents, and a knowledge graph) from one live dashboard.",
    "firstSeen": "2026-12-30",
    "fit": {
@@ -4080,17 +4249,17 @@
      "BI"
     ]
    },
-   "rate": 202,
+   "rate": 233,
    "signals": {
-    "crestere": "202 stele pe zi în ultimele zile",
+    "crestere": "233 stele pe zi în ultimele zile",
     "trending": "în GitHub Trending"
    },
    "suspicious": false
   },
   {
    "repo": "komako-workshop/stringers",
-   "stars": 2662,
-   "description": "The open-source indie mobile app stack for AI agents: 300+ iOS UI styles, 100 60fps SwiftUI/Expo motions, 160 paywalls, 1,000 ASO storefronts, 814 video ads, preflight CLI & 1.5M+ app MCP.",
+   "stars": 2687,
+   "description": "The open-source indie mobile app stack for AI agents: 300+ iOS UI styles, 100 60fps SwiftUI/Expo motions, 160 paywalls, 1,000 ASO storefronts, 814 video ads, preflight CLI & 2.6M+ app MCP.",
    "firstSeen": "2026-12-31",
    "fit": {
     "score": 2,
@@ -4099,15 +4268,33 @@
      "Video"
     ]
    },
-   "rate": 50,
+   "rate": 75,
    "signals": {
-    "crestere": "50 stele pe zi în ultimele zile"
+    "crestere": "75 stele pe zi în ultimele zile"
+   },
+   "suspicious": false
+  },
+  {
+   "repo": "Moh4696/cinematic-skill",
+   "stars": 2498,
+   "description": "Agent skill for narrated cinematic films built entirely from code.",
+   "firstSeen": "2026-12-31",
+   "fit": {
+    "score": 2,
+    "areas": [
+     "Claude Code",
+     "Video"
+    ]
+   },
+   "rate": 51,
+   "signals": {
+    "crestere": "51 stele pe zi în ultimele zile"
    },
    "suspicious": false
   },
   {
    "repo": "fournarin/claymation",
-   "stars": 2142,
+   "stars": 2168,
    "description": "Draw something and it comes alive in clay. A stop-motion clay kit for three.js, with a skill for your coding agent.",
    "firstSeen": "2026-12-29",
    "fit": {
@@ -4116,17 +4303,18 @@
      "Claude Code"
     ]
    },
-   "rate": 162,
+   "rate": 188,
    "signals": {
-    "crestere": "162 stele pe zi în ultimele zile",
-    "hackernews": "960 puncte pe Hacker News: https://news.ycombinator.com/item?id=51090336",
-    "adoptare": "10 contributori, 145 fork-uri, are release"
+    "crestere": "188 stele pe zi în ultimele zile",
+    "hackernews": "962 puncte pe Hacker News: https://news.ycombinator.com/item?id=51090336",
+    "adoptare": "10 contributori, 151 fork-uri, are release",
+    "npm": "6581 descărcări npm pe săptămână (claymation)"
    },
    "suspicious": false
   },
   {
    "repo": "thom-heinrich/piratecontextprotocol",
-   "stars": 2107,
+   "stars": 2138,
    "description": "New Release: Freebotter - give your free Chatbot features other pay for: Terminal, Screenshare, inf. Uploads, Memory and much more. Based on PCP: A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). Created by Thom Heinrich.",
    "firstSeen": "2026-12-29",
    "fit": {
@@ -4135,17 +4323,17 @@
      "Claude Code"
     ]
    },
-   "rate": 126,
+   "rate": 157,
    "signals": {
-    "crestere": "126 stele pe zi în ultimele zile",
+    "crestere": "157 stele pe zi în ultimele zile",
     "hackernews": "198 puncte pe Hacker News: https://news.ycombinator.com/item?id=51012583",
-    "adoptare": "7 contributori, 152 fork-uri, are release"
+    "adoptare": "7 contributori, 153 fork-uri, are release"
    },
    "suspicious": false
   },
   {
    "repo": "stablyai/orca",
-   "stars": 226793,
+   "stars": 227625,
    "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
    "firstSeen": "2026-12-30",
    "fit": {
@@ -4154,18 +4342,18 @@
      "Claude Code"
     ]
    },
-   "rate": 2290,
+   "rate": 3122,
    "signals": {
-    "crestere": "2290 stele pe zi în ultimele zile",
+    "crestere": "3122 stele pe zi în ultimele zile",
     "trending": "în GitHub Trending",
-    "adoptare": "10 contributori, 14810 fork-uri, are release",
+    "adoptare": "10 contributori, 14880 fork-uri, are release",
     "skills": "în clasamentele recente skills.sh, după instalări"
    },
    "suspicious": false
   },
   {
    "repo": "cheaper-inference/OmniRoute",
-   "stars": 98161,
+   "stars": 98253,
    "description": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
    "firstSeen": "2026-12-31",
    "fit": {
@@ -4177,14 +4365,34 @@
    "rate": null,
    "signals": {
     "trending": "în GitHub Trending",
-    "adoptare": "10 contributori, 15776 fork-uri, are release",
-    "npm": "73094 descărcări npm pe săptămână (omniroute)"
+    "adoptare": "10 contributori, 15787 fork-uri, are release",
+    "npm": "73101 descărcări npm pe săptămână (omniroute)"
+   },
+   "suspicious": false
+  },
+  {
+   "repo": "ruvnet/ruflo",
+   "stars": 85803,
+   "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+   "firstSeen": "2026-12-30",
+   "fit": {
+    "score": 1,
+    "areas": [
+     "Claude Code"
+    ]
+   },
+   "rate": 138,
+   "signals": {
+    "crestere": "138 stele pe zi în ultimele zile",
+    "trending": "în GitHub Trending",
+    "adoptare": "10 contributori, 10088 fork-uri, are release",
+    "npm": "14321 descărcări npm pe săptămână (claude-flow)"
    },
    "suspicious": false
   },
   {
    "repo": "walidboulanouar/freefall",
-   "stars": 47895,
+   "stars": 48077,
    "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "firstSeen": "2026-12-29",
    "fit": {
@@ -4193,16 +4401,16 @@
      "Claude Code"
     ]
    },
-   "rate": 566,
+   "rate": 748,
    "signals": {
-    "crestere": "566 stele pe zi în ultimele zile",
-    "adoptare": "10 contributori, 7818 fork-uri, are release"
+    "crestere": "748 stele pe zi în ultimele zile",
+    "adoptare": "10 contributori, 7839 fork-uri, are release"
    },
    "suspicious": false
   },
   {
    "repo": "erkamyaman/rust-anything",
-   "stars": 18924,
+   "stars": 18959,
    "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Claude Code plugin and skill that also works in Codex and Cursor. Ports TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
    "firstSeen": "2026-12-29",
    "fit": {
@@ -4211,16 +4419,16 @@
      "Claude Code"
     ]
    },
-   "rate": 100,
+   "rate": 135,
    "signals": {
-    "crestere": "100 stele pe zi în ultimele zile",
-    "adoptare": "10 contributori, 1597 fork-uri, are release"
+    "crestere": "135 stele pe zi în ultimele zile",
+    "adoptare": "10 contributori, 1599 fork-uri, are release"
    },
    "suspicious": false
   },
   {
    "repo": "CopilotKit/OpenBot",
-   "stars": 17181,
+   "stars": 17187,
    "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
    "firstSeen": "2026-12-31",
    "fit": {
@@ -4232,14 +4440,13 @@
    "rate": null,
    "signals": {
     "crestere": "127 stele pe zi de la lansare (135 zile)",
-    "trending": "în GitHub Trending",
-    "adoptare": "10 contributori, 2204 fork-uri, are release"
+    "adoptare": "10 contributori, 2207 fork-uri, are release"
    },
    "suspicious": false
   },
   {
    "repo": "ccch1mneyyy/dsh-TUI",
-   "stars": 9989,
+   "stars": 9996,
    "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
    "firstSeen": "2026-12-31",
    "fit": {
@@ -4253,13 +4460,13 @@
     "crestere": "72 stele pe zi de la lansare (139 zile)",
     "trending": "în GitHub Trending",
     "adoptare": "10 contributori, 495 fork-uri, are release",
-    "npm": "21121 descărcări npm pe săptămână (@deepseek-harness-tui/dsh-tui)"
+    "npm": "22324 descărcări npm pe săptămână (@deepseek-harness-tui/dsh-tui)"
    },
    "suspicious": false
   },
   {
    "repo": "EL4CTEO/fast-anything",
-   "stars": 8717,
+   "stars": 8737,
    "description": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
    "firstSeen": "2026-12-29",
    "fit": {
@@ -4268,16 +4475,16 @@
      "Claude Code"
     ]
    },
-   "rate": 95,
+   "rate": 115,
    "signals": {
-    "crestere": "95 stele pe zi în ultimele zile",
-    "adoptare": "10 contributori, 695 fork-uri, are release"
+    "crestere": "115 stele pe zi în ultimele zile",
+    "adoptare": "10 contributori, 699 fork-uri, are release"
    },
    "suspicious": false
   },
   {
    "repo": "future-agi/omega",
-   "stars": 8228,
+   "stars": 8352,
    "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
    "firstSeen": "2026-12-29",
    "fit": {
@@ -4286,16 +4493,16 @@
      "Claude Code"
     ]
    },
-   "rate": 343,
+   "rate": 467,
    "signals": {
-    "crestere": "343 stele pe zi în ultimele zile",
-    "adoptare": "6 contributori, 175 fork-uri, are release"
+    "crestere": "467 stele pe zi în ultimele zile",
+    "adoptare": "6 contributori, 181 fork-uri, are release"
    },
    "suspicious": false
   },
   {
    "repo": "pierridotite/mobile-agent-testers",
-   "stars": 5930,
+   "stars": 5958,
    "description": "AI testers that use your mobile app like real users. 20 Claude Code agents on 20 iOS and Android phones, in parallel, on GitHub Actions. They report broken flows, translation, layout and accessibility bugs.",
    "firstSeen": "2026-12-29",
    "fit": {
@@ -4304,16 +4511,16 @@
      "Claude Code"
     ]
    },
-   "rate": 64,
+   "rate": 92,
    "signals": {
-    "crestere": "64 stele pe zi în ultimele zile",
-    "adoptare": "10 contributori, 699 fork-uri, are release"
+    "crestere": "92 stele pe zi în ultimele zile",
+    "adoptare": "10 contributori, 700 fork-uri, are release"
    },
    "suspicious": false
   },
   {
    "repo": "context-dot-dev/blood-browser",
-   "stars": 5633,
+   "stars": 5734,
    "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
    "firstSeen": "2026-12-29",
    "fit": {
@@ -4322,16 +4529,16 @@
      "Claude Code"
     ]
    },
-   "rate": 474,
+   "rate": 575,
    "signals": {
-    "crestere": "474 stele pe zi în ultimele zile",
-    "adoptare": "10 contributori, 445 fork-uri, are release"
+    "crestere": "575 stele pe zi în ultimele zile",
+    "adoptare": "10 contributori, 456 fork-uri, are release"
    },
    "suspicious": false
   },
   {
    "repo": "Bndrwe/bob",
-   "stars": 5304,
+   "stars": 5367,
    "description": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.",
    "firstSeen": "2026-12-29",
    "fit": {
@@ -4340,16 +4547,34 @@
      "Claude Code"
     ]
    },
-   "rate": 234,
+   "rate": 297,
    "signals": {
-    "crestere": "234 stele pe zi în ultimele zile",
-    "adoptare": "10 contributori, 507 fork-uri, are release"
+    "crestere": "297 stele pe zi în ultimele zile",
+    "adoptare": "10 contributori, 513 fork-uri, are release"
+   },
+   "suspicious": false
+  },
+  {
+   "repo": "BytePioneer-AI/codex-host",
+   "stars": 4747,
+   "description": "Codex-grade GUI for multi-agent coding — seamless cross-harness delegation, multi-agent group chats, and cross-machine agent collaboration. Codex 级简洁体验：跨 Harness 委派 · 多 Agent 群聊 · 跨机器协作。",
+   "firstSeen": "2026-12-30",
+   "fit": {
+    "score": 1,
+    "areas": [
+     "Claude Code"
+    ]
+   },
+   "rate": 53,
+   "signals": {
+    "crestere": "53 stele pe zi în ultimele zile",
+    "adoptare": "10 contributori, 510 fork-uri, are release"
    },
    "suspicious": false
   },
   {
    "repo": "DenisSergeevitch/ex-ussr-kinship-research",
-   "stars": 3944,
+   "stars": 3959,
    "description": "Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your language.",
    "firstSeen": "2026-12-30",
    "fit": {
@@ -4358,16 +4583,17 @@
      "Claude Code"
     ]
    },
-   "rate": 65,
+   "rate": 80,
    "signals": {
-    "crestere": "65 stele pe zi în ultimele zile",
-    "adoptare": "10 contributori, 410 fork-uri, are release"
+    "crestere": "80 stele pe zi în ultimele zile",
+    "trending": "în GitHub Trending",
+    "adoptare": "10 contributori, 412 fork-uri, are release"
    },
    "suspicious": false
   },
   {
    "repo": "LiteLoaderCC/LiteloaderCC",
-   "stars": 3436,
+   "stars": 3493,
    "description": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
    "firstSeen": "2026-12-29",
    "fit": {
@@ -4376,16 +4602,16 @@
      "Claude Code"
     ]
    },
-   "rate": 200,
+   "rate": 257,
    "signals": {
-    "crestere": "200 stele pe zi în ultimele zile",
+    "crestere": "257 stele pe zi în ultimele zile",
     "hackernews": "41 puncte pe Hacker News: https://news.ycombinator.com/item?id=51081082"
    },
    "suspicious": false
   },
   {
    "repo": "yushui2022/Moltskin-Browser",
-   "stars": 2944,
+   "stars": 3085,
    "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
    "firstSeen": "2026-12-30",
    "fit": {
@@ -4394,17 +4620,17 @@
      "Claude Code"
     ]
    },
-   "rate": 489,
+   "rate": 630,
    "signals": {
-    "crestere": "489 stele pe zi în ultimele zile",
+    "crestere": "630 stele pe zi în ultimele zile",
     "trending": "în GitHub Trending",
-    "adoptare": "10 contributori, 437 fork-uri, are release"
+    "adoptare": "10 contributori, 453 fork-uri, are release"
    },
    "suspicious": false
   },
   {
    "repo": "yungSNAT/reformed-agent",
-   "stars": 2233,
+   "stars": 2301,
    "description": "Reformed Agent: a Rust port of Hermes Agent that runs without Python or Node.js.",
    "firstSeen": "2026-12-30",
    "fit": {
@@ -4413,16 +4639,16 @@
      "Claude Code"
     ]
    },
-   "rate": 72,
+   "rate": 140,
    "signals": {
-    "crestere": "72 stele pe zi în ultimele zile",
-    "adoptare": "10 contributori, 275 fork-uri, are release"
+    "crestere": "140 stele pe zi în ultimele zile",
+    "adoptare": "10 contributori, 277 fork-uri, are release"
    },
    "suspicious": false
   },
   {
    "repo": "mirabase/mirabase",
-   "stars": 2161,
+   "stars": 2186,
    "description": "Open-source memory and context system for AI agents: files in, context out. Versioned files, searchable knowledge and long-term memory, compiled into one cited, token-budgeted context pack per task. One Space shared by Claude Code, Codex, Cursor and any MCP client.",
    "firstSeen": "2026-12-29",
    "fit": {
@@ -4431,16 +4657,16 @@
      "Claude Code"
     ]
    },
-   "rate": 56,
+   "rate": 81,
    "signals": {
-    "crestere": "56 stele pe zi în ultimele zile",
+    "crestere": "81 stele pe zi în ultimele zile",
     "adoptare": "10 contributori, 153 fork-uri, are release"
    },
    "suspicious": false
   },
   {
    "repo": "rustyardorg/rustyard",
-   "stars": 2107,
+   "stars": 2126,
    "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
    "firstSeen": "2026-12-29",
    "fit": {
@@ -4449,202 +4675,18 @@
      "Claude Code"
     ]
    },
-   "rate": 84,
+   "rate": 103,
    "signals": {
-    "crestere": "84 stele pe zi în ultimele zile",
-    "adoptare": "10 contributori, 200 fork-uri, are release"
+    "crestere": "103 stele pe zi în ultimele zile",
+    "adoptare": "10 contributori, 202 fork-uri, are release"
    },
    "suspicious": false
   },
   {
-   "repo": "flyhero/antumi",
-   "stars": 1662,
-   "description": "多Agent工作台，额度看得见、用完不断档、多个Agent相互协作，多任务并行开发。| Multi-agent workbench for Claude Code, Codex, Cursor and more. See your quota, keep working when it runs out, run tasks in parallel, let agents delegate.",
-   "firstSeen": "2026-12-31",
-   "fit": {
-    "score": 1,
-    "areas": [
-     "Claude Code"
-    ]
-   },
-   "rate": null,
-   "signals": {
-    "trending": "în GitHub Trending",
-    "adoptare": "10 contributori, 235 fork-uri, are release"
-   },
-   "suspicious": false
-  },
-  {
-   "repo": "hridaya423/kelvin",
-   "stars": 1589,
-   "description": "PCB design, reimagined. A free, open-source PCB design tool in Rust that opens and saves KiCad 10 projects, with an MCP server for AI agents.",
+   "repo": "aglose/apksim",
+   "stars": 1672,
+   "description": "Run Android APKs on an Apple Silicon Mac, and UI tests in Docker CI, as one process: no emulator, no VM, no KVM.",
    "firstSeen": "2026-12-29",
-   "fit": {
-    "score": 1,
-    "areas": [
-     "Claude Code"
-    ]
-   },
-   "rate": 293,
-   "signals": {
-    "crestere": "293 stele pe zi în ultimele zile",
-    "adoptare": "10 contributori, 163 fork-uri, are release"
-   },
-   "suspicious": false
-  },
-  {
-   "repo": "TargetZero1/paperbat",
-   "stars": 1509,
-   "description": "Free, offline PDF editor built in pure Rust. 7.23 MB desktop app (Tauri + Leptos WASM), 46-command CLI, and 44-tool sandboxed MCP server.",
-   "firstSeen": "2026-12-29",
-   "fit": {
-    "score": 1,
-    "areas": [
-     "Claude Code"
-    ]
-   },
-   "rate": 61,
-   "signals": {
-    "crestere": "61 stele pe zi în ultimele zile",
-    "adoptare": "6 contributori, 110 fork-uri, are release"
-   },
-   "suspicious": false
-  },
-  {
-   "repo": "AgentlyLabs/OpenFactory",
-   "stars": 1387,
-   "description": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
-   "firstSeen": "2026-12-29",
-   "fit": {
-    "score": 1,
-    "areas": [
-     "Claude Code"
-    ]
-   },
-   "rate": 138,
-   "signals": {
-    "crestere": "138 stele pe zi în ultimele zile",
-    "adoptare": "5 contributori, 188 fork-uri, are release"
-   },
-   "suspicious": false
-  },
-  {
-   "repo": "xraymemory/shrooms.md",
-   "stars": 661,
-   "description": "LOG IN, TURN ON, FREAK OUT",
-   "firstSeen": "2026-12-31",
-   "fit": {
-    "score": 1,
-    "areas": [
-     "Claude Code"
-    ]
-   },
-   "rate": null,
-   "signals": {
-    "crestere": "661 stele pe zi de la lansare (1 zile)",
-    "trendshift": "locul 6 pe Trendshift",
-    "hackernews": "480 puncte pe Hacker News: https://news.ycombinator.com/item?id=51120843"
-   },
-   "suspicious": false
-  },
-  {
-   "repo": "NousResearch/hermes-agent",
-   "stars": 278374,
-   "description": "The agent that grows with you",
-   "firstSeen": "2026-12-30",
-   "fit": {
-    "score": 1,
-    "areas": [
-     "Claude Code"
-    ]
-   },
-   "rate": 577,
-   "signals": {
-    "crestere": "577 stele pe zi în ultimele zile",
-    "trending": "în GitHub Trending",
-    "adoptare": "10 contributori, 63968 fork-uri, are release"
-   },
-   "suspicious": false
-  },
-  {
-   "repo": "hacksider/Deep-Live-Cam",
-   "stars": 103619,
-   "description": "real time face swap and one-click video deepfake with only a single image",
-   "firstSeen": "2026-12-30",
-   "fit": {
-    "score": 1,
-    "areas": [
-     "Video"
-    ]
-   },
-   "rate": 219,
-   "signals": {
-    "crestere": "219 stele pe zi în ultimele zile",
-    "trending": "în GitHub Trending",
-    "adoptare": "10 contributori, 14993 fork-uri, are release"
-   },
-   "suspicious": false
-  },
-  {
-   "repo": "unslothai/unsloth",
-   "stars": 86087,
-   "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
-   "firstSeen": "2026-12-31",
-   "fit": {
-    "score": 1,
-    "areas": [
-     "Video"
-    ]
-   },
-   "rate": null,
-   "signals": {
-    "trending": "în GitHub Trending",
-    "adoptare": "10 contributori, 8085 fork-uri, are release"
-   },
-   "suspicious": false
-  },
-  {
-   "repo": "sickn33/agentic-awesome-skills",
-   "stars": 56072,
-   "description": "4,039+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-   "firstSeen": "2026-12-30",
-   "fit": {
-    "score": 1,
-    "areas": [
-     "Claude Code"
-    ]
-   },
-   "rate": 123,
-   "signals": {
-    "crestere": "123 stele pe zi în ultimele zile",
-    "trending": "în GitHub Trending",
-    "adoptare": "10 contributori, 8044 fork-uri, are release"
-   },
-   "suspicious": false
-  },
-  {
-   "repo": "meta/astryx",
-   "stars": 38368,
-   "description": "An open source design system that's fully customizable and agent ready",
-   "firstSeen": "2026-12-31",
-   "fit": {
-    "score": 1,
-    "areas": [
-     "Aplicații web"
-    ]
-   },
-   "rate": null,
-   "signals": {
-    "trending": "în GitHub Trending",
-    "adoptare": "10 contributori, 2929 fork-uri, are release"
-   },
-   "suspicious": false
-  },
-  {
-   "repo": "google/skills",
-   "stars": 28022,
-   "description": "Agent Skills for Google products and technologies",
-   "firstSeen": "2026-12-30",
    "fit": {
     "score": 1,
     "areas": [
@@ -4654,7 +4696,25 @@
    "rate": 50,
    "signals": {
     "crestere": "50 stele pe zi în ultimele zile",
-    "trending": "în GitHub Trending"
+    "adoptare": "10 contributori, 143 fork-uri, are release"
+   },
+   "suspicious": false
+  },
+  {
+   "repo": "hridaya423/kelvin",
+   "stars": 1651,
+   "description": "PCB design, reimagined. A free, open-source PCB design tool in Rust that opens and saves KiCad 10 projects, with an MCP server for AI agents.",
+   "firstSeen": "2026-12-29",
+   "fit": {
+    "score": 1,
+    "areas": [
+     "Claude Code"
+    ]
+   },
+   "rate": 355,
+   "signals": {
+    "crestere": "355 stele pe zi în ultimele zile",
+    "adoptare": "10 contributori, 167 fork-uri, are release"
    },
    "suspicious": false
   }

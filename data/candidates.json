@@ -5,8 +5,8 @@
   "firstSeen": "2026-12-29",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "566 stele pe zi în ultimele zile",
-   "adoptare": "10 contributori, 7818 fork-uri, are release"
+   "crestere": "748 stele pe zi în ultimele zile",
+   "adoptare": "10 contributori, 7839 fork-uri, are release"
   },
   "groups": [
    "stele",
@@ -36,8 +36,8 @@
     "voice-control",
     "windows"
    ],
-   "stars": 47895,
-   "forks": 7818,
+   "stars": 48077,
+   "forks": 7839,
    "pushedAt": "2026-12-30T17:25:09Z",
    "createdAt": "2026-12-15T00:03:35Z",
    "archived": false,
@@ -56,7 +56,7 @@
     "Claude Code"
    ]
   },
-  "rate": 566
+  "rate": 748
  },
  "51bodila/all-uncensored-ai": {
   "repo": "51bodila/all-uncensored-ai",
@@ -64,7 +64,7 @@
   "firstSeen": "2026-12-29",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "194 stele pe zi în ultimele zile"
+   "crestere": "218 stele pe zi în ultimele zile"
   },
   "groups": [
    "stele"
@@ -88,8 +88,8 @@
     "uncensored",
     "uncensored-ai"
    ],
-   "stars": 9923,
-   "forks": 1099,
+   "stars": 9947,
+   "forks": 1100,
    "pushedAt": "2026-12-28T07:22:11Z",
    "createdAt": "2026-12-10T16:25:28Z",
    "archived": false,
@@ -102,7 +102,7 @@
    "score": 0,
    "areas": []
   },
-  "rate": 194
+  "rate": 218
  },
  "the-shop/mitnc": {
   "repo": "the-shop/mitnc",
@@ -110,7 +110,7 @@
   "firstSeen": "2026-12-29",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "260 stele pe zi în ultimele zile",
+   "crestere": "352 stele pe zi în ultimele zile",
    "hackernews": "2164 puncte pe Hacker News: https://news.ycombinator.com/item?id=50966598"
   },
   "groups": [
@@ -122,8 +122,8 @@
    "repo": "the-shop/mitnc",
    "description": "MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating",
    "topics": [],
-   "stars": 26464,
-   "forks": 763,
+   "stars": 26556,
+   "forks": 768,
    "pushedAt": "2026-12-28T10:53:04Z",
    "createdAt": "2026-12-19T13:24:49Z",
    "archived": false,
@@ -140,7 +140,7 @@
    "score": 0,
    "areas": []
   },
-  "rate": 260
+  "rate": 352
  },
  "hkuds/game-anything": {
   "repo": "HKUDS/Game-Anything",
@@ -148,8 +148,8 @@
   "firstSeen": "2026-12-29",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "88 stele pe zi în ultimele zile",
-   "adoptare": "10 contributori, 1015 fork-uri, are release"
+   "crestere": "119 stele pe zi în ultimele zile",
+   "adoptare": "10 contributori, 1021 fork-uri, are release"
   },
   "groups": [
    "stele",
@@ -171,8 +171,8 @@
     "reinforcement-learning",
     "rl-environment"
    ],
-   "stars": 10132,
-   "forks": 1015,
+   "stars": 10163,
+   "forks": 1021,
    "pushedAt": "2026-12-30T18:24:24Z",
    "createdAt": "2026-12-06T05:12:35Z",
    "archived": false,
@@ -189,7 +189,7 @@
    "score": 0,
    "areas": []
   },
-  "rate": 88
+  "rate": 119
  },
  "yetone/alma": {
   "repo": "yetone/alma",
@@ -197,7 +197,7 @@
   "firstSeen": "2026-12-29",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "167 stele pe zi în ultimele zile"
+   "crestere": "236 stele pe zi în ultimele zile"
   },
   "groups": [
    "stele"
@@ -207,21 +207,21 @@
    "repo": "yetone/alma",
    "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
    "topics": [],
-   "stars": 8345,
-   "forks": 1339,
-   "pushedAt": "2026-12-31T06:14:51Z",
+   "stars": 8414,
+   "forks": 1364,
+   "pushedAt": "2026-12-31T12:39:46Z",
    "createdAt": "2026-12-24T12:09:19Z",
    "archived": false,
    "license": "MIT",
    "release": null,
    "branch": "main",
-   "head": "2c5b9b995884bc26cb3338e1ea99f6720136f8f9"
+   "head": "401bc887c347e813b1e6d97c439e3c6e69e9f82c"
   },
   "fit": {
    "score": 0,
    "areas": []
   },
-  "rate": 167
+  "rate": 236
  },
  "mrnote-ai/mrnote": {
   "repo": "mrnote-ai/MRNote",
@@ -229,7 +229,7 @@
   "firstSeen": "2026-12-29",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "83 stele pe zi în ultimele zile"
+   "crestere": "97 stele pe zi în ultimele zile"
   },
   "groups": [
    "stele"
@@ -260,8 +260,8 @@
     "wiki",
     "workspace"
    ],
-   "stars": 4953,
-   "forks": 282,
+   "stars": 4967,
+   "forks": 281,
    "pushedAt": "2026-12-20T16:28:04Z",
    "createdAt": "2026-12-02T12:46:30Z",
    "archived": false,
@@ -277,7 +277,7 @@
     "Claude Code"
    ]
   },
-  "rate": 83
+  "rate": 97
  },
  "future-agi/omega": {
   "repo": "future-agi/omega",
@@ -285,8 +285,8 @@
   "firstSeen": "2026-12-29",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "343 stele pe zi în ultimele zile",
-   "adoptare": "6 contributori, 175 fork-uri, are release"
+   "crestere": "467 stele pe zi în ultimele zile",
+   "adoptare": "6 contributori, 181 fork-uri, are release"
   },
   "groups": [
    "stele",
@@ -306,19 +306,19 @@
     "python",
     "typescript"
    ],
-   "stars": 8228,
-   "forks": 175,
-   "pushedAt": "2026-12-31T05:31:47Z",
+   "stars": 8352,
+   "forks": 181,
+   "pushedAt": "2026-12-31T12:54:43Z",
    "createdAt": "2026-12-10T07:24:56Z",
    "archived": false,
    "license": "Apache-2.0",
    "release": {
-    "tag": "v1.17.2",
-    "date": "2026-12-30T15:53:05Z",
-    "url": "https://github.com/future-agi/omega/releases/tag/v1.17.2"
+    "tag": "v1.17.3",
+    "date": "2026-12-31T07:20:51Z",
+    "url": "https://github.com/future-agi/omega/releases/tag/v1.17.3"
    },
    "branch": "main",
-   "head": "eaabcf49c010e4b585eceede4c8fcd6e2020f2f1"
+   "head": "12f55802b9db7951f6e18b7466b041cc09992226"
   },
   "fit": {
    "score": 1,
@@ -326,7 +326,7 @@
     "Claude Code"
    ]
   },
-  "rate": 343
+  "rate": 467
  },
  "sai2fast/zword": {
   "repo": "sai2fast/zword",
@@ -334,7 +334,7 @@
   "firstSeen": "2026-12-29",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "95 stele pe zi în ultimele zile"
+   "crestere": "123 stele pe zi în ultimele zile"
   },
   "groups": [
    "stele"
@@ -344,8 +344,8 @@
    "repo": "sai2fast/zword",
    "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
    "topics": [],
-   "stars": 7397,
-   "forks": 943,
+   "stars": 7425,
+   "forks": 947,
    "pushedAt": "2026-12-28T21:30:58Z",
    "createdAt": "2026-12-07T06:58:03Z",
    "archived": false,
@@ -362,7 +362,7 @@
    "score": 0,
    "areas": []
   },
-  "rate": 95
+  "rate": 123
  },
  "doorlessai/explainer-video": {
   "repo": "doorlessai/explainer-video",
@@ -370,7 +370,7 @@
   "firstSeen": "2026-12-29",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "248 stele pe zi în ultimele zile"
+   "crestere": "334 stele pe zi în ultimele zile"
   },
   "groups": [
    "stele"
@@ -401,8 +401,8 @@
     "video-generation",
     "youtube-automation"
    ],
-   "stars": 8077,
-   "forks": 1298,
+   "stars": 8163,
+   "forks": 1306,
    "pushedAt": "2026-12-31T02:48:52Z",
    "createdAt": "2026-12-06T11:32:02Z",
    "archived": false,
@@ -418,7 +418,7 @@
     "Video"
    ]
   },
-  "rate": 248
+  "rate": 334
  },
  "bndrwe/bob": {
   "repo": "Bndrwe/bob",
@@ -426,8 +426,8 @@
   "firstSeen": "2026-12-29",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "234 stele pe zi în ultimele zile",
-   "adoptare": "10 contributori, 507 fork-uri, are release"
+   "crestere": "297 stele pe zi în ultimele zile",
+   "adoptare": "10 contributori, 513 fork-uri, are release"
   },
   "groups": [
    "stele",
@@ -449,8 +449,8 @@
     "llm-tools",
     "mcp"
    ],
-   "stars": 5304,
-   "forks": 507,
+   "stars": 5367,
+   "forks": 513,
    "pushedAt": "2026-12-30T16:42:03Z",
    "createdAt": "2026-12-18T20:56:48Z",
    "archived": false,
@@ -469,7 +469,7 @@
     "Claude Code"
    ]
   },
-  "rate": 234
+  "rate": 297
  },
  "misakago/langcore-live2d-studio": {
   "repo": "Misakago/langcore-live2d-studio",
@@ -477,7 +477,7 @@
   "firstSeen": "2026-12-29",
   "lastSeen": "2026-12-30",
   "signals": {
-   "adoptare": "10 contributori, 501 fork-uri, are release"
+   "adoptare": "10 contributori, 503 fork-uri, are release"
   },
   "groups": [
    "adoptare"
@@ -506,9 +506,9 @@
     "webgl2",
     "zero-sdk"
    ],
-   "stars": 4297,
-   "forks": 501,
-   "pushedAt": "2026-12-31T03:55:15Z",
+   "stars": 4306,
+   "forks": 503,
+   "pushedAt": "2026-12-31T10:07:49Z",
    "createdAt": "2026-12-09T12:17:22Z",
    "archived": false,
    "license": "AGPL-3.0",
@@ -518,7 +518,7 @@
     "url": "https://github.com/Misakago/langcore-live2d-studio/releases/tag/v2.1.0"
    },
    "branch": "main",
-   "head": "1a0400b058c65d7923b72338480fe2727a8c821b"
+   "head": "aed354ca372f03bfe33e3b733ba5a4d0ac8b54aa"
   },
   "fit": {
    "score": 1,
@@ -526,7 +526,7 @@
     "Claude Code"
    ]
   },
-  "rate": 28
+  "rate": 37
  },
  "openai/mcpfs": {
   "repo": "openai/mcpfs",
@@ -544,7 +544,7 @@
    "repo": "openai/mcpfs",
    "description": "MCP Filesystem Tools",
    "topics": [],
-   "stars": 4315,
+   "stars": 4333,
    "forks": 247,
    "pushedAt": "2026-12-01T22:52:24Z",
    "createdAt": "2026-12-01T22:52:12Z",
@@ -560,7 +560,7 @@
     "Claude Code"
    ]
   },
-  "rate": 6
+  "rate": 24
  },
  "nvlabs/nanolize": {
   "repo": "NVlabs/nanolize",
@@ -568,7 +568,7 @@
   "firstSeen": "2026-12-29",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "129 stele pe zi în ultimele zile"
+   "crestere": "161 stele pe zi în ultimele zile"
   },
   "groups": [
    "stele"
@@ -588,8 +588,8 @@
     "code2video",
     "harness-engineering"
    ],
-   "stars": 4679,
-   "forks": 381,
+   "stars": 4711,
+   "forks": 383,
    "pushedAt": "2026-12-30T15:52:33Z",
    "createdAt": "2026-12-04T16:03:58Z",
    "archived": false,
@@ -604,7 +604,7 @@
     "Claude Code"
    ]
   },
-  "rate": 129
+  "rate": 161
  },
  "context-dot-dev/blood-browser": {
   "repo": "context-dot-dev/blood-browser",
@@ -612,8 +612,8 @@
   "firstSeen": "2026-12-29",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "474 stele pe zi în ultimele zile",
-   "adoptare": "10 contributori, 445 fork-uri, are release"
+   "crestere": "575 stele pe zi în ultimele zile",
+   "adoptare": "10 contributori, 456 fork-uri, are release"
   },
   "groups": [
    "stele",
@@ -635,9 +635,9 @@
     "selenium",
     "web-scraping"
    ],
-   "stars": 5633,
-   "forks": 445,
-   "pushedAt": "2026-12-31T03:14:27Z",
+   "stars": 5734,
+   "forks": 456,
+   "pushedAt": "2026-12-31T13:02:53Z",
    "createdAt": "2026-12-25T22:36:33Z",
    "archived": false,
    "license": "MIT",
@@ -647,7 +647,7 @@
     "url": "https://github.com/context-dot-dev/blood-browser/releases/tag/v0.1.14"
    },
    "branch": "main",
-   "head": "f0302b6f00984a7d9acc06bffe0abf56ca9d5ffa"
+   "head": "aedbde204e17a263007e0106841b1d4b4e326d76"
   },
   "fit": {
    "score": 1,
@@ -655,7 +655,7 @@
     "Claude Code"
    ]
   },
-  "rate": 474
+  "rate": 575
  },
  "popostai/popost": {
   "repo": "PopostAI/popost",
@@ -663,7 +663,7 @@
   "firstSeen": "2026-12-29",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "318 stele pe zi în ultimele zile"
+   "crestere": "453 stele pe zi în ultimele zile"
   },
   "groups": [
    "stele"
@@ -694,8 +694,8 @@
     "youtube",
     "post-to-code"
    ],
-   "stars": 13779,
-   "forks": 913,
+   "stars": 13914,
+   "forks": 925,
    "pushedAt": "2026-12-31T05:14:07Z",
    "createdAt": "2026-11-19T07:20:33Z",
    "archived": false,
@@ -715,7 +715,7 @@
     "Video"
    ]
   },
-  "rate": 318
+  "rate": 453
  },
  "el4cteo/fast-anything": {
   "repo": "EL4CTEO/fast-anything",
@@ -723,8 +723,8 @@
   "firstSeen": "2026-12-29",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "95 stele pe zi în ultimele zile",
-   "adoptare": "10 contributori, 695 fork-uri, are release"
+   "crestere": "115 stele pe zi în ultimele zile",
+   "adoptare": "10 contributori, 699 fork-uri, are release"
   },
   "groups": [
    "stele",
@@ -756,9 +756,9 @@
     "profiling",
     "regression-testing"
    ],
-   "stars": 8717,
-   "forks": 695,
-   "pushedAt": "2026-12-30T21:03:41Z",
+   "stars": 8737,
+   "forks": 699,
+   "pushedAt": "2026-12-31T12:32:42Z",
    "createdAt": "2026-11-21T14:40:27Z",
    "archived": false,
    "license": "Apache-2.0",
@@ -776,7 +776,7 @@
     "Claude Code"
    ]
   },
-  "rate": 95
+  "rate": 115
  },
  "kkkkhazix/agent-autoloop": {
   "repo": "KKKKhazix/agent-autoloop",
@@ -806,7 +806,7 @@
     "typescript",
     "workflow"
    ],
-   "stars": 7721,
+   "stars": 7725,
    "forks": 1391,
    "pushedAt": "2026-12-30T19:34:33Z",
    "createdAt": "2026-11-03T08:02:11Z",
@@ -826,7 +826,7 @@
     "Claude Code"
    ]
   },
-  "rate": 16
+  "rate": 20
  },
  "nexu-io/opengame": {
   "repo": "nexu-io/opengame",
@@ -834,7 +834,7 @@
   "firstSeen": "2026-12-29",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "80 stele pe zi în ultimele zile"
+   "crestere": "124 stele pe zi în ultimele zile"
   },
   "groups": [
    "stele"
@@ -865,9 +865,9 @@
     "wechat-minigame",
     "playable-ads"
    ],
-   "stars": 8204,
-   "forks": 1209,
-   "pushedAt": "2026-12-31T06:14:37Z",
+   "stars": 8248,
+   "forks": 1219,
+   "pushedAt": "2026-12-31T11:06:15Z",
    "createdAt": "2026-11-25T10:35:45Z",
    "archived": false,
    "license": "Apache-2.0",
@@ -881,7 +881,7 @@
     "Claude Code"
    ]
   },
-  "rate": 80
+  "rate": 124
  },
  "pierridotite/mobile-agent-testers": {
   "repo": "pierridotite/mobile-agent-testers",
@@ -889,8 +889,8 @@
   "firstSeen": "2026-12-29",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "64 stele pe zi în ultimele zile",
-   "adoptare": "10 contributori, 699 fork-uri, are release"
+   "crestere": "92 stele pe zi în ultimele zile",
+   "adoptare": "10 contributori, 700 fork-uri, are release"
   },
   "groups": [
    "stele",
@@ -922,8 +922,8 @@
     "test-automation",
     "ui-testing"
    ],
-   "stars": 5930,
-   "forks": 699,
+   "stars": 5958,
+   "forks": 700,
    "pushedAt": "2026-12-31T03:04:12Z",
    "createdAt": "2026-11-16T19:11:44Z",
    "archived": false,
@@ -942,7 +942,7 @@
     "Claude Code"
    ]
   },
-  "rate": 64
+  "rate": 92
  },
  "erkamyaman/rust-anything": {
   "repo": "erkamyaman/rust-anything",
@@ -950,8 +950,8 @@
   "firstSeen": "2026-12-29",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "100 stele pe zi în ultimele zile",
-   "adoptare": "10 contributori, 1597 fork-uri, are release"
+   "crestere": "135 stele pe zi în ultimele zile",
+   "adoptare": "10 contributori, 1599 fork-uri, are release"
   },
   "groups": [
    "stele",
@@ -983,9 +983,9 @@
     "typescript",
     "rea"
    ],
-   "stars": 18924,
-   "forks": 1597,
-   "pushedAt": "2026-12-30T22:43:05Z",
+   "stars": 18959,
+   "forks": 1599,
+   "pushedAt": "2026-12-31T11:54:11Z",
    "createdAt": "2026-11-16T12:10:36Z",
    "archived": false,
    "license": "MIT",
@@ -995,7 +995,7 @@
     "url": "https://github.com/erkamyaman/rust-anything/releases/tag/v6.5.0"
    },
    "branch": "main",
-   "head": "3973fdf8de9c1459597357bfa1805b41bfd1d8b3"
+   "head": "7b1be093ec9205b659b37b1fbd1ab4eaf44d9283"
   },
   "fit": {
    "score": 1,
@@ -1003,7 +1003,7 @@
     "Claude Code"
    ]
   },
-  "rate": 100
+  "rate": 135
  },
  "artemnovitckii/claude-animation-skills": {
   "repo": "artemnovitckii/claude-animation-skills",
@@ -1011,7 +1011,7 @@
   "firstSeen": "2026-12-29",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "127 stele pe zi în ultimele zile"
+   "crestere": "164 stele pe zi în ultimele zile"
   },
   "groups": [
    "stele"
@@ -1031,8 +1031,8 @@
     "motion-graphics",
     "voxel"
    ],
-   "stars": 4665,
-   "forks": 728,
+   "stars": 4702,
+   "forks": 740,
    "pushedAt": "2026-12-14T01:59:55Z",
    "createdAt": "2026-11-01T02:53:31Z",
    "archived": false,
@@ -1048,7 +1048,7 @@
     "Video"
    ]
   },
-  "rate": 127
+  "rate": 164
  },
  "xinatian/mroffice": {
   "repo": "XinaTian/MROffice",
@@ -1116,8 +1116,8 @@
   "firstSeen": "2026-12-29",
   "lastSeen": "2026-12-30",
   "signals": {
-   "adoptare": "10 contributori, 462 fork-uri, are release",
-   "npm": "5667 descărcări npm pe săptămână (unslop-anything)"
+   "adoptare": "10 contributori, 463 fork-uri, are release",
+   "npm": "5069 descărcări npm pe săptămână (unslop-anything)"
   },
   "groups": [
    "adoptare"
@@ -1148,9 +1148,9 @@
     "frontend",
     "rea"
    ],
-   "stars": 5433,
-   "forks": 462,
-   "pushedAt": "2026-12-31T04:37:32Z",
+   "stars": 5446,
+   "forks": 463,
+   "pushedAt": "2026-12-31T11:45:49Z",
    "createdAt": "2026-11-09T19:42:33Z",
    "archived": false,
    "license": "MIT",
@@ -1160,7 +1160,7 @@
     "url": "https://github.com/erkamyaman/unslop-anything/releases/tag/v4.1.0"
    },
    "branch": "main",
-   "head": "98f26f4b7fed5f30099eed9ab1cf284d8e83bf7a"
+   "head": "69e7774ea0eb5ad1a1bb5933ef766be50a9cc58e"
   },
   "fit": {
    "score": 1,
@@ -1168,7 +1168,7 @@
     "Claude Code"
    ]
   },
-  "rate": 27
+  "rate": 40
  },
  "diygod/pinky": {
   "repo": "DIYgod/pinky",
@@ -1176,7 +1176,7 @@
   "firstSeen": "2026-12-29",
   "lastSeen": "2026-12-30",
   "signals": {
-   "adoptare": "10 contributori, 415 fork-uri, are release"
+   "adoptare": "10 contributori, 417 fork-uri, are release"
   },
   "groups": [
    "adoptare"
@@ -1196,18 +1196,18 @@
     "phone-automation"
    ],
    "stars": 3734,
-   "forks": 415,
-   "pushedAt": "2026-12-31T02:37:17Z",
+   "forks": 417,
+   "pushedAt": "2026-12-31T10:48:53Z",
    "createdAt": "2026-11-06T16:53:14Z",
    "archived": false,
    "license": "Apache-2.0",
    "release": {
-    "tag": "v2026.1231.4",
-    "date": "2026-12-31T02:48:48Z",
-    "url": "https://github.com/DIYgod/pinky/releases/tag/v2026.1231.4"
+    "tag": "v2026.1231.6",
+    "date": "2026-12-31T11:02:00Z",
+    "url": "https://github.com/DIYgod/pinky/releases/tag/v2026.1231.6"
    },
    "branch": "main",
-   "head": "d2ac3f45a6f6783b392d98f0322cfefa6b2752bd"
+   "head": "453e13abae45e6d4c0d602debbb51dd310a50802"
   },
   "fit": {
    "score": 1,
@@ -1295,7 +1295,7 @@
     "claude-code",
     "codex"
    ],
-   "stars": 3936,
+   "stars": 3941,
    "forks": 482,
    "pushedAt": "2026-12-31T05:35:14Z",
    "createdAt": "2026-11-21T15:49:31Z",
@@ -1315,7 +1315,7 @@
     "Claude Code"
    ]
   },
-  "rate": 18
+  "rate": 23
  },
  "danielwh2/ply2d": {
   "repo": "danielwh2/ply2d",
@@ -1402,7 +1402,7 @@
     "system-architecture",
     "tech-stack"
    ],
-   "stars": 3421,
+   "stars": 3426,
    "forks": 192,
    "pushedAt": "2026-12-28T00:17:23Z",
    "createdAt": "2026-11-01T05:35:12Z",
@@ -1423,7 +1423,7 @@
     "Claude Code"
    ]
   },
-  "rate": 6
+  "rate": 11
  },
  "josssphzhou/poki": {
   "repo": "JosssphZhou/poki",
@@ -1431,7 +1431,7 @@
   "firstSeen": "2026-12-29",
   "lastSeen": "2026-12-30",
   "signals": {
-   "adoptare": "10 contributori, 417 fork-uri, are release"
+   "adoptare": "10 contributori, 419 fork-uri, are release"
   },
   "groups": [
    "adoptare"
@@ -1459,8 +1459,8 @@
     "swift",
     "voice-assistant"
    ],
-   "stars": 2970,
-   "forks": 417,
+   "stars": 2975,
+   "forks": 419,
    "pushedAt": "2026-12-31T03:40:11Z",
    "createdAt": "2026-11-05T15:04:31Z",
    "archived": false,
@@ -1479,7 +1479,7 @@
     "Claude Code"
    ]
   },
-  "rate": 5
+  "rate": 10
  },
  "liteloadercc/liteloadercc": {
   "repo": "LiteLoaderCC/LiteloaderCC",
@@ -1487,7 +1487,7 @@
   "firstSeen": "2026-12-29",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "200 stele pe zi în ultimele zile",
+   "crestere": "257 stele pe zi în ultimele zile",
    "hackernews": "41 puncte pe Hacker News: https://news.ycombinator.com/item?id=51081082"
   },
   "groups": [
@@ -1508,19 +1508,19 @@
     "network-security",
     "reverse-enginnering"
    ],
-   "stars": 3436,
-   "forks": 329,
-   "pushedAt": "2026-12-31T05:07:28Z",
+   "stars": 3493,
+   "forks": 331,
+   "pushedAt": "2026-12-31T12:43:04Z",
    "createdAt": "2026-12-23T04:35:10Z",
    "archived": false,
    "license": "Nestandard",
    "release": {
-    "tag": "v1.3.4",
-    "date": "2026-12-29T09:51:39Z",
-    "url": "https://github.com/LiteLoaderCC/LiteloaderCC/releases/tag/v1.3.4"
+    "tag": "v1.3.5",
+    "date": "2026-12-31T13:00:08Z",
+    "url": "https://github.com/LiteLoaderCC/LiteloaderCC/releases/tag/v1.3.5"
    },
    "branch": "main",
-   "head": "a7982da36ee9e328c996aa3221faa4fd1dc3d07a"
+   "head": "3432576132e10e64de8d522f652c962ff70e5059"
   },
   "fit": {
    "score": 1,
@@ -1528,7 +1528,7 @@
     "Claude Code"
    ]
   },
-  "rate": 200
+  "rate": 257
  },
  "erkamyaman/sleepytoken": {
   "repo": "erkamyaman/sleepytoken",
@@ -1561,9 +1561,9 @@
     "rust",
     "tokens"
    ],
-   "stars": 2995,
+   "stars": 3007,
    "forks": 276,
-   "pushedAt": "2026-12-30T20:21:13Z",
+   "pushedAt": "2026-12-31T11:53:56Z",
    "createdAt": "2026-12-08T11:07:44Z",
    "archived": false,
    "license": "MIT",
@@ -1573,7 +1573,7 @@
     "url": "https://github.com/erkamyaman/sleepytoken/releases/tag/v1.1.0"
    },
    "branch": "main",
-   "head": "1be5f80630decd5201a3d993c2db866706236ee3"
+   "head": "f8796579a1662b6c7c0b8130a9e023bd585a6119"
   },
   "fit": {
    "score": 1,
@@ -1581,7 +1581,7 @@
     "Claude Code"
    ]
   },
-  "rate": 26
+  "rate": 38
  },
  "voyager-so/vork": {
   "repo": "voyager-so/vork",
@@ -1647,9 +1647,9 @@
   "repo": "TiElixir/blender-anything",
   "id": 1499238862,
   "firstSeen": "2026-12-29",
-  "lastSeen": "2026-12-30",
+  "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "218 stele pe zi de la lansare (13 zile)"
+   "crestere": "58 stele pe zi în ultimele zile"
   },
   "groups": [
    "stele"
@@ -1666,8 +1666,8 @@
     "claude-code",
     "python"
    ],
-   "stars": 2829,
-   "forks": 241,
+   "stars": 2887,
+   "forks": 249,
    "pushedAt": "2026-12-26T17:43:15Z",
    "createdAt": "2026-12-16T12:56:18Z",
    "archived": false,
@@ -1682,17 +1682,19 @@
     "Claude Code"
    ]
   },
-  "rate": null
+  "rate": 58
  },
  "nexu-io/opentv": {
   "repo": "nexu-io/opentv",
   "id": 1496612577,
   "firstSeen": "2026-12-29",
-  "lastSeen": "2026-12-30",
+  "lastSeen": "2026-12-31",
   "signals": {
-   "adoptare": "10 contributori, 609 fork-uri, are release"
+   "crestere": "67 stele pe zi în ultimele zile",
+   "adoptare": "10 contributori, 611 fork-uri, are release"
   },
   "groups": [
+   "stele",
    "adoptare"
   ],
   "meta": {
@@ -1721,19 +1723,19 @@
     "deepseek-harness",
     "dsh-plugin"
    ],
-   "stars": 2942,
-   "forks": 609,
-   "pushedAt": "2026-12-31T06:18:40Z",
+   "stars": 2964,
+   "forks": 611,
+   "pushedAt": "2026-12-31T12:53:00Z",
    "createdAt": "2026-12-14T16:35:31Z",
    "archived": false,
    "license": "Apache-2.0",
    "release": {
-    "tag": "v0.1.16",
-    "date": "2026-12-29T05:55:04Z",
-    "url": "https://github.com/nexu-io/opentv/releases/tag/v0.1.16"
+    "tag": "v0.1.17",
+    "date": "2026-12-31T12:12:34Z",
+    "url": "https://github.com/nexu-io/opentv/releases/tag/v0.1.17"
    },
    "branch": "main",
-   "head": "2d8cbf820b30e60316564fb3157894cf80376807"
+   "head": "3a38cbc0a72ed8cc278f520ad753a0701667182d"
   },
   "fit": {
    "score": 2,
@@ -1742,7 +1744,7 @@
     "Video"
    ]
   },
-  "rate": 45
+  "rate": 67
  },
  "andrew-babo/muse4ai": {
   "repo": "andrew-babo/muse4ai",
@@ -1805,7 +1807,7 @@
   "firstSeen": "2026-12-29",
   "lastSeen": "2026-12-30",
   "signals": {
-   "adoptare": "10 contributori, 553 fork-uri, are release"
+   "adoptare": "10 contributori, 554 fork-uri, are release"
   },
   "groups": [
    "adoptare"
@@ -1836,9 +1838,9 @@
     "team-chat",
     "grok-bot-alternative"
    ],
-   "stars": 2529,
-   "forks": 553,
-   "pushedAt": "2026-12-31T06:21:26Z",
+   "stars": 2530,
+   "forks": 554,
+   "pushedAt": "2026-12-31T12:59:06Z",
    "createdAt": "2026-11-09T00:50:28Z",
    "archived": false,
    "license": "AGPL-3.0",
@@ -1848,7 +1850,7 @@
     "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/v0.1.44"
    },
    "branch": "main",
-   "head": "1de5ac8d558a51f81b234a243f1e63247363c97d"
+   "head": "4b2cfe56e330babed0bcbed7184cb0da11f268fc"
   },
   "fit": {
    "score": 1,
@@ -1856,7 +1858,7 @@
     "Claude Code"
    ]
   },
-  "rate": 6
+  "rate": 7
  },
  "kubai087/kubai-icons": {
   "repo": "kubai087/kubai-icons",
@@ -1894,19 +1896,19 @@
     "svelte",
     "swiftui"
    ],
-   "stars": 2511,
+   "stars": 2518,
    "forks": 123,
-   "pushedAt": "2026-12-30T13:21:33Z",
+   "pushedAt": "2026-12-31T12:43:39Z",
    "createdAt": "2026-11-03T09:52:39Z",
    "archived": false,
    "license": "Nestandard",
    "release": {
-    "tag": "kubai-icons-static@0.40.0",
-    "date": "2026-12-30T12:59:11Z",
-    "url": "https://github.com/kubai087/kubai-icons/releases/tag/kubai-icons-static%400.40.0"
+    "tag": "kubai-icons-react@0.41.0",
+    "date": "2026-12-31T08:49:46Z",
+    "url": "https://github.com/kubai087/kubai-icons/releases/tag/kubai-icons-react%400.41.0"
    },
    "branch": "master",
-   "head": "71ff7170364d150e7024962a090f235513341748"
+   "head": "51c8b86cf7b645d74d5e8b3646aa3cb615b831b1"
   },
   "fit": {
    "score": 2,
@@ -1915,7 +1917,7 @@
     "Aplicații web"
    ]
   },
-  "rate": 17
+  "rate": 24
  },
  "openartifactsai/open-artifacts": {
   "repo": "openartifactsai/open-artifacts",
@@ -1923,7 +1925,7 @@
   "firstSeen": "2026-12-29",
   "lastSeen": "2026-12-30",
   "signals": {
-   "adoptare": "10 contributori, 195 fork-uri, are release"
+   "adoptare": "10 contributori, 196 fork-uri, are release"
   },
   "groups": [
    "adoptare"
@@ -1950,19 +1952,19 @@
     "dsh-plugin",
     "dsh-plugins"
    ],
-   "stars": 2364,
-   "forks": 195,
-   "pushedAt": "2026-12-31T06:19:26Z",
+   "stars": 2368,
+   "forks": 196,
+   "pushedAt": "2026-12-31T09:49:19Z",
    "createdAt": "2026-11-17T02:25:25Z",
    "archived": false,
    "license": "Apache-2.0",
    "release": {
-    "tag": "v0.42.0",
-    "date": "2026-12-30T21:31:43Z",
-    "url": "https://github.com/openartifactsai/open-artifacts/releases/tag/v0.42.0"
+    "tag": "v0.43.2",
+    "date": "2026-12-31T09:24:52Z",
+    "url": "https://github.com/openartifactsai/open-artifacts/releases/tag/v0.43.2"
    },
    "branch": "main",
-   "head": "548cfe4efbb77b6f4f9dec1ff6912114ecdc86ec"
+   "head": "5ba89d8323d0384486a51bcc10db1aff9c2971fb"
   },
   "fit": {
    "score": 3,
@@ -1971,7 +1973,7 @@
     "Claude Code"
    ]
   },
-  "rate": 26
+  "rate": 30
  },
  "fournarin/claymation": {
   "repo": "fournarin/claymation",
@@ -1979,9 +1981,10 @@
   "firstSeen": "2026-12-29",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "162 stele pe zi în ultimele zile",
-   "hackernews": "960 puncte pe Hacker News: https://news.ycombinator.com/item?id=51090336",
-   "adoptare": "10 contributori, 145 fork-uri, are release"
+   "crestere": "188 stele pe zi în ultimele zile",
+   "hackernews": "962 puncte pe Hacker News: https://news.ycombinator.com/item?id=51090336",
+   "adoptare": "10 contributori, 151 fork-uri, are release",
+   "npm": "6581 descărcări npm pe săptămână (claymation)"
   },
   "groups": [
    "stele",
@@ -2004,9 +2007,9 @@
     "threejs",
     "webgl"
    ],
-   "stars": 2142,
-   "forks": 145,
-   "pushedAt": "2026-12-31T06:17:16Z",
+   "stars": 2168,
+   "forks": 151,
+   "pushedAt": "2026-12-31T13:00:33Z",
    "createdAt": "2026-12-11T07:48:09Z",
    "archived": false,
    "license": "MIT",
@@ -2016,7 +2019,7 @@
     "url": "https://github.com/fournarin/claymation/releases/tag/v1.7.0"
    },
    "branch": "main",
-   "head": "c531a35b4f980862cfa6e9a966be137ac3ba1a1f"
+   "head": "5ea3ce982b096e87d7cb51b456a86edffe9eece2"
   },
   "fit": {
    "score": 1,
@@ -2024,7 +2027,7 @@
     "Claude Code"
    ]
   },
-  "rate": 162
+  "rate": 188
  },
  "o2eg/prompt-and-agent-engineering": {
   "repo": "O2eg/prompt-and-agent-engineering",
@@ -2275,11 +2278,13 @@
   "repo": "fahniazz/shorts-studio-skills",
   "id": 1462467008,
   "firstSeen": "2026-12-29",
-  "lastSeen": "2026-12-29",
+  "lastSeen": "2026-12-31",
   "signals": {
-   "adoptare": "8 contributori, 182 fork-uri, are release"
+   "crestere": "69 stele pe zi în ultimele zile",
+   "adoptare": "8 contributori, 185 fork-uri, are release"
   },
   "groups": [
+   "stele",
    "adoptare"
   ],
   "meta": {
@@ -2297,8 +2302,8 @@
     "codex",
     "gemini-cli"
    ],
-   "stars": 1335,
-   "forks": 182,
+   "stars": 1356,
+   "forks": 185,
    "pushedAt": "2026-12-22T04:40:22Z",
    "createdAt": "2026-11-18T07:33:11Z",
    "archived": false,
@@ -2318,7 +2323,7 @@
     "Video"
    ]
   },
-  "rate": 48
+  "rate": 69
  },
  "farrashaykar/not-just-x": {
   "repo": "farrashaykar/not-just-x",
@@ -2381,7 +2386,7 @@
   "firstSeen": "2026-12-29",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "211 stele pe zi în ultimele zile"
+   "crestere": "252 stele pe zi în ultimele zile"
   },
   "groups": [
    "stele"
@@ -2407,8 +2412,8 @@
     "python",
     "model-context-protocol"
    ],
-   "stars": 14674,
-   "forks": 1022,
+   "stars": 14715,
+   "forks": 1026,
    "pushedAt": "2026-12-30T11:57:13Z",
    "createdAt": "2026-11-26T17:53:07Z",
    "archived": false,
@@ -2423,7 +2428,7 @@
     "Claude Code"
    ]
   },
-  "rate": 211
+  "rate": 252
  },
  "mirabase/mirabase": {
   "repo": "mirabase/mirabase",
@@ -2431,7 +2436,7 @@
   "firstSeen": "2026-12-29",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "56 stele pe zi în ultimele zile",
+   "crestere": "81 stele pe zi în ultimele zile",
    "adoptare": "10 contributori, 153 fork-uri, are release"
   },
   "groups": [
@@ -2464,9 +2469,9 @@
     "context-database",
     "memory-management"
    ],
-   "stars": 2161,
+   "stars": 2186,
    "forks": 153,
-   "pushedAt": "2026-12-31T06:17:30Z",
+   "pushedAt": "2026-12-31T11:57:01Z",
    "createdAt": "2026-12-07T09:34:39Z",
    "archived": false,
    "license": "Apache-2.0",
@@ -2476,7 +2481,7 @@
     "url": "https://github.com/mirabase/mirabase/releases/tag/v0.12.0"
    },
    "branch": "main",
-   "head": "5cdf53b6560800b6a32835b221ac25d4486c367e"
+   "head": "3804d9bfc13f406c5998dc1dfb2c1b4e67b64e1e"
   },
   "fit": {
    "score": 1,
@@ -2484,7 +2489,7 @@
     "Claude Code"
    ]
   },
-  "rate": 56
+  "rate": 81
  },
  "ink-q/agy-fast": {
   "repo": "INK-Q/agy-fast",
@@ -2523,7 +2528,7 @@
     "mcp-plugin",
     "model-context-protocol"
    ],
-   "stars": 6634,
+   "stars": 6644,
    "forks": 336,
    "pushedAt": "2026-12-26T14:36:11Z",
    "createdAt": "2026-11-19T04:58:46Z",
@@ -2543,7 +2548,7 @@
     "Claude Code"
    ]
   },
-  "rate": 36
+  "rate": 46
  },
  "rustyardorg/rustyard": {
   "repo": "rustyardorg/rustyard",
@@ -2551,8 +2556,8 @@
   "firstSeen": "2026-12-29",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "84 stele pe zi în ultimele zile",
-   "adoptare": "10 contributori, 200 fork-uri, are release"
+   "crestere": "103 stele pe zi în ultimele zile",
+   "adoptare": "10 contributori, 202 fork-uri, are release"
   },
   "groups": [
    "stele",
@@ -2584,9 +2589,9 @@
     "rest-api",
     "rust-alternatives"
    ],
-   "stars": 2107,
-   "forks": 200,
-   "pushedAt": "2026-12-31T05:32:29Z",
+   "stars": 2126,
+   "forks": 202,
+   "pushedAt": "2026-12-31T12:57:30Z",
    "createdAt": "2026-12-14T13:17:13Z",
    "archived": false,
    "license": "MIT",
@@ -2596,7 +2601,7 @@
     "url": "https://github.com/rustyardorg/rustyard/releases/tag/v0.58.0"
    },
    "branch": "main",
-   "head": "77ed9afe1798bf04298debe4b996b62cedd85a27"
+   "head": "7b2b04138499996e63a0fd1074c079d1e0724bb5"
   },
   "fit": {
    "score": 1,
@@ -2604,7 +2609,7 @@
     "Claude Code"
    ]
   },
-  "rate": 84
+  "rate": 103
  },
  "kriswuli006/k-graph-saas": {
   "repo": "KrisWuli006/k-graph-saas",
@@ -2685,7 +2690,7 @@
     "multimodal",
     "pretraining"
    ],
-   "stars": 1842,
+   "stars": 1844,
    "forks": 481,
    "pushedAt": "2026-12-28T17:55:13Z",
    "createdAt": "2026-12-19T21:14:14Z",
@@ -2705,7 +2710,7 @@
     "Claude Code"
    ]
   },
-  "rate": 2
+  "rate": 4
  },
  "el4cteo/rust-blender-mcp": {
   "repo": "EL4CTEO/rust-blender-mcp",
@@ -2713,7 +2718,7 @@
   "firstSeen": "2026-12-29",
   "lastSeen": "2026-12-30",
   "signals": {
-   "adoptare": "9 contributori, 142 fork-uri, are release"
+   "adoptare": "9 contributori, 143 fork-uri, are release"
   },
   "groups": [
    "adoptare"
@@ -2739,8 +2744,8 @@
     "rendering",
     "rust"
    ],
-   "stars": 1851,
-   "forks": 142,
+   "stars": 1855,
+   "forks": 143,
    "pushedAt": "2026-12-23T00:39:37Z",
    "createdAt": "2026-12-03T19:33:16Z",
    "archived": false,
@@ -2759,7 +2764,7 @@
     "Claude Code"
    ]
   },
-  "rate": 16
+  "rate": 20
  },
  "web-casa/divemakeup": {
   "repo": "web-casa/divemakeup",
@@ -2798,8 +2803,8 @@
     "voice-control",
     "linux"
    ],
-   "stars": 1609,
-   "forks": 124,
+   "stars": 1611,
+   "forks": 125,
    "pushedAt": "2026-12-31T04:45:01Z",
    "createdAt": "2026-12-17T04:27:51Z",
    "archived": false,
@@ -2818,17 +2823,19 @@
     "Claude Code"
    ]
   },
-  "rate": 8
+  "rate": 10
  },
  "aglose/apksim": {
   "repo": "aglose/apksim",
   "id": 1444330305,
   "firstSeen": "2026-12-29",
-  "lastSeen": "2026-12-29",
+  "lastSeen": "2026-12-31",
   "signals": {
+   "crestere": "50 stele pe zi în ultimele zile",
    "adoptare": "10 contributori, 143 fork-uri, are release"
   },
   "groups": [
+   "stele",
    "adoptare"
   ],
   "meta": {
@@ -2852,9 +2859,9 @@
     "robolectric",
     "screenshot-testing"
    ],
-   "stars": 1652,
+   "stars": 1672,
    "forks": 143,
-   "pushedAt": "2026-12-31T05:49:13Z",
+   "pushedAt": "2026-12-31T12:43:43Z",
    "createdAt": "2026-11-03T13:30:07Z",
    "archived": false,
    "license": "Apache-2.0",
@@ -2864,7 +2871,7 @@
     "url": "https://github.com/aglose/apksim/releases/tag/v0.111.0"
    },
    "branch": "main",
-   "head": "ff7e86e70e7c8d7717947d6eec7b8f55624df104"
+   "head": "edc5c308c4bbeec1afaca4ac46c350fe6413bdfc"
   },
   "fit": {
    "score": 1,
@@ -2872,7 +2879,7 @@
     "Claude Code"
    ]
   },
-  "rate": 30
+  "rate": 50
  },
  "21stware/bowel": {
   "repo": "21stware/bowel",
@@ -2911,9 +2918,9 @@
     "vless",
     "vpn"
    ],
-   "stars": 1782,
+   "stars": 1797,
    "forks": 122,
-   "pushedAt": "2026-12-31T03:48:29Z",
+   "pushedAt": "2026-12-31T12:54:46Z",
    "createdAt": "2026-11-07T17:45:52Z",
    "archived": false,
    "license": "Nestandard",
@@ -2923,7 +2930,7 @@
     "url": "https://github.com/21stware/bowel/releases/tag/v0.6.0"
    },
    "branch": "main",
-   "head": "1c3f260f84251a8f99dc029bd620e89425a00a4b"
+   "head": "d9894413e93998426840e109fa65476ede3deb5a"
   },
   "fit": {
    "score": 1,
@@ -2931,7 +2938,7 @@
     "Claude Code"
    ]
   },
-  "rate": 7
+  "rate": 22
  },
  "chen9965/shift": {
   "repo": "chen9965/shift",
@@ -2987,8 +2994,8 @@
   "firstSeen": "2026-12-29",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "61 stele pe zi în ultimele zile",
-   "adoptare": "6 contributori, 110 fork-uri, are release"
+   "crestere": "83 stele pe zi în ultimele zile",
+   "adoptare": "6 contributori, 111 fork-uri, are release"
   },
   "groups": [
    "stele",
@@ -3020,9 +3027,9 @@
     "ocr",
     "pdf-reader"
    ],
-   "stars": 1509,
-   "forks": 110,
-   "pushedAt": "2026-12-31T03:43:51Z",
+   "stars": 1531,
+   "forks": 111,
+   "pushedAt": "2026-12-31T11:36:57Z",
    "createdAt": "2026-12-09T19:52:19Z",
    "archived": false,
    "license": "MIT",
@@ -3032,7 +3039,7 @@
     "url": "https://github.com/TargetZero1/paperbat/releases/tag/v1.1.7"
    },
    "branch": "main",
-   "head": "2d7c845024dbb2d85d60e318400ca23fb3a49855"
+   "head": "ddd3852482d915978c5753ab3e421f158a76a77f"
   },
   "fit": {
    "score": 1,
@@ -3040,7 +3047,7 @@
     "Claude Code"
    ]
   },
-  "rate": 61
+  "rate": 83
  },
  "hridaya423/kelvin": {
   "repo": "hridaya423/kelvin",
@@ -3048,8 +3055,8 @@
   "firstSeen": "2026-12-29",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "293 stele pe zi în ultimele zile",
-   "adoptare": "10 contributori, 163 fork-uri, are release"
+   "crestere": "355 stele pe zi în ultimele zile",
+   "adoptare": "10 contributori, 167 fork-uri, are release"
   },
   "groups": [
    "stele",
@@ -3073,9 +3080,9 @@
     "mcp-server",
     "autorouter"
    ],
-   "stars": 1589,
-   "forks": 163,
-   "pushedAt": "2026-12-30T23:20:57Z",
+   "stars": 1651,
+   "forks": 167,
+   "pushedAt": "2026-12-31T12:58:57Z",
    "createdAt": "2026-12-03T19:02:01Z",
    "archived": false,
    "license": "GPL-3.0",
@@ -3085,7 +3092,7 @@
     "url": "https://github.com/hridaya423/kelvin/releases/tag/v0.3.4"
    },
    "branch": "main",
-   "head": "5baeb1454bc4602bd87f38f57aac2f9b9424b21d"
+   "head": "9fc6a5817740f0114d347701526005f4d3d0927e"
   },
   "fit": {
    "score": 1,
@@ -3093,7 +3100,7 @@
     "Claude Code"
    ]
   },
-  "rate": 293
+  "rate": 355
  },
  "chanke17/kurocat": {
   "repo": "chanke17/KuroCat",
@@ -3132,7 +3139,7 @@
     "mcp-server",
     "open-source"
    ],
-   "stars": 1241,
+   "stars": 1243,
    "forks": 145,
    "pushedAt": "2026-12-31T02:21:33Z",
    "createdAt": "2026-11-23T01:06:18Z",
@@ -3152,7 +3159,7 @@
     "Claude Code"
    ]
   },
-  "rate": -1
+  "rate": 1
  },
  "andrew-babo/gflow4ai": {
   "repo": "andrew-babo/gflow4ai",
@@ -3211,7 +3218,7 @@
   "firstSeen": "2026-12-29",
   "lastSeen": "2026-12-30",
   "signals": {
-   "adoptare": "10 contributori, 184 fork-uri, are release"
+   "adoptare": "10 contributori, 185 fork-uri, are release"
   },
   "groups": [
    "adoptare"
@@ -3242,9 +3249,9 @@
     "text-to-cad",
     "deepseek"
    ],
-   "stars": 1211,
-   "forks": 184,
-   "pushedAt": "2026-12-31T06:18:07Z",
+   "stars": 1216,
+   "forks": 185,
+   "pushedAt": "2026-12-31T13:02:49Z",
    "createdAt": "2026-12-09T00:13:59Z",
    "archived": false,
    "license": "AGPL-3.0",
@@ -3262,7 +3269,7 @@
     "Claude Code"
    ]
   },
-  "rate": 18
+  "rate": 23
  },
  "clipy-recorder/codex-screen-recorder": {
   "repo": "clipy-recorder/codex-screen-recorder",
@@ -3352,9 +3359,9 @@
     "streamable-http",
     "tsnet"
    ],
-   "stars": 1194,
+   "stars": 1199,
    "forks": 181,
-   "pushedAt": "2026-12-31T01:49:14Z",
+   "pushedAt": "2026-12-31T12:58:38Z",
    "createdAt": "2026-12-10T03:10:12Z",
    "archived": false,
    "license": "MIT",
@@ -3364,7 +3371,7 @@
     "url": "https://github.com/HyunSeob/droidpod/releases/tag/v1.3.1"
    },
    "branch": "main",
-   "head": "d351fb6ed80c03eb1e4aa9aacfe2dac84e9d7397"
+   "head": "6ca5914239f3f0ef2bae6cf562e97eeeba24633d"
   },
   "fit": {
    "score": 1,
@@ -3372,7 +3379,7 @@
     "Claude Code"
    ]
   },
-  "rate": 42
+  "rate": 47
  },
  "erkamyaman/safe-anything": {
   "repo": "erkamyaman/safe-anything",
@@ -3413,7 +3420,7 @@
    ],
    "stars": 1408,
    "forks": 193,
-   "pushedAt": "2026-12-30T20:21:57Z",
+   "pushedAt": "2026-12-31T11:53:58Z",
    "createdAt": "2026-11-22T16:44:10Z",
    "archived": false,
    "license": "MIT",
@@ -3423,7 +3430,7 @@
     "url": "https://github.com/erkamyaman/safe-anything/releases/tag/v1.2.1"
    },
    "branch": "main",
-   "head": "dc6a6a6698581757c47475b0fb106aba8041dbfe"
+   "head": "cb743823d7b342d0b127ae38bdf641b5b387eecf"
   },
   "fit": {
    "score": 1,
@@ -3439,7 +3446,7 @@
   "firstSeen": "2026-12-29",
   "lastSeen": "2026-12-30",
   "signals": {
-   "adoptare": "9 contributori, 179 fork-uri, are release"
+   "adoptare": "10 contributori, 180 fork-uri, are release"
   },
   "groups": [
    "adoptare"
@@ -3461,19 +3468,19 @@
     "swift",
     "geminidock"
    ],
-   "stars": 1492,
-   "forks": 179,
-   "pushedAt": "2026-12-22T14:17:25Z",
+   "stars": 1500,
+   "forks": 180,
+   "pushedAt": "2026-12-31T08:32:08Z",
    "createdAt": "2026-12-12T03:51:51Z",
    "archived": false,
    "license": "MIT",
    "release": {
-    "tag": "v1.4.5",
-    "date": "2026-12-22T14:17:27Z",
-    "url": "https://github.com/hejingzhouai/geminidock/releases/tag/v1.4.5"
+    "tag": "v1.5.0",
+    "date": "2026-12-31T08:32:11Z",
+    "url": "https://github.com/hejingzhouai/geminidock/releases/tag/v1.5.0"
    },
    "branch": "main",
-   "head": "e0f7c71e9387062ebeb22c651f088eb21c1ef572"
+   "head": "e329fefee5fed3c0fc23f3d3f932a5288227306f"
   },
   "fit": {
    "score": 1,
@@ -3481,7 +3488,7 @@
     "Claude Code"
    ]
   },
-  "rate": 28
+  "rate": 36
  },
  "alexeyw/lot-map": {
   "repo": "alexeyw/lot-map",
@@ -3509,7 +3516,7 @@
     "typescript",
     "visualization"
    ],
-   "stars": 1321,
+   "stars": 1322,
    "forks": 139,
    "pushedAt": "2026-12-29T03:59:16Z",
    "createdAt": "2026-11-09T19:13:52Z",
@@ -3529,7 +3536,7 @@
     "Claude Code"
    ]
   },
-  "rate": 1
+  "rate": 2
  },
  "xzx34/paperdraw": {
   "repo": "xzx34/PaperDraw",
@@ -3595,7 +3602,7 @@
     "vscode",
     "vscode-extension"
    ],
-   "stars": 1241,
+   "stars": 1239,
    "forks": 52,
    "pushedAt": "2026-12-29T18:19:31Z",
    "createdAt": "2026-12-07T18:09:18Z",
@@ -3615,7 +3622,7 @@
     "Claude Code"
    ]
   },
-  "rate": -2
+  "rate": -4
  },
  "jaksenc/icon-design": {
   "repo": "Jaksenc/icon-design",
@@ -3805,7 +3812,7 @@
     "sandbox",
     "self-hosted"
    ],
-   "stars": 1079,
+   "stars": 1080,
    "forks": 161,
    "pushedAt": "2026-12-29T12:11:49Z",
    "createdAt": "2026-11-21T06:54:24Z",
@@ -3825,7 +3832,7 @@
     "Claude Code"
    ]
   },
-  "rate": 2
+  "rate": 3
  },
  "agentlylabs/openfactory": {
   "repo": "AgentlyLabs/OpenFactory",
@@ -3833,8 +3840,9 @@
   "firstSeen": "2026-12-29",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "138 stele pe zi în ultimele zile",
-   "adoptare": "5 contributori, 188 fork-uri, are release"
+   "crestere": "189 stele pe zi în ultimele zile",
+   "adoptare": "5 contributori, 193 fork-uri, are release",
+   "npm": "5677 descărcări npm pe săptămână (@agentlylabs/openfactory)"
   },
   "groups": [
    "stele",
@@ -3851,19 +3859,19 @@
     "coding-agents",
     "software-factory"
    ],
-   "stars": 1387,
-   "forks": 188,
-   "pushedAt": "2026-12-31T06:20:33Z",
+   "stars": 1438,
+   "forks": 193,
+   "pushedAt": "2026-12-31T07:22:09Z",
    "createdAt": "2026-12-24T15:28:49Z",
    "archived": false,
    "license": "MIT",
    "release": {
-    "tag": "v1.32.0",
-    "date": "2026-12-30T23:41:55Z",
-    "url": "https://github.com/AgentlyLabs/OpenFactory/releases/tag/v1.32.0"
+    "tag": "v1.33.0",
+    "date": "2026-12-31T07:28:04Z",
+    "url": "https://github.com/AgentlyLabs/OpenFactory/releases/tag/v1.33.0"
    },
    "branch": "main",
-   "head": "1200ce1b8c1e6fe3bf1c972340d399bae9c77917"
+   "head": "b095c071853f9243e12522aeea59c9319e8de96d"
   },
   "fit": {
    "score": 1,
@@ -3871,7 +3879,7 @@
     "Claude Code"
    ]
   },
-  "rate": 138
+  "rate": 189
  },
  "papapitufo/atlas": {
   "repo": "papapitufo/atlas",
@@ -3896,7 +3904,7 @@
     "git-history",
     "visualization"
    ],
-   "stars": 1032,
+   "stars": 1036,
    "forks": 82,
    "pushedAt": "2026-12-29T17:21:15Z",
    "createdAt": "2026-12-07T16:42:54Z",
@@ -3916,7 +3924,7 @@
     "Claude Code"
    ]
   },
-  "rate": 6
+  "rate": 10
  },
  "xikhar/papercraft": {
   "repo": "xikhar/papercraft",
@@ -3924,7 +3932,7 @@
   "firstSeen": "2026-12-29",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "58 stele pe zi în ultimele zile"
+   "crestere": "75 stele pe zi în ultimele zile"
   },
   "groups": [
    "stele"
@@ -3934,8 +3942,8 @@
    "repo": "xikhar/papercraft",
    "description": "Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style",
    "topics": [],
-   "stars": 5611,
-   "forks": 553,
+   "stars": 5628,
+   "forks": 556,
    "pushedAt": "2026-12-20T03:04:57Z",
    "createdAt": "2026-11-21T00:29:56Z",
    "archived": false,
@@ -3950,15 +3958,15 @@
     "Claude Code"
    ]
   },
-  "rate": 58
+  "rate": 75
  },
  "xikhar/pixelcore": {
   "repo": "xikhar/pixelcore",
   "id": 1482853152,
   "firstSeen": "2026-12-29",
-  "lastSeen": "2026-12-30",
+  "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "159 stele pe zi de la lansare (25 zile)"
+   "crestere": "51 stele pe zi în ultimele zile"
   },
   "groups": [
    "stele"
@@ -3968,8 +3976,8 @@
    "repo": "xikhar/pixelcore",
    "description": "An Agent Skill for making pixel art games and animations",
    "topics": [],
-   "stars": 3982,
-   "forks": 311,
+   "stars": 4033,
+   "forks": 322,
    "pushedAt": "2026-12-27T01:39:36Z",
    "createdAt": "2026-12-04T00:52:37Z",
    "archived": false,
@@ -3988,7 +3996,7 @@
     "Claude Code"
    ]
   },
-  "rate": null
+  "rate": 51
  },
  "cayden970207/nb3-pixel-craft": {
   "repo": "cayden970207/nb3-pixel-craft",
@@ -3996,7 +4004,7 @@
   "firstSeen": "2026-12-29",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "50 stele pe zi în ultimele zile"
+   "crestere": "64 stele pe zi în ultimele zile"
   },
   "groups": [
    "stele"
@@ -4017,15 +4025,15 @@
     "sprite-sheet",
     "top-down"
    ],
-   "stars": 2278,
-   "forks": 265,
-   "pushedAt": "2026-12-30T09:17:44Z",
+   "stars": 2292,
+   "forks": 267,
+   "pushedAt": "2026-12-31T09:04:15Z",
    "createdAt": "2026-12-13T03:00:55Z",
    "archived": false,
    "license": "Nestandard",
    "release": null,
    "branch": "main",
-   "head": "532beffb69c577d1834813aa3d137dec07f5605c"
+   "head": "4ae0476b79b68126e8e5e746e155e44ca520f727"
   },
   "fit": {
    "score": 1,
@@ -4033,7 +4041,7 @@
     "Claude Code"
    ]
   },
-  "rate": 50
+  "rate": 64
  },
  "mikutyan4/p-accept": {
   "repo": "mikutyan4/P-Accept",
@@ -4143,7 +4151,7 @@
   "firstSeen": "2026-12-29",
   "lastSeen": "2026-12-29",
   "signals": {
-   "adoptare": "8 contributori, 89 fork-uri, are release"
+   "adoptare": "8 contributori, 90 fork-uri, are release"
   },
   "groups": [
    "adoptare"
@@ -4161,9 +4169,9 @@
     "video",
     "webcodecs"
    ],
-   "stars": 838,
-   "forks": 89,
-   "pushedAt": "2026-12-27T17:17:23Z",
+   "stars": 840,
+   "forks": 90,
+   "pushedAt": "2026-12-31T12:18:33Z",
    "createdAt": "2026-11-16T13:45:47Z",
    "archived": false,
    "license": "Apache-2.0",
@@ -4173,7 +4181,7 @@
     "url": "https://github.com/staryone/motlab/releases/tag/v1.1.0"
    },
    "branch": "main",
-   "head": "6e1c55447983fa5e28b507ad3a221f005b8ed493"
+   "head": "1886341dcbfcba79bd84f4cedb8fc1d597434c40"
   },
   "fit": {
    "score": 2,
@@ -4182,7 +4190,7 @@
     "Video"
    ]
   },
-  "rate": 1
+  "rate": 3
  },
  "gogoymh/auto-ontology-mcp": {
   "repo": "gogoymh/auto-ontology-mcp",
@@ -4239,7 +4247,7 @@
   "firstSeen": "2026-12-29",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "498 stele pe zi în ultimele zile",
+   "crestere": "664 stele pe zi în ultimele zile",
    "trending": "în GitHub Trending"
   },
   "groups": [
@@ -4257,8 +4265,8 @@
     "motion-design",
     "remotion"
    ],
-   "stars": 16526,
-   "forks": 1063,
+   "stars": 16692,
+   "forks": 1076,
    "pushedAt": "2026-12-26T18:28:23Z",
    "createdAt": "2026-09-28T22:57:22Z",
    "archived": false,
@@ -4278,7 +4286,7 @@
     "Video"
    ]
   },
-  "rate": 498
+  "rate": 664
  },
  "nvidia/noca": {
   "repo": "NVIDIA/NOCA",
@@ -4286,9 +4294,9 @@
   "firstSeen": "2026-12-29",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "329 stele pe zi în ultimele zile",
+   "crestere": "429 stele pe zi în ultimele zile",
    "trending": "în GitHub Trending",
-   "adoptare": "6 contributori, 1370 fork-uri, are release"
+   "adoptare": "6 contributori, 1383 fork-uri, are release"
   },
   "groups": [
    "stele",
@@ -4299,9 +4307,9 @@
    "repo": "NVIDIA/NOCA",
    "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
    "topics": [],
-   "stars": 15052,
-   "forks": 1370,
-   "pushedAt": "2026-12-31T02:30:06Z",
+   "stars": 15152,
+   "forks": 1383,
+   "pushedAt": "2026-12-31T08:32:13Z",
    "createdAt": "2026-07-21T22:04:12Z",
    "archived": false,
    "license": "Apache-2.0",
@@ -4317,7 +4325,7 @@
    "score": 0,
    "areas": []
   },
-  "rate": 329
+  "rate": 429
  },
  "lexuge/robotic": {
   "repo": "LEXUGE/robotic",
@@ -4399,8 +4407,8 @@
    "repo": "openai/math",
    "description": "",
    "topics": [],
-   "stars": 22395,
-   "forks": 2367,
+   "stars": 22404,
+   "forks": 2368,
    "pushedAt": "2026-12-27T07:10:02Z",
    "createdAt": "2026-10-06T21:47:02Z",
    "archived": false,
@@ -4413,7 +4421,7 @@
    "score": 0,
    "areas": []
   },
-  "rate": 17
+  "rate": 26
  },
  "v3sr/chonk.cpp": {
   "repo": "V3sr/chonk.cpp",
@@ -4444,7 +4452,7 @@
     "ling-3-3-flash",
     "nvme-offload"
    ],
-   "stars": 394,
+   "stars": 395,
    "forks": 36,
    "pushedAt": "2026-12-30T07:12:32Z",
    "createdAt": "2026-12-18T10:16:36Z",
@@ -4462,7 +4470,7 @@
    "score": 0,
    "areas": []
   },
-  "rate": 4
+  "rate": 5
  },
  "erfanzar/inferrax": {
   "repo": "erfanzar/inferrax",
@@ -4492,7 +4500,7 @@
     "safetensors",
     "speculative-decoding"
    ],
-   "stars": 1141,
+   "stars": 1149,
    "forks": 97,
    "pushedAt": "2026-12-29T16:23:38Z",
    "createdAt": "2026-12-22T23:17:36Z",
@@ -4510,7 +4518,7 @@
    "score": 0,
    "areas": []
   },
-  "rate": 23
+  "rate": 31
  },
  "cybertofue/superintelligence-1": {
   "repo": "CyberTofue/Superintelligence-1",
@@ -4537,8 +4545,8 @@
     "pytorch",
     "reasoning"
    ],
-   "stars": 433,
-   "forks": 38,
+   "stars": 436,
+   "forks": 39,
    "pushedAt": "2026-12-30T13:25:37Z",
    "createdAt": "2026-12-22T21:48:18Z",
    "archived": false,
@@ -4555,7 +4563,7 @@
    "score": 0,
    "areas": []
   },
-  "rate": 10
+  "rate": 13
  },
  "gradiated/grad": {
   "repo": "Gradiated/grad",
@@ -4584,9 +4592,9 @@
     "ai",
     "post-training"
    ],
-   "stars": 1749,
+   "stars": 1750,
    "forks": 114,
-   "pushedAt": "2026-12-31T06:10:30Z",
+   "pushedAt": "2026-12-31T13:01:27Z",
    "createdAt": "2026-11-26T23:13:51Z",
    "archived": false,
    "license": "MIT",
@@ -4596,13 +4604,13 @@
     "url": "https://github.com/Gradiated/grad/releases/tag/v0.13.1"
    },
    "branch": "main",
-   "head": "006e155f77c3b99b9577763a40745fdbecd4fc98"
+   "head": "88a20041f142d40e5e237fe8530ba550371ce202"
   },
   "fit": {
    "score": 0,
    "areas": []
   },
-  "rate": 6
+  "rate": 7
  },
  "thom-heinrich/piratecontextprotocol": {
   "repo": "thom-heinrich/piratecontextprotocol",
@@ -4610,9 +4618,9 @@
   "firstSeen": "2026-12-29",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "126 stele pe zi în ultimele zile",
+   "crestere": "157 stele pe zi în ultimele zile",
    "hackernews": "198 puncte pe Hacker News: https://news.ycombinator.com/item?id=51012583",
-   "adoptare": "7 contributori, 152 fork-uri, are release"
+   "adoptare": "7 contributori, 153 fork-uri, are release"
   },
   "groups": [
    "stele",
@@ -4637,8 +4645,8 @@
     "self-hosted",
     "pirate-context-protocol"
    ],
-   "stars": 2107,
-   "forks": 152,
+   "stars": 2138,
+   "forks": 153,
    "pushedAt": "2026-12-30T11:28:46Z",
    "createdAt": "2026-12-20T12:23:43Z",
    "archived": false,
@@ -4657,7 +4665,7 @@
     "Claude Code"
    ]
   },
-  "rate": 126
+  "rate": 157
  },
  "xbox/cli": {
   "repo": "xbox/cli",
@@ -4719,8 +4727,8 @@
    "repo": "NebuSec/ArtexPot",
    "description": "Honeypots that hack the hacking agent back",
    "topics": [],
-   "stars": 1872,
-   "forks": 542,
+   "stars": 1881,
+   "forks": 546,
    "pushedAt": "2026-12-01T15:02:46Z",
    "createdAt": "2026-11-30T23:33:35Z",
    "archived": false,
@@ -4733,7 +4741,7 @@
    "score": 0,
    "areas": []
   },
-  "rate": 16
+  "rate": 25
  },
  "finiteloop/truss": {
   "repo": "finiteloop/truss",
@@ -4800,7 +4808,7 @@
     "quantization",
     "qwen"
    ],
-   "stars": 384,
+   "stars": 386,
    "forks": 37,
    "pushedAt": "2026-12-30T10:20:32Z",
    "createdAt": "2026-12-12T19:01:30Z",
@@ -4820,7 +4828,7 @@
     "Claude Code"
    ]
   },
-  "rate": 9
+  "rate": 11
  },
  "minimax-ai/mflashkv": {
   "repo": "MiniMax-AI/MFlashKV",
@@ -4838,8 +4846,8 @@
    "repo": "MiniMax-AI/MFlashKV",
    "description": "",
    "topics": [],
-   "stars": 3549,
-   "forks": 398,
+   "stars": 3553,
+   "forks": 399,
    "pushedAt": "2026-12-30T10:11:22Z",
    "createdAt": "2026-12-05T06:13:39Z",
    "archived": false,
@@ -4852,7 +4860,7 @@
    "score": 0,
    "areas": []
   },
-  "rate": 8
+  "rate": 12
  },
  "sfumato-ai/seppia": {
   "repo": "sfumato-ai/seppia",
@@ -4860,7 +4868,7 @@
   "firstSeen": "2026-12-29",
   "lastSeen": "2026-12-29",
   "signals": {
-   "adoptare": "10 contributori, 163 fork-uri, are release"
+   "adoptare": "10 contributori, 164 fork-uri, are release"
   },
   "groups": [
    "adoptare"
@@ -4891,9 +4899,9 @@
     "speculative-decoding",
     "vlm"
    ],
-   "stars": 1342,
-   "forks": 163,
-   "pushedAt": "2026-12-31T05:48:59Z",
+   "stars": 1356,
+   "forks": 164,
+   "pushedAt": "2026-12-31T12:50:44Z",
    "createdAt": "2026-12-02T09:00:23Z",
    "archived": false,
    "license": "Nestandard",
@@ -4903,13 +4911,13 @@
     "url": "https://github.com/sfumato-ai/seppia/releases/tag/v0.8.7"
    },
    "branch": "main",
-   "head": "dd914a0196c8df9f81b72c6154831227e89427f8"
+   "head": "b3989c923ee21a76a7940fb3640bcf00f96e4c3a"
   },
   "fit": {
    "score": 0,
    "areas": []
   },
-  "rate": 27
+  "rate": 41
  },
  "kbansal41/waves-cla-effects": {
   "repo": "kbansal41/waves-cla-effects",
@@ -4972,7 +4980,7 @@
   "firstSeen": "2026-12-30",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "123 stele pe zi în ultimele zile"
+   "crestere": "149 stele pe zi în ultimele zile"
   },
   "groups": [
    "stele"
@@ -5003,8 +5011,8 @@
     "vscode",
     "zhongzhuan"
    ],
-   "stars": 1018,
-   "forks": 92,
+   "stars": 1044,
+   "forks": 101,
    "pushedAt": "2026-12-29T16:50:53Z",
    "createdAt": "2026-12-22T10:16:06Z",
    "archived": false,
@@ -5019,7 +5027,7 @@
     "Claude Code"
    ]
   },
-  "rate": 123
+  "rate": 149
  },
  "0x0funky/agent-sprite-forge": {
   "repo": "0x0funky/agent-sprite-forge",
@@ -5027,9 +5035,9 @@
   "firstSeen": "2026-12-30",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "1066 stele pe zi în ultimele zile",
+   "crestere": "1483 stele pe zi în ultimele zile",
    "trending": "în GitHub Trending",
-   "adoptare": "10 contributori, 1210 fork-uri, are release"
+   "adoptare": "10 contributori, 1254 fork-uri, are release"
   },
   "groups": [
    "stele"
@@ -5049,8 +5057,8 @@
     "gemini",
     "grok"
    ],
-   "stars": 15114,
-   "forks": 1210,
+   "stars": 15531,
+   "forks": 1254,
    "pushedAt": "2026-12-29T21:19:52Z",
    "createdAt": "2026-04-23T20:52:52Z",
    "archived": false,
@@ -5069,7 +5077,7 @@
     "Claude Code"
    ]
   },
-  "rate": 1066
+  "rate": 1483
  },
  "thysrael/horizon": {
   "repo": "Thysrael/Horizon",
@@ -5077,9 +5085,9 @@
   "firstSeen": "2026-12-30",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "421 stele pe zi în ultimele zile",
+   "crestere": "546 stele pe zi în ultimele zile",
    "trending": "în GitHub Trending",
-   "adoptare": "10 contributori, 3178 fork-uri, are release"
+   "adoptare": "10 contributori, 3191 fork-uri, are release"
   },
   "groups": [
    "stele"
@@ -5099,8 +5107,8 @@
     "webhook",
     "personal-assistant"
    ],
-   "stars": 24690,
-   "forks": 3178,
+   "stars": 24815,
+   "forks": 3191,
    "pushedAt": "2026-12-31T00:02:23Z",
    "createdAt": "2026-02-20T08:22:45Z",
    "archived": false,
@@ -5119,7 +5127,7 @@
     "Claude Code"
    ]
   },
-  "rate": 421
+  "rate": 546
  },
  "bittersecurity/decepticon": {
   "repo": "BitterSecurity/Decepticon",
@@ -5127,9 +5135,9 @@
   "firstSeen": "2026-12-30",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "1364 stele pe zi în ultimele zile",
+   "crestere": "1725 stele pe zi în ultimele zile",
    "trending": "în GitHub Trending",
-   "adoptare": "10 contributori, 5699 fork-uri, are release"
+   "adoptare": "10 contributori, 5758 fork-uri, are release"
   },
   "groups": [
    "stele"
@@ -5153,9 +5161,9 @@
     "autonomous-exploit-testing",
     "aof"
    ],
-   "stars": 32437,
-   "forks": 5699,
-   "pushedAt": "2026-12-31T06:21:16Z",
+   "stars": 32798,
+   "forks": 5758,
+   "pushedAt": "2026-12-31T13:02:09Z",
    "createdAt": "2025-06-06T12:55:02Z",
    "archived": false,
    "license": "Apache-2.0",
@@ -5165,13 +5173,13 @@
     "url": "https://github.com/BitterSecurity/Decepticon/releases/tag/v2.2.2"
    },
    "branch": "main",
-   "head": "27256337f1a4af22af201b134873db8b148adef4"
+   "head": "020e6371c8df6d0258bd1b52d05c8f49a0d22654"
   },
   "fit": {
    "score": 0,
    "areas": []
   },
-  "rate": 1364
+  "rate": 1725
  },
  "thisnick/agent-wechat": {
   "repo": "thisnick/agent-wechat",
@@ -5267,9 +5275,9 @@
   "firstSeen": "2026-12-30",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "219 stele pe zi în ultimele zile",
+   "crestere": "262 stele pe zi în ultimele zile",
    "trending": "în GitHub Trending",
-   "adoptare": "10 contributori, 14993 fork-uri, are release"
+   "adoptare": "10 contributori, 14998 fork-uri, are release"
   },
   "groups": [
    "stele"
@@ -5298,8 +5306,8 @@
     "gan",
     "realtime"
    ],
-   "stars": 103619,
-   "forks": 14993,
+   "stars": 103662,
+   "forks": 14998,
    "pushedAt": "2026-12-31T02:57:04Z",
    "createdAt": "2023-09-24T13:19:31Z",
    "archived": false,
@@ -5318,7 +5326,7 @@
     "Video"
    ]
   },
-  "rate": 219
+  "rate": 262
  },
  "kalil0321/reverse-api-engineer": {
   "repo": "kalil0321/reverse-api-engineer",
@@ -5326,9 +5334,9 @@
   "firstSeen": "2026-12-30",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "601 stele pe zi în ultimele zile",
+   "crestere": "1076 stele pe zi în ultimele zile",
    "trending": "în GitHub Trending",
-   "adoptare": "10 contributori, 1502 fork-uri, are release"
+   "adoptare": "10 contributori, 1554 fork-uri, are release"
   },
   "groups": [
    "stele"
@@ -5338,8 +5346,8 @@
    "repo": "kalil0321/reverse-api-engineer",
    "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
    "topics": [],
-   "stars": 16252,
-   "forks": 1502,
+   "stars": 16727,
+   "forks": 1554,
    "pushedAt": "2026-12-28T15:27:28Z",
    "createdAt": "2025-12-23T14:04:45Z",
    "archived": false,
@@ -5358,7 +5366,7 @@
     "Claude Code"
    ]
   },
-  "rate": 601
+  "rate": 1076
  },
  "fastrepl/anarlog": {
   "repo": "fastrepl/anarlog",
@@ -5420,7 +5428,7 @@
   "firstSeen": "2026-12-30",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "167 stele pe zi în ultimele zile",
+   "crestere": "217 stele pe zi în ultimele zile",
    "trending": "în GitHub Trending",
    "adoptare": "10 contributori, 1233 fork-uri, are release"
   },
@@ -5453,7 +5461,7 @@
     "content-engineering",
     "linkedin-engineering"
    ],
-   "stars": 9654,
+   "stars": 9704,
    "forks": 1233,
    "pushedAt": "2026-12-29T11:04:26Z",
    "createdAt": "2026-04-14T16:35:45Z",
@@ -5473,7 +5481,7 @@
     "Claude Code"
    ]
   },
-  "rate": 167
+  "rate": 217
  },
  "mlflow/mlflow": {
   "repo": "mlflow/mlflow",
@@ -5482,7 +5490,7 @@
   "lastSeen": "2026-12-31",
   "signals": {
    "trending": "în GitHub Trending",
-   "adoptare": "10 contributori, 6875 fork-uri, are release"
+   "adoptare": "10 contributori, 6880 fork-uri, are release"
   },
   "groups": [
    "stele"
@@ -5513,9 +5521,9 @@
     "self-hosted",
     "tracing"
    ],
-   "stars": 30914,
-   "forks": 6875,
-   "pushedAt": "2026-12-31T05:57:06Z",
+   "stars": 30920,
+   "forks": 6880,
+   "pushedAt": "2026-12-31T09:11:20Z",
    "createdAt": "2018-06-05T16:05:58Z",
    "archived": false,
    "license": "Apache-2.0",
@@ -5525,13 +5533,13 @@
     "url": "https://github.com/mlflow/mlflow/releases/tag/v3.19.0"
    },
    "branch": "master",
-   "head": "5b13e8a48af2fa88b69b068532d3d2fbc18bc584"
+   "head": "0246a9a87c8f4d7263bf277c9c7c410989b56cae"
   },
   "fit": {
    "score": 0,
    "areas": []
   },
-  "rate": 15
+  "rate": 21
  },
  "anhao/ai-pose-gallery-zh": {
   "repo": "anhao/ai-pose-gallery-zh",
@@ -5539,7 +5547,7 @@
   "firstSeen": "2026-12-30",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "285 stele pe zi în ultimele zile",
+   "crestere": "402 stele pe zi în ultimele zile",
    "trending": "în GitHub Trending"
   },
   "groups": [
@@ -5569,8 +5577,8 @@
     "gemini",
     "gpt-image"
    ],
-   "stars": 13478,
-   "forks": 3411,
+   "stars": 13595,
+   "forks": 3434,
    "pushedAt": "2026-12-29T09:32:45Z",
    "createdAt": "2026-10-27T12:24:37Z",
    "archived": false,
@@ -5583,7 +5591,7 @@
    "score": 0,
    "areas": []
   },
-  "rate": 285
+  "rate": 402
  },
  "opendatalab/mineru": {
   "repo": "opendatalab/MinerU",
@@ -5591,10 +5599,10 @@
   "firstSeen": "2026-12-30",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "776 stele pe zi în ultimele zile",
-   "trendshift": "locul 23 pe Trendshift",
+   "crestere": "1032 stele pe zi în ultimele zile",
+   "trendshift": "locul 24 pe Trendshift",
    "trending": "în GitHub Trending",
-   "adoptare": "10 contributori, 7242 fork-uri, are release"
+   "adoptare": "10 contributori, 7249 fork-uri, are release"
   },
   "groups": [
    "stele"
@@ -5623,9 +5631,9 @@
     "iwork",
     "wps"
    ],
-   "stars": 89989,
-   "forks": 7242,
-   "pushedAt": "2026-12-31T03:22:19Z",
+   "stars": 90245,
+   "forks": 7249,
+   "pushedAt": "2026-12-31T12:24:09Z",
    "createdAt": "2024-02-29T08:52:34Z",
    "archived": false,
    "license": "Nestandard",
@@ -5643,7 +5651,7 @@
     "Documente"
    ]
   },
-  "rate": 776
+  "rate": 1032
  },
  "bennettxai/founderos": {
   "repo": "Bennettxai/FounderOS",
@@ -5651,7 +5659,7 @@
   "firstSeen": "2026-12-30",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "202 stele pe zi în ultimele zile",
+   "crestere": "233 stele pe zi în ultimele zile",
    "trending": "în GitHub Trending"
   },
   "groups": [
@@ -5673,8 +5681,8 @@
     "tailwindcss",
     "typescript"
    ],
-   "stars": 3155,
-   "forks": 709,
+   "stars": 3186,
+   "forks": 716,
    "pushedAt": "2026-12-28T21:39:25Z",
    "createdAt": "2026-07-07T11:58:37Z",
    "archived": false,
@@ -5689,7 +5697,7 @@
     "BI"
    ]
   },
-  "rate": 202
+  "rate": 233
  },
  "lusor-ai/lusor": {
   "repo": "lusor-ai/lusor",
@@ -5697,8 +5705,8 @@
   "firstSeen": "2026-12-30",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "64 stele pe zi în ultimele zile",
-   "adoptare": "10 contributori, 469 fork-uri, are release"
+   "crestere": "110 stele pe zi în ultimele zile",
+   "adoptare": "10 contributori, 485 fork-uri, are release"
   },
   "groups": [
    "stele",
@@ -5721,9 +5729,9 @@
     "blood",
     "gemini-cli-extension"
    ],
-   "stars": 3206,
-   "forks": 469,
-   "pushedAt": "2026-12-31T06:14:13Z",
+   "stars": 3252,
+   "forks": 485,
+   "pushedAt": "2026-12-31T12:42:19Z",
    "createdAt": "2026-10-01T14:47:05Z",
    "archived": false,
    "license": "MIT",
@@ -5733,22 +5741,23 @@
     "url": "https://github.com/lusor-ai/lusor/releases/tag/v0.7.34"
    },
    "branch": "main",
-   "head": "4c3bf8298d2d7d42a3a3c138998dece1e20b4bf1"
+   "head": "db2121abfe9ff6ba7d9e78d51487abecca0ecae2"
   },
   "fit": {
    "score": 0,
    "areas": []
   },
-  "rate": 64
+  "rate": 110
  },
  "ethanyoq/pagekin": {
   "repo": "EthanYoQ/Pagekin",
   "id": 1275436512,
   "firstSeen": "2026-12-30",
-  "lastSeen": "2026-12-30",
+  "lastSeen": "2026-12-31",
   "signals": {
+   "crestere": "113 stele pe zi în ultimele zile",
    "trending": "în GitHub Trending",
-   "adoptare": "10 contributori, 456 fork-uri, are release"
+   "adoptare": "10 contributori, 464 fork-uri, are release"
   },
   "groups": [
    "stele"
@@ -5779,9 +5788,9 @@
     "writing-software",
     "writing-tools"
    ],
-   "stars": 4003,
-   "forks": 456,
-   "pushedAt": "2026-12-30T09:22:31Z",
+   "stars": 4116,
+   "forks": 464,
+   "pushedAt": "2026-12-31T12:56:20Z",
    "createdAt": "2026-06-20T17:27:16Z",
    "archived": false,
    "license": "GPL-3.0",
@@ -5791,22 +5800,23 @@
     "url": "https://github.com/EthanYoQ/Pagekin/releases/tag/v1.6.0"
    },
    "branch": "master",
-   "head": "66429ea214ca215697ac8e090520dc92e79188fd"
+   "head": "cc08ed2deaba5cc3449cfce850130056288dcbc4"
   },
   "fit": {
    "score": 0,
    "areas": []
   },
-  "rate": null
+  "rate": 113
  },
  "thesysdev/openui": {
   "repo": "thesysdev/openui",
   "id": 897268988,
   "firstSeen": "2026-12-30",
-  "lastSeen": "2026-12-30",
+  "lastSeen": "2026-12-31",
   "signals": {
+   "crestere": "397 stele pe zi în ultimele zile",
    "trending": "în GitHub Trending",
-   "adoptare": "10 contributori, 1846 fork-uri, are release"
+   "adoptare": "10 contributori, 1873 fork-uri, are release"
   },
   "groups": [
    "stele"
@@ -5827,8 +5837,8 @@
     "mastra",
     "react"
    ],
-   "stars": 28601,
-   "forks": 1846,
+   "stars": 28998,
+   "forks": 1873,
    "pushedAt": "2026-12-28T21:05:42Z",
    "createdAt": "2024-12-02T10:40:06Z",
    "archived": false,
@@ -5845,7 +5855,7 @@
    "score": 0,
    "areas": []
   },
-  "rate": null
+  "rate": 397
  },
  "minimax-ai/minimax-code": {
   "repo": "MiniMax-AI/minimax-code",
@@ -5929,11 +5939,13 @@
   "repo": "BytePioneer-AI/codex-host",
   "id": 1310791404,
   "firstSeen": "2026-12-30",
-  "lastSeen": "2026-12-30",
+  "lastSeen": "2026-12-31",
   "signals": {
-   "adoptare": "10 contributori, 506 fork-uri, are release"
+   "crestere": "53 stele pe zi în ultimele zile",
+   "adoptare": "10 contributori, 510 fork-uri, are release"
   },
   "groups": [
+   "stele",
    "adoptare"
   ],
   "meta": {
@@ -5954,9 +5966,9 @@
     "group-chat",
     "multi-agent"
    ],
-   "stars": 4733,
-   "forks": 506,
-   "pushedAt": "2026-12-31T06:03:06Z",
+   "stars": 4747,
+   "forks": 510,
+   "pushedAt": "2026-12-31T12:34:26Z",
    "createdAt": "2026-07-24T08:06:43Z",
    "archived": false,
    "license": "LGPL-3.0",
@@ -5966,7 +5978,7 @@
     "url": "https://github.com/BytePioneer-AI/codex-host/releases/tag/v0.70.0"
    },
    "branch": "main",
-   "head": "1a09197279c19bb61d478b3f1abf6869f37a4f25"
+   "head": "1ba267092e70f3f05d2daaa886fa8a9c9dfc74be"
   },
   "fit": {
    "score": 1,
@@ -5974,7 +5986,7 @@
     "Claude Code"
    ]
   },
-  "rate": 39
+  "rate": 53
  },
  "langfuse/langfuse": {
   "repo": "langfuse/langfuse",
@@ -6087,9 +6099,9 @@
   "firstSeen": "2026-12-30",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "187 stele pe zi în ultimele zile",
+   "crestere": "241 stele pe zi în ultimele zile",
    "trending": "în GitHub Trending",
-   "adoptare": "10 contributori, 17056 fork-uri, are release"
+   "adoptare": "10 contributori, 17071 fork-uri, are release"
   },
   "groups": [
    "stele"
@@ -6099,9 +6111,9 @@
    "repo": "earendil-works/pi",
    "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
    "topics": [],
-   "stars": 130783,
-   "forks": 17056,
-   "pushedAt": "2026-12-31T01:26:45Z",
+   "stars": 130837,
+   "forks": 17071,
+   "pushedAt": "2026-12-31T11:48:01Z",
    "createdAt": "2025-08-09T14:03:50Z",
    "archived": false,
    "license": "MIT",
@@ -6111,23 +6123,24 @@
     "url": "https://github.com/earendil-works/pi/releases/tag/v1.12.0"
    },
    "branch": "main",
-   "head": "58ac65df2476a35430267a9d0c77fb9f9cb9a5a4"
+   "head": "65caf26a5a1b7304253c767b6c214742d8b68a92"
   },
   "fit": {
    "score": 0,
    "areas": []
   },
-  "rate": 187
+  "rate": 241
  },
  "ruvnet/ruflo": {
   "repo": "ruvnet/ruflo",
   "id": 995029641,
   "firstSeen": "2026-12-30",
-  "lastSeen": "2026-12-30",
+  "lastSeen": "2026-12-31",
   "signals": {
+   "crestere": "138 stele pe zi în ultimele zile",
    "trending": "în GitHub Trending",
-   "adoptare": "10 contributori, 10069 fork-uri, are release",
-   "npm": "13055 descărcări npm pe săptămână (claude-flow)"
+   "adoptare": "10 contributori, 10088 fork-uri, are release",
+   "npm": "14321 descărcări npm pe săptămână (claude-flow)"
   },
   "groups": [
    "stele",
@@ -6159,19 +6172,19 @@
     "typescript",
     "vector-search"
    ],
-   "stars": 85665,
-   "forks": 10069,
-   "pushedAt": "2026-12-30T07:39:31Z",
+   "stars": 85803,
+   "forks": 10088,
+   "pushedAt": "2026-12-31T11:23:54Z",
    "createdAt": "2025-06-02T21:24:20Z",
    "archived": false,
    "license": "MIT",
    "release": {
-    "tag": "v3.88.5",
-    "date": "2026-12-30T07:02:24Z",
-    "url": "https://github.com/ruvnet/ruflo/releases/tag/v3.88.5"
+    "tag": "v3.88.8",
+    "date": "2026-12-31T11:04:59Z",
+    "url": "https://github.com/ruvnet/ruflo/releases/tag/v3.88.8"
    },
    "branch": "main",
-   "head": "0b7fc3f9783e423305247c731293217d28cd210f"
+   "head": "cfbfad467fdd96bef50e004e1f249286015d5f41"
   },
   "fit": {
    "score": 1,
@@ -6179,7 +6192,7 @@
     "Claude Code"
    ]
   },
-  "rate": null
+  "rate": 138
  },
  "agegr/pi-web": {
   "repo": "agegr/pi-web",
@@ -6228,7 +6241,7 @@
   "lastSeen": "2026-12-31",
   "signals": {
    "trending": "în GitHub Trending",
-   "adoptare": "10 contributori, 2452 fork-uri, are release"
+   "adoptare": "10 contributori, 2453 fork-uri, are release"
   },
   "groups": [
    "stele"
@@ -6238,8 +6251,8 @@
    "repo": "anthropics/claude-code-action",
    "description": "",
    "topics": [],
-   "stars": 11321,
-   "forks": 2452,
+   "stars": 11323,
+   "forks": 2453,
    "pushedAt": "2026-12-30T19:03:15Z",
    "createdAt": "2025-05-19T15:26:50Z",
    "archived": false,
@@ -6258,7 +6271,7 @@
     "Claude Code"
    ]
   },
-  "rate": 3
+  "rate": 5
  },
  "pascalorg/editor": {
   "repo": "pascalorg/editor",
@@ -6363,9 +6376,9 @@
   "firstSeen": "2026-12-30",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "300 stele pe zi în ultimele zile",
+   "crestere": "417 stele pe zi în ultimele zile",
    "trending": "în GitHub Trending",
-   "adoptare": "10 contributori, 12602 fork-uri, are release"
+   "adoptare": "10 contributori, 12621 fork-uri, are release"
   },
   "groups": [
    "stele"
@@ -6394,9 +6407,9 @@
     "harness",
     "superagent"
    ],
-   "stars": 87917,
-   "forks": 12602,
-   "pushedAt": "2026-12-31T05:51:57Z",
+   "stars": 88034,
+   "forks": 12621,
+   "pushedAt": "2026-12-31T09:30:14Z",
    "createdAt": "2025-05-07T02:50:19Z",
    "archived": false,
    "license": "MIT",
@@ -6406,13 +6419,13 @@
     "url": "https://github.com/bytedance/deer-flow/releases/tag/v2.2.0"
    },
    "branch": "main",
-   "head": "0bed5c23514b10f200db36fd8fc5b15b9f51a842"
+   "head": "2638760367bd9f686423100a3c5c6b0c25197fbf"
   },
   "fit": {
    "score": 0,
    "areas": []
   },
-  "rate": 300
+  "rate": 417
  },
  "google/langextract": {
   "repo": "google/langextract",
@@ -6469,9 +6482,9 @@
   "firstSeen": "2026-12-30",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "489 stele pe zi în ultimele zile",
+   "crestere": "630 stele pe zi în ultimele zile",
    "trending": "în GitHub Trending",
-   "adoptare": "10 contributori, 437 fork-uri, are release"
+   "adoptare": "10 contributori, 453 fork-uri, are release"
   },
   "groups": [
    "stele",
@@ -6491,19 +6504,19 @@
     "multi-profile",
     "mcp-server"
    ],
-   "stars": 2944,
-   "forks": 437,
-   "pushedAt": "2026-12-31T06:18:26Z",
+   "stars": 3085,
+   "forks": 453,
+   "pushedAt": "2026-12-31T10:05:25Z",
    "createdAt": "2026-10-25T15:39:06Z",
    "archived": false,
    "license": "MIT",
    "release": {
-    "tag": "v1.0.21",
-    "date": "2026-12-30T04:45:55Z",
-    "url": "https://github.com/yushui2022/Moltskin-Browser/releases/tag/v1.0.21"
+    "tag": "v1.0.22",
+    "date": "2026-12-31T07:45:38Z",
+    "url": "https://github.com/yushui2022/Moltskin-Browser/releases/tag/v1.0.22"
    },
    "branch": "main",
-   "head": "24bd6058b3c001542b09fdf59dda3c3d9fada5d0"
+   "head": "d7b8b4aed9fac8a0f961ed09785b305f672cecea"
   },
   "fit": {
    "score": 1,
@@ -6511,7 +6524,7 @@
     "Claude Code"
    ]
   },
-  "rate": 489
+  "rate": 630
  },
  "0x4m4/hexstrike-ai": {
   "repo": "0x4m4/hexstrike-ai",
@@ -6633,9 +6646,9 @@
   "firstSeen": "2026-12-30",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "2290 stele pe zi în ultimele zile",
+   "crestere": "3122 stele pe zi în ultimele zile",
    "trending": "în GitHub Trending",
-   "adoptare": "10 contributori, 14810 fork-uri, are release",
+   "adoptare": "10 contributori, 14880 fork-uri, are release",
    "skills": "în clasamentele recente skills.sh, după instalări"
   },
   "groups": [
@@ -6668,19 +6681,19 @@
     "swarm",
     "ade"
    ],
-   "stars": 226793,
-   "forks": 14810,
-   "pushedAt": "2026-12-31T06:23:28Z",
+   "stars": 227625,
+   "forks": 14880,
+   "pushedAt": "2026-12-31T13:03:06Z",
    "createdAt": "2026-03-17T03:28:57Z",
    "archived": false,
    "license": "MIT",
    "release": {
-    "tag": "v1.4.328",
-    "date": "2026-12-30T14:57:26Z",
-    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.328"
+    "tag": "v1.4.329",
+    "date": "2026-12-31T10:22:42Z",
+    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.329"
    },
    "branch": "main",
-   "head": "01d53e65de113e84db3ee00bf658bced99d452e1"
+   "head": "28db54e85c3fe2abd4bb4503f1ddde48171c3332"
   },
   "fit": {
    "score": 1,
@@ -6688,7 +6701,7 @@
     "Claude Code"
    ]
   },
-  "rate": 2290
+  "rate": 3122
  },
  "google/skills": {
   "repo": "google/skills",
@@ -6735,8 +6748,8 @@
   "firstSeen": "2026-12-30",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "1823 stele pe zi în ultimele zile",
-   "trendshift": "locul 10 pe Trendshift",
+   "crestere": "2304 stele pe zi în ultimele zile",
+   "trendshift": "locul 7 pe Trendshift",
    "trending": "în GitHub Trending"
   },
   "groups": [
@@ -6747,21 +6760,21 @@
    "repo": "cursor/plugins",
    "description": "Cursor plugin specification and official plugins",
    "topics": [],
-   "stars": 33200,
-   "forks": 3526,
-   "pushedAt": "2026-12-31T02:13:58Z",
+   "stars": 33681,
+   "forks": 3580,
+   "pushedAt": "2026-12-31T08:06:18Z",
    "createdAt": "2026-01-23T01:57:42Z",
    "archived": false,
    "license": "Nespecificată",
    "release": null,
    "branch": "main",
-   "head": "af458a9b16b38f5777f6961c27cd628910380dfa"
+   "head": "6806285baa693aa11896f68bdb1b9d12d54ff779"
   },
   "fit": {
    "score": 0,
    "areas": []
   },
-  "rate": 1823
+  "rate": 2304
  },
  "dkaraush/tinyasr": {
   "repo": "dkaraush/tinyasr",
@@ -6769,8 +6782,8 @@
   "firstSeen": "2026-12-30",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "3941 stele pe zi în ultimele zile",
-   "trendshift": "locul 8 pe Trendshift"
+   "crestere": "4824 stele pe zi în ultimele zile",
+   "trendshift": "locul 6 pe Trendshift"
   },
   "groups": [
    "stele"
@@ -6796,8 +6809,8 @@
     "uzbek",
     "zipformer"
    ],
-   "stars": 12682,
-   "forks": 1302,
+   "stars": 13565,
+   "forks": 1424,
    "pushedAt": "2026-12-29T14:22:20Z",
    "createdAt": "2026-11-09T11:36:19Z",
    "archived": false,
@@ -6810,7 +6823,7 @@
    "score": 0,
    "areas": []
   },
-  "rate": 3941
+  "rate": 4824
  },
  "denissergeevitch/ex-ussr-kinship-research": {
   "repo": "DenisSergeevitch/ex-ussr-kinship-research",
@@ -6818,8 +6831,9 @@
   "firstSeen": "2026-12-30",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "65 stele pe zi în ultimele zile",
-   "adoptare": "10 contributori, 410 fork-uri, are release"
+   "crestere": "80 stele pe zi în ultimele zile",
+   "trending": "în GitHub Trending",
+   "adoptare": "10 contributori, 412 fork-uri, are release"
   },
   "groups": [
    "stele",
@@ -6839,8 +6853,8 @@
     "genealogy",
     "ussr"
    ],
-   "stars": 3944,
-   "forks": 410,
+   "stars": 3959,
+   "forks": 412,
    "pushedAt": "2026-12-30T21:30:11Z",
    "createdAt": "2026-10-25T10:05:56Z",
    "archived": false,
@@ -6859,7 +6873,7 @@
     "Claude Code"
    ]
   },
-  "rate": 65
+  "rate": 80
  },
  "taichu-ai/zdtaichu5.1-4b": {
   "repo": "Taichu-AI/ZDTaichu5.1-4B",
@@ -6867,8 +6881,7 @@
   "firstSeen": "2026-12-30",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "391 stele pe zi în ultimele zile",
-   "trendshift": "locul 12 pe Trendshift"
+   "crestere": "391 stele pe zi în ultimele zile"
   },
   "groups": [
    "stele"
@@ -7020,8 +7033,8 @@
   "firstSeen": "2026-12-30",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "72 stele pe zi în ultimele zile",
-   "adoptare": "10 contributori, 275 fork-uri, are release"
+   "crestere": "140 stele pe zi în ultimele zile",
+   "adoptare": "10 contributori, 277 fork-uri, are release"
   },
   "groups": [
    "stele",
@@ -7053,9 +7066,9 @@
     "vibe-coding",
     "xqc"
    ],
-   "stars": 2233,
-   "forks": 275,
-   "pushedAt": "2026-12-31T06:05:23Z",
+   "stars": 2301,
+   "forks": 277,
+   "pushedAt": "2026-12-31T11:50:33Z",
    "createdAt": "2026-11-09T10:47:38Z",
    "archived": false,
    "license": "MIT",
@@ -7065,7 +7078,7 @@
     "url": "https://github.com/yungSNAT/reformed-agent/releases/tag/v0.25.11"
    },
    "branch": "main",
-   "head": "a05c95d65217be28894ee882953765a5ee2f5dd9"
+   "head": "a6ca5ff603fd0e7090062362d4f05b35bb123576"
   },
   "fit": {
    "score": 1,
@@ -7073,7 +7086,7 @@
     "Claude Code"
    ]
   },
-  "rate": 72
+  "rate": 140
  },
  "poteto/noodle": {
   "repo": "poteto/noodle",
@@ -7081,8 +7094,8 @@
   "firstSeen": "2026-12-30",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "1153 stele pe zi în ultimele zile",
-   "trendshift": "locul 4 pe Trendshift"
+   "crestere": "1595 stele pe zi în ultimele zile",
+   "trendshift": "locul 3 pe Trendshift"
   },
   "groups": [
    "stele"
@@ -7092,8 +7105,8 @@
    "repo": "poteto/noodle",
    "description": "Orchestrate agents using skills",
    "topics": [],
-   "stars": 3217,
-   "forks": 307,
+   "stars": 3659,
+   "forks": 342,
    "pushedAt": "2026-03-19T07:46:39Z",
    "createdAt": "2026-02-22T03:30:41Z",
    "archived": false,
@@ -7110,7 +7123,7 @@
    "score": 0,
    "areas": []
   },
-  "rate": 1153
+  "rate": 1595
  },
  "deeix-ai/winc": {
   "repo": "DEEIX-AI/Winc",
@@ -7118,8 +7131,9 @@
   "firstSeen": "2026-12-30",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "586 stele pe zi în ultimele zile",
-   "adoptare": "10 contributori, 720 fork-uri, are release"
+   "crestere": "853 stele pe zi în ultimele zile",
+   "trendshift": "locul 21 pe Trendshift",
+   "adoptare": "10 contributori, 728 fork-uri, are release"
   },
   "groups": [
    "stele",
@@ -7137,9 +7151,9 @@
     "terminal",
     "cpui"
    ],
-   "stars": 9615,
-   "forks": 720,
-   "pushedAt": "2026-12-31T06:19:46Z",
+   "stars": 9882,
+   "forks": 728,
+   "pushedAt": "2026-12-31T11:07:00Z",
    "createdAt": "2026-11-04T06:14:04Z",
    "archived": false,
    "license": "GPL-3.0",
@@ -7149,13 +7163,13 @@
     "url": "https://github.com/DEEIX-AI/Winc/releases/tag/v0.4.0"
    },
    "branch": "dev",
-   "head": "8433cab87983763de4f21031c7ba29b47b9719a6"
+   "head": "bb813bb07e241f2b9394e54f6e314de93db15bb7"
   },
   "fit": {
    "score": 0,
    "areas": []
   },
-  "rate": 586
+  "rate": 853
  },
  "google/agents-cli": {
   "repo": "google/agents-cli",
@@ -7183,7 +7197,7 @@
     "gemini-enterprise-agent-platform",
     "google-cloud"
    ],
-   "stars": 6672,
+   "stars": 6674,
    "forks": 778,
    "pushedAt": "2026-12-23T10:19:51Z",
    "createdAt": "2026-04-08T17:09:55Z",
@@ -7201,7 +7215,7 @@
    "score": 0,
    "areas": []
   },
-  "rate": 6
+  "rate": 8
  },
  "microsoft/azure-skills": {
   "repo": "microsoft/azure-skills",
@@ -7222,7 +7236,7 @@
    "topics": [
     "agent-skills"
    ],
-   "stars": 1739,
+   "stars": 1741,
    "forks": 289,
    "pushedAt": "2026-12-28T20:01:34Z",
    "createdAt": "2026-02-26T18:13:14Z",
@@ -7242,7 +7256,7 @@
     "Claude Code"
    ]
   },
-  "rate": 3
+  "rate": 5
  },
  "higgsfield-ai/skills": {
   "repo": "higgsfield-ai/skills",
@@ -7260,7 +7274,7 @@
    "repo": "higgsfield-ai/skills",
    "description": "",
    "topics": [],
-   "stars": 2369,
+   "stars": 2373,
    "forks": 416,
    "pushedAt": "2026-12-06T02:43:52Z",
    "createdAt": "2026-04-09T22:49:04Z",
@@ -7274,7 +7288,7 @@
    "score": 0,
    "areas": []
   },
-  "rate": 26
+  "rate": 30
  },
  "layoutxml/umber-finch-check": {
   "repo": "LayoutXML/Umber-Finch-check",
@@ -7282,15 +7296,17 @@
   "firstSeen": "2026-12-30",
   "lastSeen": "2026-12-31",
   "signals": {
-   "hackernews": "1151 puncte pe Hacker News: https://news.ycombinator.com/item?id=51093851"
+   "crestere": "57 stele pe zi în ultimele zile",
+   "hackernews": "1155 puncte pe Hacker News: https://news.ycombinator.com/item?id=51093851"
   },
   "groups": [
+   "stele",
    "discuții"
   ],
   "meta": {
    "id": 1515658454,
    "repo": "LayoutXML/Umber-Finch-check",
-   "description": "Check whether Claude Desktop's hidden device check ran on your computer and whether it was installed",
+   "description": "Check whether Umber Finch, Glistening Summit or Sift ran in Claude Desktop on your computer",
    "topics": [
     "anthropic",
     "anthropic-claude",
@@ -7298,17 +7314,21 @@
     "claude",
     "finch",
     "privacy",
-    "umber"
+    "umber",
+    "data",
+    "sift",
+    "summit",
+    "glistening"
    ],
-   "stars": 539,
-   "forks": 27,
-   "pushedAt": "2026-12-30T19:13:37Z",
+   "stars": 549,
+   "forks": 28,
+   "pushedAt": "2026-12-31T12:46:16Z",
    "createdAt": "2026-12-28T20:20:34Z",
    "archived": false,
    "license": "Nespecificată",
    "release": null,
    "branch": "main",
-   "head": "112f96cced4ebf3d2fb7eacf2b37250f9bb410f6"
+   "head": "4b759f7dfd4d0d096582257043008b0426cd79f8"
   },
   "fit": {
    "score": 1,
@@ -7316,7 +7336,7 @@
     "Claude Code"
    ]
   },
-  "rate": 47
+  "rate": 57
  },
  "supabase/agent-skills": {
   "repo": "supabase/agent-skills",
@@ -7340,7 +7360,7 @@
     "skills",
     "supabase"
    ],
-   "stars": 3320,
+   "stars": 3322,
    "forks": 322,
    "pushedAt": "2026-12-17T16:52:45Z",
    "createdAt": "2026-01-16T07:28:01Z",
@@ -7360,7 +7380,7 @@
     "Claude Code"
    ]
   },
-  "rate": 6
+  "rate": 8
  },
  "niko1221/strata": {
   "repo": "Niko1221/Strata",
@@ -7368,9 +7388,9 @@
   "firstSeen": "2026-12-30",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "454 stele pe zi în ultimele zile",
+   "crestere": "579 stele pe zi în ultimele zile",
    "last30days": "1 discuții (hackernews): https://github.com/speakrail/speakrail",
-   "adoptare": "10 contributori, 8086 fork-uri, are release"
+   "adoptare": "10 contributori, 8102 fork-uri, are release"
   },
   "groups": [
    "stele",
@@ -7382,9 +7402,9 @@
    "repo": "Niko1221/Strata",
    "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
    "topics": [],
-   "stars": 72153,
-   "forks": 8086,
-   "pushedAt": "2026-12-30T13:55:40Z",
+   "stars": 72278,
+   "forks": 8102,
+   "pushedAt": "2026-12-31T13:00:33Z",
    "createdAt": "2026-09-24T16:40:20Z",
    "archived": false,
    "license": "MIT",
@@ -7394,13 +7414,13 @@
     "url": "https://github.com/Niko1221/Strata/releases/tag/v0.2.47"
    },
    "branch": "main",
-   "head": "03bfd7fa6b43cb5cde8f060b01ffb526eda0d7b3"
+   "head": "0ad1f3d24c201765f14a0946cff9b4547b2c0daf"
   },
   "fit": {
    "score": 0,
    "areas": []
   },
-  "rate": 454
+  "rate": 579
  },
  "larksuite/cli": {
   "repo": "larksuite/cli",
@@ -7410,7 +7430,7 @@
   "signals": {
    "adoptare": "10 contributori, 1357 fork-uri, are release",
    "skills": "în clasamentele recente skills.sh, după instalări",
-   "npm": "503008 descărcări npm pe săptămână (@larksuite/cli)"
+   "npm": "499585 descărcări npm pe săptămână (@larksuite/cli)"
   },
   "groups": [
    "adoptare"
@@ -7420,7 +7440,7 @@
    "repo": "larksuite/cli",
    "description": "The official Lark/飞书 CLI tool, maintained by the larksuite team — built for humans and AI Agents. Covers core business domains including Messenger, Docs, Base, Sheets, Calendar, Mail, Tasks, Meetings, and more, with 200+ commands and 20+ AI Agent Skills.",
    "topics": [],
-   "stars": 18542,
+   "stars": 18550,
    "forks": 1357,
    "pushedAt": "2026-12-25T09:28:37Z",
    "createdAt": "2026-03-25T07:13:30Z",
@@ -7440,7 +7460,7 @@
     "Claude Code"
    ]
   },
-  "rate": 8
+  "rate": 16
  },
  "nousresearch/hermes-agent": {
   "repo": "NousResearch/hermes-agent",
@@ -7448,9 +7468,9 @@
   "firstSeen": "2026-12-30",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "577 stele pe zi în ultimele zile",
+   "crestere": "687 stele pe zi în ultimele zile",
    "trending": "în GitHub Trending",
-   "adoptare": "10 contributori, 63968 fork-uri, are release"
+   "adoptare": "10 contributori, 64000 fork-uri, are release"
   },
   "groups": [
    "stele"
@@ -7474,9 +7494,9 @@
     "nous-research",
     "openai"
    ],
-   "stars": 278374,
-   "forks": 63968,
-   "pushedAt": "2026-12-31T06:21:49Z",
+   "stars": 278484,
+   "forks": 64000,
+   "pushedAt": "2026-12-31T13:03:28Z",
    "createdAt": "2025-07-22T22:22:28Z",
    "archived": false,
    "license": "Nestandard",
@@ -7486,7 +7506,7 @@
     "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2"
    },
    "branch": "main",
-   "head": "20968782a62e10df34e3b1fb9053e7addcb39584"
+   "head": "60fcf24ca1295708e78912cfa2284c1b808fd6fd"
   },
   "fit": {
    "score": 1,
@@ -7494,7 +7514,7 @@
     "Claude Code"
    ]
   },
-  "rate": 577
+  "rate": 687
  },
  "deadinternetstudios/wet-pixels": {
   "repo": "DeadInternetStudios/wet-pixels",
@@ -7502,7 +7522,7 @@
   "firstSeen": "2026-12-31",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "2655 stele pe zi de la lansare (1 zile)",
+   "crestere": "3317 stele pe zi de la lansare (1 zile)",
    "trendshift": "locul 1 pe Trendshift"
   },
   "groups": [
@@ -7534,8 +7554,8 @@
     "sprites",
     "weather-effects"
    ],
-   "stars": 2655,
-   "forks": 206,
+   "stars": 3317,
+   "forks": 212,
    "pushedAt": "2026-12-30T17:56:17Z",
    "createdAt": "2026-12-30T17:21:59Z",
    "archived": false,
@@ -7558,7 +7578,7 @@
   "firstSeen": "2026-12-31",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "50 stele pe zi în ultimele zile"
+   "crestere": "75 stele pe zi în ultimele zile"
   },
   "groups": [
    "stele"
@@ -7566,7 +7586,7 @@
   "meta": {
    "id": 1445587113,
    "repo": "komako-workshop/stringers",
-   "description": "The open-source indie mobile app stack for AI agents: 300+ iOS UI styles, 100 60fps SwiftUI/Expo motions, 160 paywalls, 1,000 ASO storefronts, 814 video ads, preflight CLI & 1.5M+ app MCP.",
+   "description": "The open-source indie mobile app stack for AI agents: 300+ iOS UI styles, 100 60fps SwiftUI/Expo motions, 160 paywalls, 1,000 ASO storefronts, 814 video ads, preflight CLI & 2.6M+ app MCP.",
    "topics": [
     "agent-skills",
     "claude-code",
@@ -7589,9 +7609,9 @@
     "onboarding",
     "paywall"
    ],
-   "stars": 2662,
-   "forks": 221,
-   "pushedAt": "2026-12-31T04:55:14Z",
+   "stars": 2687,
+   "forks": 222,
+   "pushedAt": "2026-12-31T10:50:18Z",
    "createdAt": "2026-11-04T11:48:14Z",
    "archived": false,
    "license": "MIT",
@@ -7601,7 +7621,7 @@
     "url": "https://github.com/komako-workshop/stringers/releases/tag/v1.4.0"
    },
    "branch": "main",
-   "head": "ffafeae5d9bf64e24f165a96ee4cdca142e1351a"
+   "head": "1456b64f23546f0af07c8108a08a20780e56a849"
   },
   "fit": {
    "score": 2,
@@ -7610,7 +7630,7 @@
     "Video"
    ]
   },
-  "rate": 50
+  "rate": 75
  },
  "brianlee0113/hire-your-mck": {
   "repo": "brianlee0113/hire-your-mck",
@@ -7618,7 +7638,7 @@
   "firstSeen": "2026-12-31",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "61 stele pe zi în ultimele zile"
+   "crestere": "82 stele pe zi în ultimele zile"
   },
   "groups": [
    "stele"
@@ -7639,8 +7659,8 @@
     "presentation",
     "storytelling"
    ],
-   "stars": 2625,
-   "forks": 367,
+   "stars": 2646,
+   "forks": 369,
    "pushedAt": "2026-12-20T03:26:07Z",
    "createdAt": "2026-11-06T21:10:16Z",
    "archived": false,
@@ -7660,7 +7680,7 @@
     "Claude Code"
    ]
   },
-  "rate": 61
+  "rate": 82
  },
  "nassim-arifette/mobile-runner": {
   "repo": "nassim-arifette/mobile-runner",
@@ -7668,7 +7688,7 @@
   "firstSeen": "2026-12-31",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "104 stele pe zi de la lansare (12 zile)"
+   "crestere": "108 stele pe zi de la lansare (12 zile)"
   },
   "groups": [
    "stele"
@@ -7690,8 +7710,8 @@
     "rust",
     "test-automation"
    ],
-   "stars": 1248,
-   "forks": 188,
+   "stars": 1297,
+   "forks": 195,
    "pushedAt": "2026-12-30T14:26:36Z",
    "createdAt": "2026-12-18T07:58:33Z",
    "archived": false,
@@ -7719,8 +7739,7 @@
   "lastSeen": "2026-12-31",
   "signals": {
    "crestere": "127 stele pe zi de la lansare (135 zile)",
-   "trending": "în GitHub Trending",
-   "adoptare": "10 contributori, 2204 fork-uri, are release"
+   "adoptare": "10 contributori, 2207 fork-uri, are release"
   },
   "groups": [
    "stele",
@@ -7739,9 +7758,9 @@
     "generative-ui",
     "mcp"
    ],
-   "stars": 17181,
-   "forks": 2204,
-   "pushedAt": "2026-12-31T05:58:10Z",
+   "stars": 17187,
+   "forks": 2207,
+   "pushedAt": "2026-12-31T10:15:34Z",
    "createdAt": "2026-08-17T00:44:59Z",
    "archived": false,
    "license": "MIT",
@@ -7767,11 +7786,9 @@
   "firstSeen": "2026-12-31",
   "lastSeen": "2026-12-31",
   "signals": {
-   "trending": "în GitHub Trending",
-   "adoptare": "10 contributori, 235 fork-uri, are release"
+   "adoptare": "10 contributori, 237 fork-uri, are release"
   },
   "groups": [
-   "stele",
    "adoptare"
   ],
   "meta": {
@@ -7793,9 +7810,9 @@
     "mcp",
     "multi-agent"
    ],
-   "stars": 1662,
-   "forks": 235,
-   "pushedAt": "2026-12-31T05:59:22Z",
+   "stars": 1687,
+   "forks": 237,
+   "pushedAt": "2026-12-31T10:06:15Z",
    "createdAt": "2026-09-25T08:18:28Z",
    "archived": false,
    "license": "AGPL-3.0",
@@ -7805,7 +7822,7 @@
     "url": "https://github.com/flyhero/antumi/releases/tag/v2026.12.2"
    },
    "branch": "main",
-   "head": "a5234e905d39e9e0c6c1ea15aaa99d6617fd1c7e"
+   "head": "ed3e41e77f8018e441c478356ae41a3987307578"
   },
   "fit": {
    "score": 1,
@@ -7905,8 +7922,8 @@
   "lastSeen": "2026-12-31",
   "signals": {
    "trending": "în GitHub Trending",
-   "adoptare": "10 contributori, 15776 fork-uri, are release",
-   "npm": "73094 descărcări npm pe săptămână (omniroute)"
+   "adoptare": "10 contributori, 15787 fork-uri, are release",
+   "npm": "73101 descărcări npm pe săptămână (omniroute)"
   },
   "groups": [
    "stele",
@@ -7938,9 +7955,9 @@
     "token-saver",
     "kimi"
    ],
-   "stars": 98161,
-   "forks": 15776,
-   "pushedAt": "2026-12-31T06:21:49Z",
+   "stars": 98253,
+   "forks": 15787,
+   "pushedAt": "2026-12-31T13:00:06Z",
    "createdAt": "2026-02-13T12:38:31Z",
    "archived": false,
    "license": "MIT",
@@ -7950,7 +7967,7 @@
     "url": "https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.56"
    },
    "branch": "release/v3.8.57",
-   "head": "8ef4e292d8ae991f47f374271a40b36024d27af1"
+   "head": "a81addfff7b9b5e54a7085d2b62119c0c6b60750"
   },
   "fit": {
    "score": 1,
@@ -7966,9 +7983,9 @@
   "firstSeen": "2026-12-31",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "260 stele pe zi de la lansare (70 zile)",
+   "crestere": "262 stele pe zi de la lansare (70 zile)",
    "trending": "în GitHub Trending",
-   "adoptare": "10 contributori, 1833 fork-uri, are release"
+   "adoptare": "10 contributori, 1846 fork-uri, are release"
   },
   "groups": [
    "stele",
@@ -7995,9 +8012,9 @@
     "tauri",
     "terminal"
    ],
-   "stars": 18222,
-   "forks": 1833,
-   "pushedAt": "2026-12-31T05:35:40Z",
+   "stars": 18308,
+   "forks": 1846,
+   "pushedAt": "2026-12-31T13:02:34Z",
    "createdAt": "2026-10-21T12:23:14Z",
    "archived": false,
    "license": "Apache-2.0",
@@ -8007,7 +8024,7 @@
     "url": "https://github.com/l0ng-ai/openidea/releases/tag/v0.1.64"
    },
    "branch": "main",
-   "head": "a7a0f86420d122bdf75628d1055f9c5a68ed2b22"
+   "head": "99a9f499cc26d085d5dd76868d93ce163b2c87c9"
   },
   "fit": {
    "score": 0,
@@ -8024,7 +8041,7 @@
    "crestere": "72 stele pe zi de la lansare (139 zile)",
    "trending": "în GitHub Trending",
    "adoptare": "10 contributori, 495 fork-uri, are release",
-   "npm": "21121 descărcări npm pe săptămână (@deepseek-harness-tui/dsh-tui)"
+   "npm": "22324 descărcări npm pe săptămână (@deepseek-harness-tui/dsh-tui)"
   },
   "groups": [
    "stele",
@@ -8045,9 +8062,9 @@
     "terminal",
     "tui"
    ],
-   "stars": 9989,
+   "stars": 9996,
    "forks": 495,
-   "pushedAt": "2026-12-31T06:13:30Z",
+   "pushedAt": "2026-12-31T12:51:49Z",
    "createdAt": "2026-08-13T12:49:31Z",
    "archived": false,
    "license": "MIT",
@@ -8112,8 +8129,8 @@
   "firstSeen": "2026-12-31",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "60 stele pe zi de la lansare (38 zile)",
-   "trendshift": "locul 2 pe Trendshift"
+   "crestere": "61 stele pe zi de la lansare (38 zile)",
+   "trendshift": "locul 8 pe Trendshift"
   },
   "groups": [
    "stele"
@@ -8134,8 +8151,8 @@
     "designmd",
     "vue"
    ],
-   "stars": 2273,
-   "forks": 20,
+   "stars": 2304,
+   "forks": 31,
    "pushedAt": "2026-12-30T11:07:02Z",
    "createdAt": "2026-11-22T06:22:10Z",
    "archived": false,
@@ -8256,7 +8273,7 @@
   "lastSeen": "2026-12-31",
   "signals": {
    "trending": "în GitHub Trending",
-   "adoptare": "10 contributori, 8085 fork-uri, are release"
+   "adoptare": "10 contributori, 8090 fork-uri, are release"
   },
   "groups": [
    "stele"
@@ -8287,9 +8304,9 @@
     "ai",
     "python"
    ],
-   "stars": 86087,
-   "forks": 8085,
-   "pushedAt": "2026-12-31T06:23:22Z",
+   "stars": 86153,
+   "forks": 8090,
+   "pushedAt": "2026-12-31T13:02:59Z",
    "createdAt": "2023-11-29T16:50:09Z",
    "archived": false,
    "license": "Apache-2.0",
@@ -8299,7 +8316,7 @@
     "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.944-beta"
    },
    "branch": "main",
-   "head": "e0360b7aa21940bdce6dee12ac2c4e895c21c02c"
+   "head": "78430bc3f9d4ca79ca80a13bc6504a80f52ca2ea"
   },
   "fit": {
    "score": 1,
@@ -8315,7 +8332,7 @@
   "firstSeen": "2026-12-31",
   "lastSeen": "2026-12-31",
   "signals": {
-   "trendshift": "locul 7 pe Trendshift"
+   "trendshift": "locul 10 pe Trendshift"
   },
   "groups": [
    "stele"
@@ -8325,8 +8342,8 @@
    "repo": "poteto/brainmaxxing",
    "description": "stupid simple persistent memory and skill improvement",
    "topics": [],
-   "stars": 1315,
-   "forks": 102,
+   "stars": 1509,
+   "forks": 112,
    "pushedAt": "2026-02-27T19:47:29Z",
    "createdAt": "2026-02-27T06:34:07Z",
    "archived": false,
@@ -8347,9 +8364,9 @@
   "firstSeen": "2026-12-31",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "661 stele pe zi de la lansare (1 zile)",
-   "trendshift": "locul 6 pe Trendshift",
-   "hackernews": "480 puncte pe Hacker News: https://news.ycombinator.com/item?id=51120843"
+   "crestere": "889 stele pe zi de la lansare (1 zile)",
+   "trendshift": "locul 9 pe Trendshift",
+   "hackernews": "624 puncte pe Hacker News: https://news.ycombinator.com/item?id=51120843"
   },
   "groups": [
    "stele",
@@ -8366,15 +8383,15 @@
     "prompts",
     "soul-md"
    ],
-   "stars": 661,
-   "forks": 22,
-   "pushedAt": "2026-12-31T00:52:49Z",
+   "stars": 889,
+   "forks": 31,
+   "pushedAt": "2026-12-31T06:50:12Z",
    "createdAt": "2026-12-30T15:46:02Z",
    "archived": false,
    "license": "MIT",
    "release": null,
    "branch": "main",
-   "head": "5d58549aba94b860575e1c22d2cf953181149c71"
+   "head": "f947c6e51a071a048b22827977c508e0b1952779"
   },
   "fit": {
    "score": 1,
@@ -8446,8 +8463,7 @@
   "firstSeen": "2026-12-31",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "327 stele pe zi de la lansare (1 zile)",
-   "trendshift": "locul 22 pe Trendshift"
+   "crestere": "458 stele pe zi de la lansare (1 zile)"
   },
   "groups": [
    "stele"
@@ -8457,8 +8473,8 @@
    "repo": "toyxyz/Anime-Character-AI-Guide",
    "description": "A 3D anime character modelling guide and Face Lab fitting toolkit for AI agents.",
    "topics": [],
-   "stars": 327,
-   "forks": 27,
+   "stars": 458,
+   "forks": 37,
    "pushedAt": "2026-12-30T16:38:21Z",
    "createdAt": "2026-12-30T08:02:13Z",
    "archived": false,
@@ -8483,8 +8499,8 @@
   "firstSeen": "2026-12-31",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "70 stele pe zi de la lansare (6 zile)",
-   "hackernews": "597 puncte pe Hacker News: https://news.ycombinator.com/item?id=51105330"
+   "crestere": "73 stele pe zi de la lansare (6 zile)",
+   "hackernews": "599 puncte pe Hacker News: https://news.ycombinator.com/item?id=51105330"
   },
   "groups": [
    "stele",
@@ -8501,7 +8517,7 @@
     "looped-transformers",
     "pytorch"
    ],
-   "stars": 420,
+   "stars": 436,
    "forks": 23,
    "pushedAt": "2026-12-30T19:36:16Z",
    "createdAt": "2026-12-24T13:38:43Z",
@@ -8523,13 +8539,15 @@
   "firstSeen": "2026-12-31",
   "lastSeen": "2026-12-31",
   "signals": {
-   "crestere": "479 stele pe zi de la lansare (2 zile)",
-   "trendshift": "locul 17 pe Trendshift",
-   "hackernews": "191 puncte pe Hacker News: https://news.ycombinator.com/item?id=51102137"
+   "crestere": "565 stele pe zi de la lansare (2 zile)",
+   "trendshift": "locul 14 pe Trendshift",
+   "hackernews": "194 puncte pe Hacker News: https://news.ycombinator.com/item?id=51102137",
+   "adoptare": "6 contributori, 142 fork-uri, are release"
   },
   "groups": [
    "stele",
-   "discuții"
+   "discuții",
+   "adoptare"
   ],
   "meta": {
    "id": 1515697284,
@@ -8547,19 +8565,688 @@
     "tarpit",
     "threat-intelligence"
    ],
-   "stars": 958,
-   "forks": 116,
-   "pushedAt": "2026-12-30T22:51:03Z",
+   "stars": 1130,
+   "forks": 142,
+   "pushedAt": "2026-12-31T12:30:45Z",
    "createdAt": "2026-12-28T20:59:58Z",
    "archived": false,
    "license": "Apache-2.0",
    "release": {
-    "tag": "v1.0.3",
-    "date": "2026-12-30T13:49:00Z",
-    "url": "https://github.com/colombo-77/Trapman/releases/tag/v1.0.3"
+    "tag": "v1.0.4",
+    "date": "2026-12-31T12:15:37Z",
+    "url": "https://github.com/colombo-77/Trapman/releases/tag/v1.0.4"
    },
    "branch": "main",
-   "head": "bb3456cfe50688a34916c5a8de9f4a7e4e5f3356"
+   "head": "f2c06ced5b0c082b8fca5e291b17d4912733dc38"
+  },
+  "fit": {
+   "score": 0,
+   "areas": []
+  },
+  "rate": null
+ },
+ "moh4696/cinematic-skill": {
+  "repo": "Moh4696/cinematic-skill",
+  "id": 1451084291,
+  "firstSeen": "2026-12-31",
+  "lastSeen": "2026-12-31",
+  "signals": {
+   "crestere": "51 stele pe zi în ultimele zile"
+  },
+  "groups": [
+   "stele"
+  ],
+  "meta": {
+   "id": 1451084291,
+   "repo": "Moh4696/cinematic-skill",
+   "description": "Agent skill for narrated cinematic films built entirely from code.",
+   "topics": [
+    "agent-skills",
+    "claude-code",
+    "codex",
+    "documentary",
+    "explainer-video",
+    "motion-graphics",
+    "skia",
+    "video"
+   ],
+   "stars": 2498,
+   "forks": 430,
+   "pushedAt": "2026-11-09T15:35:12Z",
+   "createdAt": "2026-11-09T07:58:11Z",
+   "archived": false,
+   "license": "MIT",
+   "release": null,
+   "branch": "main",
+   "head": "bf435561c6203f90f971300efe952b68b5ec3417"
+  },
+  "fit": {
+   "score": 2,
+   "areas": [
+    "Claude Code",
+    "Video"
+   ]
+  },
+  "rate": 51
+ },
+ "ccch1mneyyy/dsh-go": {
+  "repo": "ccch1mneyyy/dsh-Go",
+  "id": 1432967563,
+  "firstSeen": "2026-12-31",
+  "lastSeen": "2026-12-31",
+  "signals": {
+   "crestere": "1316 stele pe zi de la lansare (66 zile)",
+   "trending": "în GitHub Trending"
+  },
+  "groups": [
+   "stele"
+  ],
+  "meta": {
+   "id": 1432967563,
+   "repo": "ccch1mneyyy/dsh-Go",
+   "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+   "topics": [
+    "ai-agent",
+    "android",
+    "android-app",
+    "coding-agent",
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-tui",
+    "flutter",
+    "llm",
+    "dsh-plugin"
+   ],
+   "stars": 86853,
+   "forks": 3579,
+   "pushedAt": "2026-12-30T18:43:01Z",
+   "createdAt": "2026-10-25T08:09:52Z",
+   "archived": false,
+   "license": "AGPL-3.0",
+   "release": {
+    "tag": "v2.3.3",
+    "date": "2026-12-23T10:23:40Z",
+    "url": "https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v2.3.3"
+   },
+   "branch": "main",
+   "head": "f23b35dda18a5b71d40b1e7041e072a34a5f3569"
+  },
+  "fit": {
+   "score": 1,
+   "areas": [
+    "Claude Code"
+   ]
+  },
+  "rate": null
+ },
+ "keygraphhq/shannon": {
+  "repo": "KeygraphHQ/shannon",
+  "id": 1065059442,
+  "firstSeen": "2026-12-31",
+  "lastSeen": "2026-12-31",
+  "signals": {
+   "trending": "în GitHub Trending",
+   "adoptare": "7 contributori, 6589 fork-uri, are release"
+  },
+  "groups": [
+   "stele"
+  ],
+  "meta": {
+   "id": 1065059442,
+   "repo": "KeygraphHQ/shannon",
+   "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+   "topics": [
+    "penetration-testing",
+    "pentesting",
+    "security-audit",
+    "security-automation",
+    "security-tools",
+    "ai-penetration-testing",
+    "ai-security",
+    "cybersecurity",
+    "ethical-hacking",
+    "offensive-security",
+    "pentesting-tools",
+    "red-teaming",
+    "security",
+    "security-testing",
+    "api-security",
+    "appsec",
+    "devsecops",
+    "owasp",
+    "sarif",
+    "ci-cd"
+   ],
+   "stars": 55782,
+   "forks": 6589,
+   "pushedAt": "2026-12-30T20:22:47Z",
+   "createdAt": "2025-09-27T01:51:47Z",
+   "archived": false,
+   "license": "AGPL-3.0",
+   "release": {
+    "tag": "v3.7.1",
+    "date": "2026-12-30T20:22:48Z",
+    "url": "https://github.com/KeygraphHQ/shannon/releases/tag/v3.7.1"
+   },
+   "branch": "main",
+   "head": "79b79a9a003682293ec589b60adcb48bcec283e4"
+  },
+  "fit": {
+   "score": 0,
+   "areas": []
+  },
+  "rate": null
+ },
+ "nocobase/nocobase": {
+  "repo": "nocobase/nocobase",
+  "id": 306829688,
+  "firstSeen": "2026-12-31",
+  "lastSeen": "2026-12-31",
+  "signals": {
+   "trending": "în GitHub Trending",
+   "adoptare": "10 contributori, 3021 fork-uri, are release"
+  },
+  "groups": [
+   "stele"
+  ],
+  "meta": {
+   "id": 306829688,
+   "repo": "nocobase/nocobase",
+   "description": "NocoBase is the open-source foundation for building business software with AI.  With 30+ built-in enterprise capabilities including authentication, permissions, organization management, and approvals, coding agents ship faster and more reliably.",
+   "topics": [
+    "no-code",
+    "low-code",
+    "internal-tools",
+    "admin-dashboard",
+    "workflows",
+    "crm",
+    "ai-governance",
+    "opencode",
+    "vibe-coding",
+    "workflow-engine",
+    "agent-harness",
+    "agent-orchestration",
+    "ai-tools",
+    "coding-agent",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "multi-agent",
+    "project-management",
+    "workflow-automation"
+   ],
+   "stars": 25492,
+   "forks": 3021,
+   "pushedAt": "2026-12-31T12:49:16Z",
+   "createdAt": "2020-10-24T07:27:48Z",
+   "archived": false,
+   "license": "Nestandard",
+   "release": {
+    "tag": "v2.2.53",
+    "date": "2026-11-25T02:24:18Z",
+    "url": "https://github.com/nocobase/nocobase/releases/tag/v2.2.53"
+   },
+   "branch": "v3",
+   "head": "371492f11c4b299b42342ae55239043ad8ea3a87"
+  },
+  "fit": {
+   "score": 2,
+   "areas": [
+    "BI"
+   ]
+  },
+  "rate": null
+ },
+ "cloudflare/kitesurf": {
+  "repo": "cloudflare/kitesurf",
+  "id": 1397434450,
+  "firstSeen": "2026-12-31",
+  "lastSeen": "2026-12-31",
+  "signals": {
+   "trending": "în GitHub Trending"
+  },
+  "groups": [
+   "stele"
+  ],
+  "meta": {
+   "id": 1397434450,
+   "repo": "cloudflare/kitesurf",
+   "description": "Kitesurf is an experimental browser engine that runs on Cloudflare Workers.",
+   "topics": [
+    "agents",
+    "browser-automation"
+   ],
+   "stars": 3355,
+   "forks": 212,
+   "pushedAt": "2026-12-31T11:59:57Z",
+   "createdAt": "2026-09-30T08:51:43Z",
+   "archived": false,
+   "license": "Apache-2.0",
+   "release": null,
+   "branch": "main",
+   "head": "e743efc4c66237ec2305ad79e7314aa598a68e89"
+  },
+  "fit": {
+   "score": 0,
+   "areas": []
+  },
+  "rate": null
+ },
+ "hatchet-dev/hatchet": {
+  "repo": "hatchet-dev/hatchet",
+  "id": 732124850,
+  "firstSeen": "2026-12-31",
+  "lastSeen": "2026-12-31",
+  "signals": {
+   "trending": "în GitHub Trending",
+   "adoptare": "10 contributori, 588 fork-uri, are release"
+  },
+  "groups": [
+   "stele"
+  ],
+  "meta": {
+   "id": 732124850,
+   "repo": "hatchet-dev/hatchet",
+   "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+   "topics": [
+    "event-driven",
+    "golang",
+    "workflow-engine",
+    "distributed",
+    "distributed-systems",
+    "fastapi",
+    "nodejs",
+    "python",
+    "queue",
+    "typescript",
+    "concurrency",
+    "dag",
+    "durable-execution"
+   ],
+   "stars": 8614,
+   "forks": 588,
+   "pushedAt": "2026-12-31T12:57:36Z",
+   "createdAt": "2023-12-15T17:50:29Z",
+   "archived": false,
+   "license": "MIT",
+   "release": {
+    "tag": "v0.123.4",
+    "date": "2026-12-07T20:49:52Z",
+    "url": "https://github.com/hatchet-dev/hatchet/releases/tag/v0.123.4"
+   },
+   "branch": "main",
+   "head": "8af437058902dc6034117085832346c0cc2fa45d"
+  },
+  "fit": {
+   "score": 0,
+   "areas": []
+  },
+  "rate": null
+ },
+ "nexu-io/openmotion": {
+  "repo": "nexu-io/openmotion",
+  "id": 1235403234,
+  "firstSeen": "2026-12-31",
+  "lastSeen": "2026-12-31",
+  "signals": {
+   "trending": "în GitHub Trending",
+   "adoptare": "10 contributori, 2202 fork-uri, are release"
+  },
+  "groups": [
+   "stele"
+  ],
+  "meta": {
+   "id": 1235403234,
+   "repo": "nexu-io/openmotion",
+   "description": "The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A full-stack agentic video studio with 300+ Motion.md guides and support for 22 agents, including Claude",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "generative-ai",
+    "local-first",
+    "codex",
+    "deepseek-harness",
+    "dsh-plugin",
+    "mcp",
+    "motion-graphics",
+    "video-editing",
+    "video-generation",
+    "ai",
+    "animation",
+    "dsh",
+    "ffmpeg",
+    "html",
+    "typescript",
+    "javascript",
+    "openmotion"
+   ],
+   "stars": 21847,
+   "forks": 2202,
+   "pushedAt": "2026-12-31T04:39:22Z",
+   "createdAt": "2026-05-11T09:40:38Z",
+   "archived": false,
+   "license": "Apache-2.0",
+   "release": {
+    "tag": "v0.2.1",
+    "date": "2026-11-21T10:30:45Z",
+    "url": "https://github.com/nexu-io/openmotion/releases/tag/v0.2.1"
+   },
+   "branch": "main",
+   "head": "7390abc9237e80bf1846d5975f00a532c5c5466c"
+  },
+  "fit": {
+   "score": 2,
+   "areas": [
+    "Claude Code",
+    "Video"
+   ]
+  },
+  "rate": null
+ },
+ "huggingface/speech-to-speech": {
+  "repo": "huggingface/speech-to-speech",
+  "id": 839428333,
+  "firstSeen": "2026-12-31",
+  "lastSeen": "2026-12-31",
+  "signals": {
+   "trending": "în GitHub Trending",
+   "adoptare": "10 contributori, 1771 fork-uri, are release"
+  },
+  "groups": [
+   "stele"
+  ],
+  "meta": {
+   "id": 839428333,
+   "repo": "huggingface/speech-to-speech",
+   "description": "Build voice agents with open-source models",
+   "topics": [
+    "ai",
+    "assistant",
+    "language-model",
+    "machine-learning",
+    "python",
+    "speech",
+    "speech-synthesis",
+    "speech-to-text",
+    "speech-translation"
+   ],
+   "stars": 14258,
+   "forks": 1771,
+   "pushedAt": "2026-12-26T22:36:05Z",
+   "createdAt": "2024-08-07T15:32:09Z",
+   "archived": false,
+   "license": "Apache-2.0",
+   "release": {
+    "tag": "v1.1.0",
+    "date": "2026-10-24T22:24:11Z",
+    "url": "https://github.com/huggingface/speech-to-speech/releases/tag/v1.1.0"
+   },
+   "branch": "main",
+   "head": "b36689b4ca0001ddd77228e2247d77a47800eed3"
+  },
+  "fit": {
+   "score": 0,
+   "areas": []
+  },
+  "rate": null
+ },
+ "zhulinsen/daily_stock_analysis": {
+  "repo": "ZhuLinsen/daily_stock_analysis",
+  "id": 1131513930,
+  "firstSeen": "2026-12-31",
+  "lastSeen": "2026-12-31",
+  "signals": {
+   "trending": "în GitHub Trending",
+   "adoptare": "10 contributori, 60568 fork-uri, are release"
+  },
+  "groups": [
+   "stele"
+  ],
+  "meta": {
+   "id": 1131513930,
+   "repo": "ZhuLinsen/daily_stock_analysis",
+   "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+   "topics": [
+    "aigc",
+    "llm",
+    "quant",
+    "quantitative-trading",
+    "a-stock",
+    "ai-agent",
+    "quantitative-finance",
+    "desktop-app",
+    "electron",
+    "equity-research",
+    "hk-stock",
+    "mcp",
+    "stock-analysis",
+    "taiwan-stock",
+    "us-stock"
+   ],
+   "stars": 79198,
+   "forks": 60568,
+   "pushedAt": "2026-12-28T16:23:13Z",
+   "createdAt": "2026-01-10T06:43:20Z",
+   "archived": false,
+   "license": "MIT",
+   "release": {
+    "tag": "v3.37.0",
+    "date": "2026-12-20T14:14:55Z",
+    "url": "https://github.com/ZhuLinsen/daily_stock_analysis/releases/tag/v3.37.0"
+   },
+   "branch": "main",
+   "head": "f697714e94d5c9715a06282d2960ef4da29dd4ae"
+  },
+  "fit": {
+   "score": 3,
+   "areas": [
+    "BI",
+    "Claude Code"
+   ]
+  },
+  "rate": null
+ },
+ "makazhanalpamys/soup": {
+  "repo": "MakazhanAlpamys/Soup",
+  "id": 1162516847,
+  "firstSeen": "2026-12-31",
+  "lastSeen": "2026-12-31",
+  "signals": {
+   "trending": "în GitHub Trending",
+   "adoptare": "10 contributori, 1896 fork-uri, are release"
+  },
+  "groups": [
+   "stele"
+  ],
+  "meta": {
+   "id": 1162516847,
+   "repo": "MakazhanAlpamys/Soup",
+   "description": "Fine-tune LLMs from one YAML. Layer streaming trains an 8B model on a 4 GB laptop GPU.",
+   "topics": [
+    "python",
+    "fine-tuning",
+    "gguf",
+    "huggingface",
+    "llm",
+    "lora",
+    "ollama",
+    "peft",
+    "qlora",
+    "cli",
+    "dpo",
+    "llmops",
+    "local-llm",
+    "machine-learning",
+    "sft",
+    "transformers",
+    "pytorch",
+    "consumer-gpu",
+    "local-ai",
+    "low-vram"
+   ],
+   "stars": 11490,
+   "forks": 1896,
+   "pushedAt": "2026-12-25T21:00:38Z",
+   "createdAt": "2026-02-20T11:05:01Z",
+   "archived": false,
+   "license": "Apache-2.0",
+   "release": {
+    "tag": "v0.78.1",
+    "date": "2026-11-25T10:04:35Z",
+    "url": "https://github.com/MakazhanAlpamys/Soup/releases/tag/v0.78.1"
+   },
+   "branch": "main",
+   "head": "6f3a9ead18ecfea58e8436acfefe0df604c6c415"
+  },
+  "fit": {
+   "score": 0,
+   "areas": []
+  },
+  "rate": null
+ },
+ "mastra-ai/mastra": {
+  "repo": "mastra-ai/mastra",
+  "id": 839037098,
+  "firstSeen": "2026-12-31",
+  "lastSeen": "2026-12-31",
+  "signals": {
+   "trending": "în GitHub Trending",
+   "adoptare": "10 contributori, 3281 fork-uri, are release"
+  },
+  "groups": [
+   "stele"
+  ],
+  "meta": {
+   "id": 839037098,
+   "repo": "mastra-ai/mastra",
+   "description": "Mastra is the modern TypeScript framework for AI-powered applications and agents.",
+   "topics": [
+    "agents",
+    "ai",
+    "chatbots",
+    "javascript",
+    "llm",
+    "nextjs",
+    "nodejs",
+    "reactjs",
+    "typescript",
+    "workflows",
+    "evals",
+    "mcp",
+    "tts"
+   ],
+   "stars": 30444,
+   "forks": 3281,
+   "pushedAt": "2026-12-31T12:57:05Z",
+   "createdAt": "2024-08-06T20:44:31Z",
+   "archived": false,
+   "license": "Nestandard",
+   "release": {
+    "tag": "@mastra/core@1.91.0",
+    "date": "2026-12-18T11:00:05Z",
+    "url": "https://github.com/mastra-ai/mastra/releases/tag/%40mastra/core%401.91.0"
+   },
+   "branch": "main",
+   "head": "4bf5a7a5d935110ec252b114d22a3d6fd176462a"
+  },
+  "fit": {
+   "score": 2,
+   "areas": [
+    "Claude Code",
+    "Video"
+   ]
+  },
+  "rate": null
+ },
+ "uernamezzj/workbuddy-prompt-patcher": {
+  "repo": "uernamezzj/WorkBuddy-Prompt-Patcher",
+  "id": 1309875410,
+  "firstSeen": "2026-12-31",
+  "lastSeen": "2026-12-31",
+  "signals": {
+   "trending": "în GitHub Trending"
+  },
+  "groups": [
+   "stele"
+  ],
+  "meta": {
+   "id": 1309875410,
+   "repo": "uernamezzj/WorkBuddy-Prompt-Patcher",
+   "description": "WorkBuddy desktop client system prompt backup/patching/customization tool",
+   "topics": [],
+   "stars": 2112,
+   "forks": 479,
+   "pushedAt": "2026-12-23T23:01:16Z",
+   "createdAt": "2026-07-23T11:39:33Z",
+   "archived": false,
+   "license": "Nespecificată",
+   "release": {
+    "tag": "v4.2",
+    "date": "2026-12-17T18:08:07Z",
+    "url": "https://github.com/uernamezzj/WorkBuddy-Prompt-Patcher/releases/tag/v4.2"
+   },
+   "branch": "main",
+   "head": "851db72fbe56cbe3426b03e4414e2c82d8d7def4"
+  },
+  "fit": {
+   "score": 0,
+   "areas": []
+  },
+  "rate": null
+ },
+ "future-agi/future-agi": {
+  "repo": "future-agi/future-agi",
+  "id": 1219087723,
+  "firstSeen": "2026-12-31",
+  "lastSeen": "2026-12-31",
+  "signals": {
+   "trending": "în GitHub Trending",
+   "adoptare": "10 contributori, 844 fork-uri, are release"
+  },
+  "groups": [
+   "stele"
+  ],
+  "meta": {
+   "id": 1219087723,
+   "repo": "future-agi/future-agi",
+   "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+   "topics": [
+    "ai-gateway",
+    "observability",
+    "simulation",
+    "ai-agents",
+    "ai-evals",
+    "evaluation-framework",
+    "llm-evaluation",
+    "llm-observability",
+    "llmops",
+    "opentelemetry",
+    "rag-evaluation",
+    "tracing",
+    "guardrails",
+    "hallucination-detection",
+    "telemetry",
+    "model-evaluation",
+    "agent-evaluation",
+    "ai-observability",
+    "evals",
+    "llm-tracing"
+   ],
+   "stars": 8409,
+   "forks": 844,
+   "pushedAt": "2026-12-31T13:00:03Z",
+   "createdAt": "2026-04-23T14:11:31Z",
+   "archived": false,
+   "license": "Apache-2.0",
+   "release": {
+    "tag": "v1.68.3",
+    "date": "2026-12-28T16:36:38Z",
+    "url": "https://github.com/future-agi/future-agi/releases/tag/v1.68.3"
+   },
+   "branch": "main",
+   "head": "633abc4a8b67c2726ce24058ddf471e690d056af"
   },
   "fit": {
    "score": 0,
