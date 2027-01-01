@@ -23,7 +23,7 @@
   "repo": "microsoft/powerbi-modeling-mcp",
   "version": "1.0.2",
   "published": "2026-12-21",
-  "stars": 1356,
+  "stars": 1357,
   "firstSeen": "2026-12-30"
  },
  "io.github.Servosity/microsoft-graph-mcp": {
@@ -147,8 +147,8 @@
   "name": "io.github.mpalermiti/outlook-mcp",
   "description": "Let your AI assistant work in personal Outlook.com/Hotmail/Live, within limits you set (96 tools).",
   "repo": "mpalermiti/outlook-mcp",
-  "version": "1.39.2",
-  "published": "2026-12-30",
+  "version": "1.40.0",
+  "published": "2026-12-31",
   "stars": 47,
   "firstSeen": "2026-12-30"
  },
@@ -282,7 +282,7 @@
   "name": "io.usefulapi/bind-erp",
   "description": "Read Bind ERP clients, products, inventory, invoices, orders; create prospects, clients, orders.",
   "repo": "m190/usefulapi-mcp",
-  "version": "1.22.6",
+  "version": "1.22.7",
   "published": "2026-12-31",
   "stars": 1,
   "firstSeen": "2026-12-30"
@@ -300,9 +300,54 @@
   "name": "io.usefulapi/ginesys-erp",
   "description": "Look up items; create sales orders; reserve and cancel order stock in Ginesys.",
   "repo": "m190/usefulapi-mcp",
-  "version": "1.7.0",
-  "published": "2026-12-23",
+  "version": "1.7.1",
+  "published": "2026-12-31",
   "stars": 1,
   "firstSeen": "2026-12-30"
+ },
+ "io.github.Pepebits/outlook-mcp": {
+  "name": "io.github.Pepebits/outlook-mcp",
+  "description": "Read, search, send and clean up Outlook.com / Hotmail mail through Microsoft Graph.",
+  "repo": "Pepebits/outlook-mcp",
+  "version": "2.0.1",
+  "published": "2026-12-31",
+  "stars": 1,
+  "firstSeen": "2027-01-01"
+ },
+ "io.github.santospanhol-creator/excel-to-power-bi": {
+  "name": "io.github.santospanhol-creator/excel-to-power-bi",
+  "description": "Turn Excel or CSV tables into a Power BI project: star schema, DAX measures, pages, preview link.",
+  "repo": "santospanhol-creator/excel-to-power-bi-mcp",
+  "version": "1.0.0",
+  "published": "2026-12-31",
+  "stars": 0,
+  "firstSeen": "2027-01-01"
+ },
+ "io.github.santospanhol-creator/power-bi-model-review": {
+  "name": "io.github.santospanhol-creator/power-bi-model-review",
+  "description": "Review a Power BI semantic model (TMDL or model.bim) and DAX measures with fixed rules. Free.",
+  "repo": "santospanhol-creator/power-bi-model-review-mcp",
+  "version": "1.0.0",
+  "published": "2026-12-31",
+  "stars": 0,
+  "firstSeen": "2027-01-01"
+ },
+ "io.github.deepwired/mcp-jira-scoped": {
+  "name": "io.github.deepwired/mcp-jira-scoped",
+  "description": "Jira MCP server for scoped API tokens — scope enforcement, toolset gating, and project allowlists",
+  "repo": "deepwired/mcp-jira",
+  "version": "2.1.0",
+  "published": "2026-12-31",
+  "stars": 4,
+  "firstSeen": "2027-01-01"
+ },
+ "io.github.cmendezs/mcp-efactura-ro": {
+  "name": "io.github.cmendezs/mcp-efactura-ro",
+  "description": "Romanian RO e-Factura (CIUS-RO): build, validate and read UBL invoices",
+  "repo": "cmendezs/mcp-efactura-ro",
+  "version": "0.1.0",
+  "published": "2026-12-31",
+  "stars": 0,
+  "firstSeen": "2027-01-01"
  }
 }
