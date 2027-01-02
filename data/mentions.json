@@ -5,7 +5,7 @@
    "hackernews"
   ],
   "url": "https://github.com/day50-dev/unrefuse",
-  "date": "2026-12-30"
+  "date": "2027-01-02"
  },
  "eveningstudy/verre": {
   "count": 1,
@@ -13,7 +13,7 @@
    "hackernews"
   ],
   "url": "https://github.com/EveningStudy/verre",
-  "date": "2026-12-30"
+  "date": "2027-01-02"
  },
  "noycedev/noyce": {
   "count": 1,
@@ -21,7 +21,7 @@
    "hackernews"
   ],
   "url": "https://github.com/NoyceDev/noyce",
-  "date": "2026-12-30"
+  "date": "2027-01-02"
  },
  "pinchloaf/compute-on-demand-mainnet": {
   "count": 1,
@@ -29,7 +29,15 @@
    "hackernews"
   ],
   "url": "https://github.com/Pinchloaf/compute-on-demand-mainnet",
-  "date": "2026-12-30"
+  "date": "2027-01-02"
+ },
+ "gurneev-singh/canvas-pulse-mcp": {
+  "count": 1,
+  "sources": [
+   "hackernews"
+  ],
+  "url": "https://github.com/gurneev-singh/canvas-pulse-mcp",
+  "date": "2027-01-02"
  },
  "laudebugs/ddfd3f39500e035b9586268d4bca178a": {
   "count": 1,
@@ -37,7 +45,7 @@
    "hackernews"
   ],
   "url": "https://gist.github.com/laudebugs/ddfd3f39500e035b9586268d4bca178a",
-  "date": "2026-12-30"
+  "date": "2027-01-02"
  },
  "x0doit/claude-codex-mcp": {
   "count": 1,
@@ -45,7 +53,7 @@
    "hackernews"
   ],
   "url": "https://github.com/x0doit/claude-codex-mcp",
-  "date": "2026-12-30"
+  "date": "2027-01-02"
  },
  "gtm-api/linkedin-mcp": {
   "count": 1,
@@ -53,7 +61,7 @@
    "hackernews"
   ],
   "url": "https://github.com/gtm-api/linkedin-mcp",
-  "date": "2026-12-30"
+  "date": "2027-01-02"
  },
  "casco-hq/callhome": {
   "count": 1,
@@ -61,15 +69,7 @@
    "hackernews"
   ],
   "url": "https://github.com/casco-hq/callhome",
-  "date": "2026-12-30"
- },
- "openspans/openspans": {
-  "count": 1,
-  "sources": [
-   "hackernews"
-  ],
-  "url": "https://github.com/openspans/openspans",
-  "date": "2026-12-30"
+  "date": "2027-01-02"
  },
  "syrax90/mobaide": {
   "count": 1,
@@ -77,7 +77,7 @@
    "hackernews"
   ],
   "url": "https://github.com/syrax90/mobaide",
-  "date": "2026-12-30"
+  "date": "2027-01-02"
  },
  "fincept-corporation/finceptterminal": {
   "count": 1,
@@ -85,15 +85,15 @@
    "hackernews"
   ],
   "url": "https://github.com/Fincept-Corporation/FinceptTerminal",
-  "date": "2026-12-30"
+  "date": "2027-01-02"
  },
- "sigmashakeinc/sigmashake": {
+ "openspans/openspans": {
   "count": 1,
   "sources": [
    "hackernews"
   ],
-  "url": "https://github.com/sigmashakeinc/sigmashake",
-  "date": "2026-12-30"
+  "url": "https://github.com/openspans/openspans",
+  "date": "2027-01-02"
  },
  "ixway-labs/ixway": {
   "count": 1,
@@ -101,7 +101,23 @@
    "hackernews"
   ],
   "url": "https://github.com/Ixway-Labs/ixway",
-  "date": "2026-12-30"
+  "date": "2027-01-02"
+ },
+ "jommas/realdetector-mcp": {
+  "count": 1,
+  "sources": [
+   "hackernews"
+  ],
+  "url": "https://realdetector.ai/agents",
+  "date": "2027-01-02"
+ },
+ "sigmashakeinc/sigmashake": {
+  "count": 1,
+  "sources": [
+   "hackernews"
+  ],
+  "url": "https://github.com/sigmashakeinc/sigmashake",
+  "date": "2027-01-02"
  },
  "boxlite-ai/boxlite": {
   "count": 1,
@@ -109,7 +125,7 @@
    "hackernews"
   ],
   "url": "https://github.com/boxlite-ai/boxlite",
-  "date": "2026-12-30"
+  "date": "2027-01-02"
  },
  "1clawai/redclaw": {
   "count": 1,
@@ -117,7 +133,7 @@
    "hackernews"
   ],
   "url": "https://github.com/1clawAI/redclaw",
-  "date": "2026-12-30"
+  "date": "2027-01-02"
  },
  "davidaluu/phil": {
   "count": 1,
@@ -125,7 +141,7 @@
    "hackernews"
   ],
   "url": "https://news.ycombinator.com/item?id=51023703",
-  "date": "2026-12-30"
+  "date": "2027-01-02"
  },
  "rehearsal-labs/roomkey": {
   "count": 1,
@@ -133,7 +149,7 @@
    "hackernews"
   ],
   "url": "https://github.com/rehearsal-labs/roomkey",
-  "date": "2026-12-30"
+  "date": "2027-01-02"
  },
  "1broseidon/hotline": {
   "count": 1,
@@ -141,7 +157,7 @@
    "hackernews"
   ],
   "url": "https://github.com/1broseidon/hotline",
-  "date": "2026-12-30"
+  "date": "2027-01-02"
  },
  "speakrail/speakrail": {
   "count": 1,
@@ -149,7 +165,7 @@
    "hackernews"
   ],
   "url": "https://github.com/speakrail/speakrail",
-  "date": "2026-12-30"
+  "date": "2027-01-02"
  },
  "niko1221/strata": {
   "count": 1,
@@ -157,7 +173,7 @@
    "hackernews"
   ],
   "url": "https://github.com/speakrail/speakrail",
-  "date": "2026-12-30"
+  "date": "2027-01-02"
  },
  "taoeffect/dez": {
   "count": 1,
@@ -165,7 +181,7 @@
    "hackernews"
   ],
   "url": "https://github.com/taoeffect/dez",
-  "date": "2026-12-30"
+  "date": "2027-01-02"
  },
  "mrgeorge/authentic": {
   "count": 1,
@@ -173,6 +189,6 @@
    "hackernews"
   ],
   "url": "https://github.com/mrgeorge/authentic",
-  "date": "2026-12-30"
+  "date": "2027-01-02"
  }
 }

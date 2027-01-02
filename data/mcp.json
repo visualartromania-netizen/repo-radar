@@ -228,8 +228,8 @@
   "name": "io.usefulapi/atlassian-jira",
   "description": "Search issues, read history, and create issues, add comments or move issues in Atlassian Jira.",
   "repo": "m190/usefulapi-mcp",
-  "version": "1.4.0",
-  "published": "2026-12-23",
+  "version": "1.4.1",
+  "published": "2027-01-01",
   "stars": 1,
   "firstSeen": "2026-12-30"
  },
@@ -282,8 +282,8 @@
   "name": "io.usefulapi/bind-erp",
   "description": "Read Bind ERP clients, products, inventory, invoices, orders; create prospects, clients, orders.",
   "repo": "m190/usefulapi-mcp",
-  "version": "1.22.7",
-  "published": "2026-12-31",
+  "version": "1.22.8",
+  "published": "2027-01-01",
   "stars": 1,
   "firstSeen": "2026-12-30"
  },
@@ -291,8 +291,8 @@
   "name": "io.usefulapi/erp-saas-maqplan",
   "description": "Read customers, products, sales orders, invoices, NF-e and financial entries in Maqplan ERP.",
   "repo": "m190/usefulapi-mcp",
-  "version": "1.7.0",
-  "published": "2026-12-23",
+  "version": "1.7.1",
+  "published": "2027-01-01",
   "stars": 1,
   "firstSeen": "2026-12-30"
  },
@@ -300,8 +300,8 @@
   "name": "io.usefulapi/ginesys-erp",
   "description": "Look up items; create sales orders; reserve and cancel order stock in Ginesys.",
   "repo": "m190/usefulapi-mcp",
-  "version": "1.7.1",
-  "published": "2026-12-31",
+  "version": "1.7.2",
+  "published": "2027-01-01",
   "stars": 1,
   "firstSeen": "2026-12-30"
  },
@@ -349,5 +349,23 @@
   "published": "2026-12-31",
   "stars": 0,
   "firstSeen": "2027-01-01"
+ },
+ "io.github.Wide-Moat/microsoft-365-mcp": {
+  "name": "io.github.Wide-Moat/microsoft-365-mcp",
+  "description": "Self-hosted: Outlook, calendar, Teams, OneDrive and more in Microsoft 365, behind your MCP gateway.",
+  "repo": "Wide-Moat/microsoft-365-mcp",
+  "version": "0.2.1",
+  "published": "2027-01-01",
+  "stars": 0,
+  "firstSeen": "2027-01-02"
+ },
+ "com.iplmanufacturer/ishine-ipl-manufacturer-mcp": {
+  "name": "com.iplmanufacturer/ishine-ipl-manufacturer-mcp",
+  "description": "B2B specs, MOQ, policies, compliance scope and pricing-key applications for iShine.",
+  "repo": "WHONOTDESIGNIT/ishine-b2b-mcp",
+  "version": "0.2.1",
+  "published": "2027-01-01",
+  "stars": 0,
+  "firstSeen": "2027-01-02"
  }
 }
