@@ -138,8 +138,8 @@
   "name": "io.github.littlebearapps/outlook-assistant",
   "description": "Microsoft Outlook MCP server — 22 tools for email, calendar, contacts, and mailbox management.",
   "repo": "littlebearapps/outlook-assistant",
-  "version": "3.14.7",
-  "published": "2026-12-30",
+  "version": "3.14.8",
+  "published": "2027-01-02",
   "stars": 43,
   "firstSeen": "2026-12-30"
  },
