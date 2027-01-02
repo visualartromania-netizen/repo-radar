@@ -1,2 +1,5 @@
 microsoft/powerbi-modeling-mcp
 fastrepl/anarlog
+brianlee0113/hire-your-mck
+yasirnoori/unslop-dashboard
+opendatalab/MinerU
